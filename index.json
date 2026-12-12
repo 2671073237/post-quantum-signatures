@@ -15,13 +15,30 @@
       "title": "Exact Keccak work under a byte watermark for coalescing consecutive height-32 leanXMSS verifier epochs",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "18196",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "18196",
+        "problem": "post-quantum-signatures",
+        "returned_points": "3536",
+        "total_award_budgets": "186825",
+        "total_awarded": "184945",
+        "total_impact_points": "4835",
+        "total_initial_points": "180110",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "29810",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-803-6facdad052d3-ca45d0eff408.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49023045884",
-      "updatedAt": "2026-12-12T22:21:16.340Z",
+      "updatedAt": "2026-12-12T22:21:22.183Z",
       "commentId": 7660743502,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-902-244405a15c05-52628829b38b",
