@@ -15,6 +15,23 @@
       "title": "Exact 1-median of the constant-sum WOTS+C layer: distance-sum minimizers are exactly the balanced words",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "825",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "825",
+        "problem": "post-quantum-signatures",
+        "returned_points": "165",
+        "total_award_budgets": "181175",
+        "total_awarded": "179295",
+        "total_impact_points": "4804",
+        "total_initial_points": "174491",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "28711",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-919-3923d012d832-341399d684d1.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/48984914142",
-      "updatedAt": "2026-12-12T19:53:51.145Z",
+      "updatedAt": "2026-12-12T19:53:57.895Z",
       "commentId": 7655766228,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-918-7d1dfa0366bb-dde193d46b6c",
