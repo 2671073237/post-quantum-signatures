@@ -15,6 +15,23 @@
       "title": "Exact automorphism group of the constant-sum WOTS+C one-swap graph: chain permutations, times digit complement iff 2S = vc (formal)",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "62",
+        "initial_points": "4432",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "4494",
+        "problem": "post-quantum-signatures",
+        "returned_points": "812",
+        "total_award_budgets": "187150",
+        "total_awarded": "185270",
+        "total_impact_points": "4835",
+        "total_initial_points": "180435",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "29875",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-902-244405a15c05-52628829b38b.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49023045884",
-      "updatedAt": "2026-12-12T22:26:12.721Z",
+      "updatedAt": "2026-12-12T22:26:17.060Z",
       "commentId": 7660756242,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-943-a4db06fcb0a9-e62ac8c2d2d9",
