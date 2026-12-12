@@ -15,13 +15,30 @@
       "title": "Exact mu-law of the constant-sum WOTS+C one-swap graph: codewords at distance two share exactly up*down in {1,2,4} common neighbours",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "62",
+        "initial_points": "3782",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "3844",
+        "problem": "post-quantum-signatures",
+        "returned_points": "682",
+        "total_award_budgets": "179550",
+        "total_awarded": "177670",
+        "total_impact_points": "4804",
+        "total_initial_points": "172866",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "28386",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-892-2846ecd8b6ca-583397b3ebb1.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/48984908522",
-      "updatedAt": "2026-12-12T18:19:56.681Z",
+      "updatedAt": "2026-12-12T18:20:04.637Z",
       "commentId": 7653209769,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-893-e1863c1d45ec-aa4ae7a7bf94",
