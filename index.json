@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-952-2a967e1536aa-7689594ad3b8",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-68-2ae357c83507-93fcc1ffe799",
+            "points": "31",
+            "reason_excerpt": "Substantive infrastructure reuse is demonstrated: the downstream family proof applies the earlier outer-code theorem to the new inner encoder and its protection proof, obtaining cover-freeness and exact cardinality p^t. Those conclusions then support the two subsets of exactly 2^256 words. This is more than citation or import use, but the polynomial agreement and concatenation framework is classical and replaceable by a standard reconstruction. Credit is therefore modest infrastructure impact, not discovery credit for the downstream reverse-slope construction.",
+            "reason_hash": "46e0ceb623863ddf7521f338e1dec8daf8cd6c96b80567445de15470f7b93aa3"
+          }
+        ],
+        "reason": "Award one band, paying 31 points from the existing 95-point attribution reserve. The evidence establishes a coherent earlier outer-code component actually used by the downstream proof, without establishing unusually strong impact beyond known infrastructure. No additional award is justified by duplication, artificial splitting, or circular attribution. The remaining 64 reserve points return to the downstream contributor; the 380-point upfront payout remains unchanged. No extra points or recursive propagation are created."
+      },
       "dependencies": [
         "pr-68-2ae357c83507-93fcc1ffe799"
       ],
       "report": "reports/pr-952-2a967e1536aa-7689594ad3b8.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49023045884",
-      "updatedAt": "2026-12-12T23:14:46.347Z",
+      "updatedAt": "2026-12-12T23:14:53.032Z",
       "commentId": 7658577256,
       "needsResume": true
     },
