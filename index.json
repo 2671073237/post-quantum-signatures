@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Reverse-slope tags for few-time hash chains: 7,473 coordinates for four uses and 11,970 for five at 256 bits",
       "status": "credited",
-      "points": "380",
+      "points": "444",
       "walletTotalPoints": {
         "impact_points": "0",
         "initial_points": "380",
@@ -35,15 +35,15 @@
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "64",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-952-2a967e1536aa-7689594ad3b8",
-        "status": "provisional",
+        "status": "settled",
         "budget": 95,
         "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "31",
+        "returned_points": "64",
         "allocations": [
           {
             "band": 1,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-952-2a967e1536aa-7689594ad3b8.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49023045884",
-      "updatedAt": "2026-12-12T23:20:17.462Z",
+      "updatedAt": "2026-12-12T23:20:24.195Z",
       "commentId": 7658577256,
       "needsResume": true
     },
