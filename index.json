@@ -15,6 +15,23 @@
       "title": "Exceedance factorial moments exact: sharp two-sided maximum-load tail sandwich with equality cases",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1850",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1850",
+        "problem": "post-quantum-signatures",
+        "returned_points": "370",
+        "total_award_budgets": "189500",
+        "total_awarded": "187525",
+        "total_impact_points": "4835",
+        "total_initial_points": "182690",
+        "total_note_points": "17700",
+        "total_reserved_points": "1975",
+        "total_returned_points": "30250",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-954-4ab722888602-60b00da424d2.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49023045884",
-      "updatedAt": "2026-12-12T23:19:05.894Z",
+      "updatedAt": "2026-12-12T23:19:10.550Z",
       "commentId": 7658554780,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-953-5a2c97990937-fe0038236207",
