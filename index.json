@@ -15,13 +15,30 @@
       "title": "Exact HORS few-time law: revealed-secret distribution, unrevealed-subset moments, full-compromise threshold",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "825",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "825",
+        "problem": "post-quantum-signatures",
+        "returned_points": "165",
+        "total_award_budgets": "183500",
+        "total_awarded": "181620",
+        "total_impact_points": "4804",
+        "total_initial_points": "176816",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "29176",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-929-0d02217a2781-24a1bd0a5d47.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/48987147866",
-      "updatedAt": "2026-12-12T20:33:06.693Z",
+      "updatedAt": "2026-12-12T20:33:14.637Z",
       "commentId": 7655542368,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-931-2d09a1ac98de-7e9102a5ccfc",
