@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Randomized and non-uniform hash-chain encodings: weighted LYM-Cauchy-Schwarz average-cost bound, 441.8528 on [16]^66",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-14-0fe451f099e7-41005857ee53"
+      ],
       "report": "reports/pr-889-336040414dac-2f0e5a720071.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49023045884",
-      "updatedAt": "2026-12-12T21:02:26.160Z",
+      "updatedAt": "2026-12-12T21:02:30.282Z",
       "commentId": 7659652098,
       "needsResume": true
     },
