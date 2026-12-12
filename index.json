@@ -15,6 +15,23 @@
       "title": "Two-band WOTS+ zero-unseen-exposure past the radix barrier: 2w-2 reused signatures expose zero unseen messages (30-time SLH-DSA)",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "475",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "475",
+        "problem": "post-quantum-signatures",
+        "returned_points": "95",
+        "total_award_budgets": "188650",
+        "total_awarded": "186770",
+        "total_impact_points": "4835",
+        "total_initial_points": "181935",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "30175",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-949-449ce5895da0-3cca84a119ae.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49023045884",
-      "updatedAt": "2026-12-12T22:58:27.324Z",
+      "updatedAt": "2026-12-12T22:58:32.960Z",
       "commentId": 7658043950,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-947-f754dd87f74d-7b91ec35dc2c",
