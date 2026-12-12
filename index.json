@@ -15,13 +15,30 @@
       "title": "Exact cross-epoch leanSPHINCS Keccak budgets for overlapping witness filters and Byzantine quarantine replay",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "18046",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "18046",
+        "problem": "post-quantum-signatures",
+        "returned_points": "3506",
+        "total_award_budgets": "186075",
+        "total_awarded": "184195",
+        "total_impact_points": "4835",
+        "total_initial_points": "179360",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "29660",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-844-b5848c9df9c9-41668d160f46.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49023045884",
-      "updatedAt": "2026-12-12T21:43:42.785Z",
+      "updatedAt": "2026-12-12T21:43:48.410Z",
       "commentId": 7660222826,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-934-53948c3de48c-f8f2911ee7fc",
