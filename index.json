@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Reverse-slope tags for few-time hash chains: 7,473 coordinates for four uses and 11,970 for five at 256 bits",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-68-2ae357c83507-93fcc1ffe799"
+      ],
       "report": "reports/pr-952-2a967e1536aa-7689594ad3b8.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49023045884",
-      "updatedAt": "2026-12-12T23:04:56.900Z",
+      "updatedAt": "2026-12-12T23:05:00.804Z",
       "commentId": 7658577256,
       "needsResume": true
     },
