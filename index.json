@@ -15,6 +15,23 @@
       "title": "Exact autocorrelation law of WOTS+C constant-sum layer sizes: sum over s of nu(s)nu(s+d) equals nu at 2v chains, with peak-layer bound",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "post-quantum-signatures",
+        "returned_points": "30",
+        "total_award_budgets": "186825",
+        "total_awarded": "184945",
+        "total_impact_points": "4835",
+        "total_initial_points": "180110",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "29810",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-937-e05d95617480-0b218cef0f75.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49023045884",
-      "updatedAt": "2026-12-12T22:10:32.322Z",
+      "updatedAt": "2026-12-12T22:10:37.237Z",
       "commentId": 7657955039,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-941-7a390804b421-b8e3a0993e99",
