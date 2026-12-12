@@ -15,6 +15,23 @@
       "title": "Randomized few-time hash-chain encodings gain nothing: zero-error r-time capacity equals deterministic capacity exactly",
       "status": "credited",
       "points": "1200",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1975",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1975",
+        "problem": "post-quantum-signatures",
+        "returned_points": "335",
+        "total_award_budgets": "183500",
+        "total_awarded": "181620",
+        "total_impact_points": "4804",
+        "total_initial_points": "176816",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "29176",
+        "transferable": false
+      },
       "awardBudget": "1200",
       "initialPaid": "960",
       "impactReserve": "240",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-931-2d09a1ac98de-7e9102a5ccfc.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/48987147866",
-      "updatedAt": "2026-12-12T20:30:47.576Z",
+      "updatedAt": "2026-12-12T20:30:55.143Z",
       "commentId": 7657147085,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-929-0d02217a2781-24a1bd0a5d47",
