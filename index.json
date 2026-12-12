@@ -15,6 +15,23 @@
       "title": "Every constant-sum WOTS+C layer has a one-swap Gray code: a Hamiltonian path of the one-swap graph for all c, v, S (formal)",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "62",
+        "initial_points": "4107",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "4169",
+        "problem": "post-quantum-signatures",
+        "returned_points": "747",
+        "total_award_budgets": "180725",
+        "total_awarded": "178845",
+        "total_impact_points": "4804",
+        "total_initial_points": "174041",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "28621",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-894-7811e865fa2d-99aa0a192e3d.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/48984914142",
-      "updatedAt": "2026-12-12T19:24:25.132Z",
+      "updatedAt": "2026-12-12T19:24:31.458Z",
       "commentId": 7657591228,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-910-44578e578048-bdf6cab3393c",
