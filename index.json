@@ -15,13 +15,30 @@
       "title": "Exact few-time law for Lamport one-time signatures: both-bit distribution, forgeable-digest moments, mode threshold",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "825",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "825",
+        "problem": "post-quantum-signatures",
+        "returned_points": "165",
+        "total_award_budgets": "182300",
+        "total_awarded": "180420",
+        "total_impact_points": "4804",
+        "total_initial_points": "175616",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "28936",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-923-c855c0cb75e1-fc16b88f9804.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/48987147866",
-      "updatedAt": "2026-12-12T20:21:51.790Z",
+      "updatedAt": "2026-12-12T20:21:59.571Z",
       "commentId": 7654966578,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-931-2d09a1ac98de-7e9102a5ccfc",
