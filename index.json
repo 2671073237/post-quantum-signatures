@@ -20,13 +20,30 @@
       "impactReserve": "65",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-959-75f3f09b5aab-7bbedc171928",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-586-fb546b12463f-6f094b1c741e",
+            "points": "21",
+            "reason_excerpt": "Useful, replaceable counting infrastructure is substantively reused. The downstream statement uses the earlier Cnt, tick and Costs definitions; costs_hash extracts its sponge-block law, and the signing proof applies its H_msg count. Its sequenceFin, chain-walk, encoding and addressed-hash cost lemmas support multiple signer stages. This avoids rebuilding hash-level accounting, but does not transfer the verifier's 515-call result or establish unusually strong impact. The downstream's new whole-tree and grinding-loop proofs are distinct work, not duplicate credit for the verifier theorem.",
+            "reason_hash": "ad6d3dec708e460d46617f5cee5fec90ced1401e9a51a9063ea4e4dda4e9e510"
+          }
+        ],
+        "reason": "Award one band (21 points) for demonstrated infrastructure reuse, not discovery. The concrete proof applications establish more than citation or import use, while the standard counting framework and replaceable component-cost lemmas do not justify a higher band. No artificial splitting or circular attribution is demonstrated. The remaining 44 reserve points return to the downstream contributor; the upfront payout and fixed result budget remain unchanged, with no recursive propagation."
+      },
       "dependencies": [
         "pr-586-fb546b12463f-6f094b1c741e"
       ],
       "report": "reports/pr-959-75f3f09b5aab-7bbedc171928.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49023045884",
-      "updatedAt": "2026-12-12T23:39:00.490Z",
+      "updatedAt": "2026-12-12T23:39:06.977Z",
       "commentId": 7659670621,
       "needsResume": true
     },
