@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanSPHINCS on the pinned code: key generation makes exactly 271,361 Keccak-f calls, a signature 481,329 plus its three WOTS+C counters (formal)",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-959-75f3f09b5aab-7bbedc171928.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49023045884",
-      "updatedAt": "2026-12-12T23:30:53.343Z",
+      "updatedAt": "2026-12-12T23:30:57.504Z",
       "commentId": 7659670621,
       "needsResume": true
     },
