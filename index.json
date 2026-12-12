@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-889-336040414dac-2f0e5a720071",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-14-0fe451f099e7-41005857ee53",
+            "points": "31",
+            "reason_excerpt": "The eligible excerpt establishes LYM for antichains in products of chains. The verified downstream proof uses its cost-coordinate form to bound the inverse-layer-size sum in weighted_lym, supplying the antichain constraint in the Cauchy–Schwarz collision-mass inequality. This is meaningful mathematical reuse, not merely an import or citation. However, LYM is classical, replaceable infrastructure; the evidence supports modest infrastructure impact rather than discovery credit or a higher band. Its restatement as a downstream conjunct receives no separate credit.",
+            "reason_hash": "24c2d5dbe40965347695e60e9a151370f4d5e6a9f530427d65d20bf30918db90"
+          }
+        ],
+        "reason": "Award one band, paying 31 points from the existing 95-point reserve. The demonstrated use supports infrastructure credit, but not unusually strong or nonroutine impact warranting additional bands. No separate awards are made for definitions, helper results, or duplicated restatements within the same dependency. There is no demonstrated circular attribution. The remaining 64 points return to the downstream contributor; the 380-point upfront payout and fixed 475-point total remain unchanged, with no recursive propagation."
+      },
       "dependencies": [
         "pr-14-0fe451f099e7-41005857ee53"
       ],
       "report": "reports/pr-889-336040414dac-2f0e5a720071.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49023045884",
-      "updatedAt": "2026-12-12T21:11:48.278Z",
+      "updatedAt": "2026-12-12T21:11:54.613Z",
       "commentId": 7659652098,
       "needsResume": true
     },
