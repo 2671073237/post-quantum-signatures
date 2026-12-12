@@ -15,6 +15,23 @@
       "title": "Exact randomized spot-check and deterministic fallback Keccak budgets for multi-epoch leanSPHINCS paths",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "18196",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "18196",
+        "problem": "post-quantum-signatures",
+        "returned_points": "3536",
+        "total_award_budgets": "186525",
+        "total_awarded": "184645",
+        "total_impact_points": "4835",
+        "total_initial_points": "179810",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "29750",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-806-e7e8a56bb952-fd00b3f9ab97.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49023045884",
-      "updatedAt": "2026-12-12T22:01:00.525Z",
+      "updatedAt": "2026-12-12T22:01:05.860Z",
       "commentId": 7660497065,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-917-76454d16c91c-97235d65dc03",
