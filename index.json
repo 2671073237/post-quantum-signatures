@@ -15,6 +15,23 @@
       "title": "Exact adjacency (run) law for PORS+FP leaf openings: C(k-1,a)C(N+1-k,k-a) distribution, mean, and support",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "475",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "475",
+        "problem": "post-quantum-signatures",
+        "returned_points": "95",
+        "total_award_budgets": "185525",
+        "total_awarded": "183645",
+        "total_impact_points": "4835",
+        "total_initial_points": "178810",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "29550",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-916-dc31d3c31060-136d6f3ee4eb.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49023045884",
-      "updatedAt": "2026-12-12T21:27:48.532Z",
+      "updatedAt": "2026-12-12T21:27:53.827Z",
       "commentId": 7657726945,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-932-81c3fee24112-db0ba0132444",
