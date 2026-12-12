@@ -15,6 +15,23 @@
       "title": "Exact maximum-load law for stateless FORS/XMSS instance reuse: capacity threshold, boundary multinomial, tail sandwich",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "825",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "825",
+        "problem": "post-quantum-signatures",
+        "returned_points": "165",
+        "total_award_budgets": "180250",
+        "total_awarded": "178370",
+        "total_impact_points": "4804",
+        "total_initial_points": "173566",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "28526",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-904-597b7574651b-fc3f6ff63c89.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/48984911498",
-      "updatedAt": "2026-12-12T18:56:04.191Z",
+      "updatedAt": "2026-12-12T18:56:11.078Z",
       "commentId": 7652642434,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-906-58192b717e61-ce8ca2e02d03",
