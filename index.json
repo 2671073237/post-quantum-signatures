@@ -15,6 +15,23 @@
       "title": "Exact WOTS+C exposure majorization law: concentrating residual capacity never increases exposure at any deficit",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "post-quantum-signatures",
+        "returned_points": "30",
+        "total_award_budgets": "184275",
+        "total_awarded": "182395",
+        "total_impact_points": "4804",
+        "total_initial_points": "177591",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "29331",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-830-656b0705e291-08dbd42b6c89.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49023045884",
-      "updatedAt": "2026-12-12T20:56:26.033Z",
+      "updatedAt": "2026-12-12T20:56:30.534Z",
       "commentId": 7654870827,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-898-f6f3cf2b255f-78218cf5e763",
