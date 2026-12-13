@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanSPHINCS FORS route in the QROM at the signature limit: Grover attack and (2q+1)^2 bound averaged over transcripts, within 1.6 bits of query count (formal)",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -22,7 +22,7 @@
       ],
       "report": "reports/pr-1015-0a6db25be6f8-33f1412c12da.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49041368264",
-      "updatedAt": "2026-12-13T02:50:40.039Z",
+      "updatedAt": "2026-12-13T02:50:43.904Z",
       "commentId": 7663984957,
       "needsResume": true
     },
