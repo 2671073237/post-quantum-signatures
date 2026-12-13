@@ -15,6 +15,23 @@
       "title": "XMSS authentication-path multi-flip alias law: same root iff every flipped level is degenerate, exactly 2^d index aliases (formal)",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "20",
+        "initial_points": "2430",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "2450",
+        "problem": "post-quantum-signatures",
+        "returned_points": "410",
+        "total_award_budgets": "219875",
+        "total_awarded": "217995",
+        "total_impact_points": "5131",
+        "total_initial_points": "212864",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "36124",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1086-75b1bdc26ab9-ad0b6769ea2b.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49127232983",
-      "updatedAt": "2026-12-13T16:01:01.564Z",
+      "updatedAt": "2026-12-13T16:01:05.666Z",
       "commentId": 7674745919,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1100-b89a5e4257f8-1892b21dd652",
