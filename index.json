@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1184-b20419dee675-415859bfe3f0",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-975-d0334b3e6e17-7a205246b6dd",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse of a specialized formal reduction, not merely a citation or import. The downstream proof retains ooScheme, directly reuses the cost conjunct of OnOff.result, and uses reductionO with its simulation, deferral and query-cost lemmas for the one-time-security cases. Replacing this dependency would require reconstructing that substantial proof machinery. The downstream contribution separately supplies the non-adaptive base reduction, presampling, reordering and unused-key case, so the evidence supports a genuine extension rather than artificial splitting or circular attribution. T",
+            "reason_hash": "b2edde260b4991a335974560d3e27332a379b2a72aab4258474bd2a68023166f"
+          }
+        ],
+        "reason": "Allocate two bands, totaling 62 points, from the existing 95-point attribution reserve. Return the remaining 33 points to the downstream contributor and leave the upfront payout unchanged. Credit the reused construction and reduction machinery once, without separate awards or recursive propagation for inherited infrastructure."
+      },
       "dependencies": [
         "pr-975-d0334b3e6e17-7a205246b6dd"
       ],
       "report": "reports/pr-1184-b20419dee675-415859bfe3f0.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49128239680",
-      "updatedAt": "2026-12-13T19:36:01.999Z",
+      "updatedAt": "2026-12-13T19:36:05.764Z",
       "commentId": 7673266264,
       "needsResume": true
     },
