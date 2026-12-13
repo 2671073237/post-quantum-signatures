@@ -15,6 +15,23 @@
       "title": "OptimalOTS: every admissible secure OracleAlgorithm verifier needs at least eleven worst-case compressions",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "13825",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "13825",
+        "problem": "post-quantum-signatures",
+        "returned_points": "3365",
+        "total_award_budgets": "192175",
+        "total_awarded": "190295",
+        "total_impact_points": "4887",
+        "total_initial_points": "185408",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "30828",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-969-62dec72f0952-847553da54f3.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49023222168",
-      "updatedAt": "2026-12-13T00:29:33.425Z",
+      "updatedAt": "2026-12-13T00:29:37.774Z",
       "commentId": 7660649557,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-950-acb436fa4711-a9b5c5326212",
