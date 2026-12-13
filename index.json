@@ -20,14 +20,38 @@
       "impactReserve": "65",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1015-0a6db25be6f8-33f1412c12da",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-552-bb1acaab6432-9b4f0fe11a26",
+            "points": "42",
+            "reason_excerpt": "The downstream proof instantiates GroverQrom.result.1 inside grover_ge, with the fresh-message set, the programmed oracle tr T and the target set tg T. This gives the per-transcript lower bound (2k+1)^2 p (1 - 2k(k+1)(p + 1/M)) at density p = exposure T. That bound is the entire lower half of the two-sided bracket (clauses (a) and (c)). Without #552's quantum attack there would be no matched lower bound, and replacing it would mean re-proving Grover in the QROM model. The use is a direct instantiation rather than adaptation, which keeps it below band 3.",
+            "reason_hash": "2c6406434d6c4a759aa0b21b2c34cf4904a1d4e8251ef7d920a3b0b424d3070b"
+          },
+          {
+            "band": 1,
+            "id": "pr-859-d791f589c995-6fd9a01dd819",
+            "points": "21",
+            "reason_excerpt": "The proof body uses #859's avg_sq_le (second moment of the exposure), avg_expo_ge and sum_expo_real in avg_sq, avg_lo and avg_up. The Grover lower bound is quadratic in p, so the averaging step needs the second moment. That is genuine, non-decorative use. It is imported as numeric moment constants (m1, m2) that feed a short averaging argument (tavg_lo), and the first-moment upper bound also comes from #551. The reuse is therefore useful but bounded, and it earns band 1 rather than band 2.",
+            "reason_hash": "61876f9161f1f0473df54a5850cab0b08a7db766ea35ec891699cd4574e69c14"
+          }
+        ],
+        "reason": "Both eligible dependencies are used in the proof body of ForsQrom.result in an essential, non-artificial way, and neither is a citation-only import. #552 supplies the Grover lower bound and #859 supplies the second moment needed to average it over transcripts. The two reuses are distinct and non-circular, and the allocation does not depend on identity or wallet arrangement. I allocate two bands to #552 and one to #859, three in total, which is the global ceiling. The downstream result's own novelty is the averaging and the numerical bracket. The upper half comes from #460 (not eligible here) a"
+      },
       "dependencies": [
         "pr-552-bb1acaab6432-9b4f0fe11a26",
         "pr-859-d791f589c995-6fd9a01dd819"
       ],
       "report": "reports/pr-1015-0a6db25be6f8-33f1412c12da.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49041368264",
-      "updatedAt": "2026-12-13T03:00:49.129Z",
+      "updatedAt": "2026-12-13T03:00:53.489Z",
       "commentId": 7663984957,
       "needsResume": true
     },
