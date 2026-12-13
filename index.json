@@ -20,13 +20,30 @@
       "impactReserve": "30",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-930-67aaf1983660-4a2383d2e976",
+        "status": "provisional",
+        "budget": 30,
+        "band_points": 10,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-14-0fe451f099e7-41005857ee53",
+            "points": "10",
+            "reason_excerpt": "Useful but replaceable known infrastructure. The credited excerpt supplies the coordinatewise chain-product model Cube k w and rank, together with its LYM inequality. Downstream, these definitions substantively support the rank-versus-support argument and the lower-neighbour bijection used to prove the exact augmentation count; layer membership is used to establish ranks and exclude within-layer comparable pairs. This is more than an import or citation. However, these are standard, readily replaceable foundations, and the LYM inequality is restated as a separate conjunct rather than driving th",
+            "reason_hash": "40c2d2d45a1f131346bf49099d85691919a728b808711b64e78ffa91f967f6b8"
+          }
+        ],
+        "reason": "Award one band, paying 10 points from the downstream result's existing 30-point attribution reserve. The remaining 20 points return to the downstream contributor; the upfront payout and fixed total budget remain unchanged. The model, rank, layer and LYM uses are assessed together rather than split into duplicate awards. No circular attribution is evidenced, and verified use alone does not justify spending the remaining reserve."
+      },
       "dependencies": [
         "pr-14-0fe451f099e7-41005857ee53"
       ],
       "report": "reports/pr-930-67aaf1983660-4a2383d2e976.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49023222168",
-      "updatedAt": "2026-12-13T00:55:22.653Z",
+      "updatedAt": "2026-12-13T00:55:28.541Z",
       "commentId": 7662919580,
       "needsResume": true
     },
