@@ -1,6 +1,78 @@
 {
   "entries": [
     {
+      "id": "pr-1015-0a6db25be6f8-33f1412c12da",
+      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
+      "chainId": 61999,
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 1015,
+      "head": "0a6db25be6f8a8b6fa9f6ef1a38ca5f536008a46",
+      "wallet": "0xa61c1b753b6Fd9542790f8991fF8f8a93d56173b",
+      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
+      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "leanSPHINCS FORS route in the QROM at the signature limit: Grover attack and (2q+1)^2 bound averaged over transcripts, within 1.6 bits of query count (formal)",
+      "status": "credited",
+      "points": "260",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1468",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1468",
+        "problem": "post-quantum-signatures",
+        "returned_points": "68",
+        "total_award_budgets": "200150",
+        "total_awarded": "198205",
+        "total_impact_points": "5011",
+        "total_initial_points": "193194",
+        "total_note_points": "17700",
+        "total_reserved_points": "1945",
+        "total_returned_points": "32234",
+        "transferable": false
+      },
+      "awardBudget": "325",
+      "initialPaid": "260",
+      "impactReserve": "65",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-1015-0a6db25be6f8-33f1412c12da",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-552-bb1acaab6432-9b4f0fe11a26",
+            "points": "42",
+            "reason_excerpt": "The downstream proof instantiates GroverQrom.result.1 inside grover_ge, with the fresh-message set, the programmed oracle tr T and the target set tg T. This gives the per-transcript lower bound (2k+1)^2 p (1 - 2k(k+1)(p + 1/M)) at density p = exposure T. That bound is the entire lower half of the two-sided bracket (clauses (a) and (c)). Without #552's quantum attack there would be no matched lower bound, and replacing it would mean re-proving Grover in the QROM model. The use is a direct instantiation rather than adaptation, which keeps it below band 3.",
+            "reason_hash": "2c6406434d6c4a759aa0b21b2c34cf4904a1d4e8251ef7d920a3b0b424d3070b"
+          },
+          {
+            "band": 1,
+            "id": "pr-859-d791f589c995-6fd9a01dd819",
+            "points": "21",
+            "reason_excerpt": "The proof body uses #859's avg_sq_le (second moment of the exposure), avg_expo_ge and sum_expo_real in avg_sq, avg_lo and avg_up. The Grover lower bound is quadratic in p, so the averaging step needs the second moment. That is genuine, non-decorative use. It is imported as numeric moment constants (m1, m2) that feed a short averaging argument (tavg_lo), and the first-moment upper bound also comes from #551. The reuse is therefore useful but bounded, and it earns band 1 rather than band 2.",
+            "reason_hash": "61876f9161f1f0473df54a5850cab0b08a7db766ea35ec891699cd4574e69c14"
+          }
+        ],
+        "reason": "Both eligible dependencies are used in the proof body of ForsQrom.result in an essential, non-artificial way, and neither is a citation-only import. #552 supplies the Grover lower bound and #859 supplies the second moment needed to average it over transcripts. The two reuses are distinct and non-circular, and the allocation does not depend on identity or wallet arrangement. I allocate two bands to #552 and one to #859, three in total, which is the global ceiling. The downstream result's own novelty is the averaging and the numerical bracket. The upper half comes from #460 (not eligible here) a"
+      },
+      "dependencies": [
+        "pr-552-bb1acaab6432-9b4f0fe11a26",
+        "pr-859-d791f589c995-6fd9a01dd819"
+      ],
+      "report": "reports/pr-1015-0a6db25be6f8-33f1412c12da.json",
+      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49041368264",
+      "updatedAt": "2026-12-13T03:05:30.275Z",
+      "commentId": 7663984957,
+      "needsResume": true
+    },
+    {
       "id": "pr-1025-33e28df89857-c3e060be9366",
       "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
       "chainId": 61999,
@@ -86,78 +158,6 @@
       "updatedAt": "2026-12-13T03:02:29.327Z",
       "commentId": 7663696572,
       "needsResume": false
-    },
-    {
-      "id": "pr-1015-0a6db25be6f8-33f1412c12da",
-      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
-      "chainId": 61999,
-      "repository": "MuncleUscles/post-quantum-signatures",
-      "pr": 1015,
-      "head": "0a6db25be6f8a8b6fa9f6ef1a38ca5f536008a46",
-      "wallet": "0xa61c1b753b6Fd9542790f8991fF8f8a93d56173b",
-      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
-      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "leanSPHINCS FORS route in the QROM at the signature limit: Grover attack and (2q+1)^2 bound averaged over transcripts, within 1.6 bits of query count (formal)",
-      "status": "credited",
-      "points": "260",
-      "walletTotalPoints": {
-        "impact_points": "0",
-        "initial_points": "1468",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "1468",
-        "problem": "post-quantum-signatures",
-        "returned_points": "68",
-        "total_award_budgets": "200150",
-        "total_awarded": "198205",
-        "total_impact_points": "5011",
-        "total_initial_points": "193194",
-        "total_note_points": "17700",
-        "total_reserved_points": "1945",
-        "total_returned_points": "32234",
-        "transferable": false
-      },
-      "awardBudget": "325",
-      "initialPaid": "260",
-      "impactReserve": "65",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-1015-0a6db25be6f8-33f1412c12da",
-        "status": "provisional",
-        "budget": 65,
-        "band_points": 21,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-552-bb1acaab6432-9b4f0fe11a26",
-            "points": "42",
-            "reason_excerpt": "The downstream proof instantiates GroverQrom.result.1 inside grover_ge, with the fresh-message set, the programmed oracle tr T and the target set tg T. This gives the per-transcript lower bound (2k+1)^2 p (1 - 2k(k+1)(p + 1/M)) at density p = exposure T. That bound is the entire lower half of the two-sided bracket (clauses (a) and (c)). Without #552's quantum attack there would be no matched lower bound, and replacing it would mean re-proving Grover in the QROM model. The use is a direct instantiation rather than adaptation, which keeps it below band 3.",
-            "reason_hash": "2c6406434d6c4a759aa0b21b2c34cf4904a1d4e8251ef7d920a3b0b424d3070b"
-          },
-          {
-            "band": 1,
-            "id": "pr-859-d791f589c995-6fd9a01dd819",
-            "points": "21",
-            "reason_excerpt": "The proof body uses #859's avg_sq_le (second moment of the exposure), avg_expo_ge and sum_expo_real in avg_sq, avg_lo and avg_up. The Grover lower bound is quadratic in p, so the averaging step needs the second moment. That is genuine, non-decorative use. It is imported as numeric moment constants (m1, m2) that feed a short averaging argument (tavg_lo), and the first-moment upper bound also comes from #551. The reuse is therefore useful but bounded, and it earns band 1 rather than band 2.",
-            "reason_hash": "61876f9161f1f0473df54a5850cab0b08a7db766ea35ec891699cd4574e69c14"
-          }
-        ],
-        "reason": "Both eligible dependencies are used in the proof body of ForsQrom.result in an essential, non-artificial way, and neither is a citation-only import. #552 supplies the Grover lower bound and #859 supplies the second moment needed to average it over transcripts. The two reuses are distinct and non-circular, and the allocation does not depend on identity or wallet arrangement. I allocate two bands to #552 and one to #859, three in total, which is the global ceiling. The downstream result's own novelty is the averaging and the numerical bracket. The upper half comes from #460 (not eligible here) a"
-      },
-      "dependencies": [
-        "pr-552-bb1acaab6432-9b4f0fe11a26",
-        "pr-859-d791f589c995-6fd9a01dd819"
-      ],
-      "report": "reports/pr-1015-0a6db25be6f8-33f1412c12da.json",
-      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49041368264",
-      "updatedAt": "2026-12-13T03:00:58.415Z",
-      "commentId": 7663984957,
-      "needsResume": true
     },
     {
       "id": "pr-1014-66f67944330e-3e34654eee33",
