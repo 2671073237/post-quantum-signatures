@@ -1,6 +1,70 @@
 {
   "entries": [
     {
+      "id": "pr-930-67aaf1983660-4a2383d2e976",
+      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
+      "chainId": 61999,
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 930,
+      "head": "67aaf19836603009e1ef70cac382110d73686ac4",
+      "wallet": "0x2Bfd15650682e957701CdC2F6a5D55CBe6F5c686",
+      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
+      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Q-tolerant encodings on [w]^k: exceeding Sperner capacity costs exactly floor(k/2)+1 comparable pairs per codeword, independent of chain length",
+      "status": "credited",
+      "points": "120",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2539",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "2539",
+        "problem": "post-quantum-signatures",
+        "returned_points": "399",
+        "total_award_budgets": "192700",
+        "total_awarded": "190790",
+        "total_impact_points": "4887",
+        "total_initial_points": "185903",
+        "total_note_points": "17700",
+        "total_reserved_points": "1910",
+        "total_returned_points": "30903",
+        "transferable": false
+      },
+      "awardBudget": "150",
+      "initialPaid": "120",
+      "impactReserve": "30",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-930-67aaf1983660-4a2383d2e976",
+        "status": "provisional",
+        "budget": 30,
+        "band_points": 10,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-14-0fe451f099e7-41005857ee53",
+            "points": "10",
+            "reason_excerpt": "Useful but replaceable known infrastructure. The credited excerpt supplies the coordinatewise chain-product model Cube k w and rank, together with its LYM inequality. Downstream, these definitions substantively support the rank-versus-support argument and the lower-neighbour bijection used to prove the exact augmentation count; layer membership is used to establish ranks and exclude within-layer comparable pairs. This is more than an import or citation. However, these are standard, readily replaceable foundations, and the LYM inequality is restated as a separate conjunct rather than driving th",
+            "reason_hash": "40c2d2d45a1f131346bf49099d85691919a728b808711b64e78ffa91f967f6b8"
+          }
+        ],
+        "reason": "Award one band, paying 10 points from the downstream result's existing 30-point attribution reserve. The remaining 20 points return to the downstream contributor; the upfront payout and fixed total budget remain unchanged. The model, rank, layer and LYM uses are assessed together rather than split into duplicate awards. No circular attribution is evidenced, and verified use alone does not justify spending the remaining reserve."
+      },
+      "dependencies": [
+        "pr-14-0fe451f099e7-41005857ee53"
+      ],
+      "report": "reports/pr-930-67aaf1983660-4a2383d2e976.json",
+      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49023222168",
+      "updatedAt": "2026-12-13T01:00:06.688Z",
+      "commentId": 7662919580,
+      "needsResume": true
+    },
+    {
       "id": "pr-976-303e1305621a-8fece87e62c4",
       "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
       "chainId": 61999,
@@ -93,70 +157,6 @@
       "updatedAt": "2026-12-13T00:58:24.581Z",
       "commentId": 7661055470,
       "needsResume": false
-    },
-    {
-      "id": "pr-930-67aaf1983660-4a2383d2e976",
-      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
-      "chainId": 61999,
-      "repository": "MuncleUscles/post-quantum-signatures",
-      "pr": 930,
-      "head": "67aaf19836603009e1ef70cac382110d73686ac4",
-      "wallet": "0x2Bfd15650682e957701CdC2F6a5D55CBe6F5c686",
-      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
-      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Q-tolerant encodings on [w]^k: exceeding Sperner capacity costs exactly floor(k/2)+1 comparable pairs per codeword, independent of chain length",
-      "status": "credited",
-      "points": "120",
-      "walletTotalPoints": {
-        "impact_points": "0",
-        "initial_points": "2539",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "300",
-        "points": "2539",
-        "problem": "post-quantum-signatures",
-        "returned_points": "399",
-        "total_award_budgets": "192700",
-        "total_awarded": "190790",
-        "total_impact_points": "4887",
-        "total_initial_points": "185903",
-        "total_note_points": "17700",
-        "total_reserved_points": "1910",
-        "total_returned_points": "30903",
-        "transferable": false
-      },
-      "awardBudget": "150",
-      "initialPaid": "120",
-      "impactReserve": "30",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-930-67aaf1983660-4a2383d2e976",
-        "status": "provisional",
-        "budget": 30,
-        "band_points": 10,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 1,
-            "id": "pr-14-0fe451f099e7-41005857ee53",
-            "points": "10",
-            "reason_excerpt": "Useful but replaceable known infrastructure. The credited excerpt supplies the coordinatewise chain-product model Cube k w and rank, together with its LYM inequality. Downstream, these definitions substantively support the rank-versus-support argument and the lower-neighbour bijection used to prove the exact augmentation count; layer membership is used to establish ranks and exclude within-layer comparable pairs. This is more than an import or citation. However, these are standard, readily replaceable foundations, and the LYM inequality is restated as a separate conjunct rather than driving th",
-            "reason_hash": "40c2d2d45a1f131346bf49099d85691919a728b808711b64e78ffa91f967f6b8"
-          }
-        ],
-        "reason": "Award one band, paying 10 points from the downstream result's existing 30-point attribution reserve. The remaining 20 points return to the downstream contributor; the upfront payout and fixed total budget remain unchanged. The model, rank, layer and LYM uses are assessed together rather than split into duplicate awards. No circular attribution is evidenced, and verified use alone does not justify spending the remaining reserve."
-      },
-      "dependencies": [
-        "pr-14-0fe451f099e7-41005857ee53"
-      ],
-      "report": "reports/pr-930-67aaf1983660-4a2383d2e976.json",
-      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49023222168",
-      "updatedAt": "2026-12-13T00:55:35.065Z",
-      "commentId": 7662919580,
-      "needsResume": true
     },
     {
       "id": "pr-926-a51e1407ff4b-f7e6d539f694",
