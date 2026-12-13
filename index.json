@@ -1,6 +1,78 @@
 {
   "entries": [
     {
+      "id": "pr-1210-fa834139f1d3-0aed9a26bf3f",
+      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
+      "chainId": 61999,
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 1210,
+      "head": "fa834139f1d350885768d2e15fc01e62090c7457",
+      "wallet": "0xa61c1b753b6Fd9542790f8991fF8f8a93d56173b",
+      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
+      "protocolCommit": "4990e5ece1aba32062c71b1264b27c75ac70ccbf",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "#497's QROM hidden-seed bound is tight: phase-kickback Grover attains 2q sqrt|S| exactly at q = 1 and to first order; 2^62 queries move 7/32 (formal)",
+      "status": "credited",
+      "points": "260",
+      "walletTotalPoints": {
+        "impact_points": "107",
+        "initial_points": "1730",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1837",
+        "problem": "post-quantum-signatures",
+        "returned_points": "70",
+        "total_award_budgets": "236925",
+        "total_awarded": "234980",
+        "total_impact_points": "5479",
+        "total_initial_points": "229501",
+        "total_note_points": "17700",
+        "total_reserved_points": "1945",
+        "total_returned_points": "39121",
+        "transferable": false
+      },
+      "awardBudget": "325",
+      "initialPaid": "260",
+      "impactReserve": "65",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-1210-fa834139f1d3-0aed9a26bf3f",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-497-805db8c35d8a-c9e6f895876e",
+            "points": "21",
+            "reason_excerpt": "The downstream proof applies the hidden-seed state-distance bound to its explicit attack, supplying the upper half of the two-sided tightness inequality; its probability definition also specifies the event-change quantity. This is meaningful mathematical reuse, not merely citing the bound being studied. The bound is nevertheless replaceable known hybrid infrastructure, warranting modest impact rather than discovery credit.",
+            "reason_hash": "95f9201f985f6499e61d3a2422017323e346eed95cdfc8c58e613913838c291c"
+          },
+          {
+            "band": 1,
+            "id": "pr-552-bb1acaab6432-9b4f0fe11a26",
+            "points": "21",
+            "reason_excerpt": "The diffusion operator implements the attack's steps; its norm and subtraction lemmas establish admissibility. The reused amplitude recursion and quantitative bounds supply the state-distance and event-change lower bounds. These are substantive uses beyond imports or attribution wrappers, but they remain replaceable infrastructure for standard Grover mathematics, supporting a modest award.",
+            "reason_hash": "a69efb5f97fefd01ed44f2c2f6f19022ac65e2e6f14a2ae1bab9be6a4b0f8169"
+          }
+        ],
+        "reason": "Award two bands total: 42 points from the existing 65-point reserve, returning 23 points to the downstream contributor without changing the upfront payout. The dependencies serve distinct roles: the comparison upper bound and the attack's dynamics and lower estimates. The downstream one-call phase-kickback construction and tightness analysis are a genuine extension, not evidence of artificial splitting, circular attribution, or duplication. No credit is assigned merely for theorem-use wrappers, citations, or identity arrangements, and the evidence does not justify spending the third band."
+      },
+      "dependencies": [
+        "pr-497-805db8c35d8a-c9e6f895876e",
+        "pr-552-bb1acaab6432-9b4f0fe11a26"
+      ],
+      "report": "reports/pr-1210-fa834139f1d3-0aed9a26bf3f.json",
+      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49160571096",
+      "updatedAt": "2026-12-13T22:03:59.688Z",
+      "commentId": 7675369093,
+      "needsResume": true
+    },
+    {
       "id": "pr-1216-31255aad71af-05ad79ac2424",
       "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
       "chainId": 61999,
@@ -118,78 +190,6 @@
       "updatedAt": "2026-12-13T21:59:28.696Z",
       "commentId": 7676882375,
       "needsResume": false
-    },
-    {
-      "id": "pr-1210-fa834139f1d3-0aed9a26bf3f",
-      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
-      "chainId": 61999,
-      "repository": "MuncleUscles/post-quantum-signatures",
-      "pr": 1210,
-      "head": "fa834139f1d350885768d2e15fc01e62090c7457",
-      "wallet": "0xa61c1b753b6Fd9542790f8991fF8f8a93d56173b",
-      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
-      "protocolCommit": "4990e5ece1aba32062c71b1264b27c75ac70ccbf",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "#497's QROM hidden-seed bound is tight: phase-kickback Grover attains 2q sqrt|S| exactly at q = 1 and to first order; 2^62 queries move 7/32 (formal)",
-      "status": "credited",
-      "points": "260",
-      "walletTotalPoints": {
-        "impact_points": "107",
-        "initial_points": "1730",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "1837",
-        "problem": "post-quantum-signatures",
-        "returned_points": "70",
-        "total_award_budgets": "236925",
-        "total_awarded": "234980",
-        "total_impact_points": "5479",
-        "total_initial_points": "229501",
-        "total_note_points": "17700",
-        "total_reserved_points": "1945",
-        "total_returned_points": "39121",
-        "transferable": false
-      },
-      "awardBudget": "325",
-      "initialPaid": "260",
-      "impactReserve": "65",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-1210-fa834139f1d3-0aed9a26bf3f",
-        "status": "provisional",
-        "budget": 65,
-        "band_points": 21,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 1,
-            "id": "pr-497-805db8c35d8a-c9e6f895876e",
-            "points": "21",
-            "reason_excerpt": "The downstream proof applies the hidden-seed state-distance bound to its explicit attack, supplying the upper half of the two-sided tightness inequality; its probability definition also specifies the event-change quantity. This is meaningful mathematical reuse, not merely citing the bound being studied. The bound is nevertheless replaceable known hybrid infrastructure, warranting modest impact rather than discovery credit.",
-            "reason_hash": "95f9201f985f6499e61d3a2422017323e346eed95cdfc8c58e613913838c291c"
-          },
-          {
-            "band": 1,
-            "id": "pr-552-bb1acaab6432-9b4f0fe11a26",
-            "points": "21",
-            "reason_excerpt": "The diffusion operator implements the attack's steps; its norm and subtraction lemmas establish admissibility. The reused amplitude recursion and quantitative bounds supply the state-distance and event-change lower bounds. These are substantive uses beyond imports or attribution wrappers, but they remain replaceable infrastructure for standard Grover mathematics, supporting a modest award.",
-            "reason_hash": "a69efb5f97fefd01ed44f2c2f6f19022ac65e2e6f14a2ae1bab9be6a4b0f8169"
-          }
-        ],
-        "reason": "Award two bands total: 42 points from the existing 65-point reserve, returning 23 points to the downstream contributor without changing the upfront payout. The dependencies serve distinct roles: the comparison upper bound and the attack's dynamics and lower estimates. The downstream one-call phase-kickback construction and tightness analysis are a genuine extension, not evidence of artificial splitting, circular attribution, or duplication. No credit is assigned merely for theorem-use wrappers, citations, or identity arrangements, and the evidence does not justify spending the third band."
-      },
-      "dependencies": [
-        "pr-497-805db8c35d8a-c9e6f895876e",
-        "pr-552-bb1acaab6432-9b4f0fe11a26"
-      ],
-      "report": "reports/pr-1210-fa834139f1d3-0aed9a26bf3f.json",
-      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49160571096",
-      "updatedAt": "2026-12-13T21:57:52.143Z",
-      "commentId": 7675369093,
-      "needsResume": true
     },
     {
       "id": "pr-1207-9698660cbf46-797f4fb30a8b",
