@@ -20,14 +20,38 @@
       "impactReserve": "30",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1235-2431337b311a-70079833a8d3",
+        "status": "provisional",
+        "budget": 30,
+        "band_points": 10,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-503-dde02afd3c78-aca61c6b4720",
+            "points": "20",
+            "reason_excerpt": "Substantive reuse: its pruned path, key-generation and signing definitions are the targets of the downstream implementation-equivalence proofs. Its correctness theorem then supplies acceptance of in-range signatures and full-range agreement with the pinned specification. Replacing it would require re-establishing these range-sensitive correctness results, not merely changing an interface or citation.",
+            "reason_hash": "5aec334e8163c2fd8ff5d2aa4b58637695c6f04ea7008d7927312e65525e1ad8"
+          },
+          {
+            "band": 1,
+            "id": "pr-1116-a1ce41f60398-ce6984d6dc09",
+            "points": "10",
+            "reason_excerpt": "Concrete implementation infrastructure is reused: wotsSignR is embedded in the downstream signer, its equivalence to otsSign establishes signing agreement, and verifyR equivalence transfers specification acceptance to the Rust verifier model. This avoids assuming the specification's signer in place of the implementation. One band recognizes this narrower bridge within the shared three-band ceiling, with priority given to the pruned-key correctness foundation.",
+            "reason_hash": "42f66b84b888b1caf1af29f6d46083be8e4b4a6cbd28f57e7c4b1dbdc5d3326d"
+          }
+        ],
+        "reason": "The verified proof-body uses establish complementary mathematical roles, not citation-only dependence. The earlier pruned-key correctness result and signer/verifier equivalences are extended by new tree-construction, cache-reading and whole-signer proofs; the evidence does not establish artificial splitting, circular attribution or duplication of the downstream result. Neither dependency demonstrates unusually strong impact warranting band3. Three bands allocate 30 points from the existing reserve; the 120-point upfront payout and fixed 150-point total remain unchanged. No recursive attributio"
+      },
       "dependencies": [
         "pr-503-dde02afd3c78-aca61c6b4720",
         "pr-1116-a1ce41f60398-ce6984d6dc09"
       ],
       "report": "reports/pr-1235-2431337b311a-70079833a8d3.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49160571096",
-      "updatedAt": "2026-12-13T23:36:16.802Z",
+      "updatedAt": "2026-12-13T23:36:20.796Z",
       "commentId": 7680204820,
       "needsResume": true
     },
