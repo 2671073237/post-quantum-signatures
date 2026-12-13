@@ -20,14 +20,38 @@
       "impactReserve": "65",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1210-fa834139f1d3-0aed9a26bf3f",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-497-805db8c35d8a-c9e6f895876e",
+            "points": "21",
+            "reason_excerpt": "The downstream proof applies the hidden-seed state-distance bound to its explicit attack, supplying the upper half of the two-sided tightness inequality; its probability definition also specifies the event-change quantity. This is meaningful mathematical reuse, not merely citing the bound being studied. The bound is nevertheless replaceable known hybrid infrastructure, warranting modest impact rather than discovery credit.",
+            "reason_hash": "95f9201f985f6499e61d3a2422017323e346eed95cdfc8c58e613913838c291c"
+          },
+          {
+            "band": 1,
+            "id": "pr-552-bb1acaab6432-9b4f0fe11a26",
+            "points": "21",
+            "reason_excerpt": "The diffusion operator implements the attack's steps; its norm and subtraction lemmas establish admissibility. The reused amplitude recursion and quantitative bounds supply the state-distance and event-change lower bounds. These are substantive uses beyond imports or attribution wrappers, but they remain replaceable infrastructure for standard Grover mathematics, supporting a modest award.",
+            "reason_hash": "a69efb5f97fefd01ed44f2c2f6f19022ac65e2e6f14a2ae1bab9be6a4b0f8169"
+          }
+        ],
+        "reason": "Award two bands total: 42 points from the existing 65-point reserve, returning 23 points to the downstream contributor without changing the upfront payout. The dependencies serve distinct roles: the comparison upper bound and the attack's dynamics and lower estimates. The downstream one-call phase-kickback construction and tightness analysis are a genuine extension, not evidence of artificial splitting, circular attribution, or duplication. No credit is assigned merely for theorem-use wrappers, citations, or identity arrangements, and the evidence does not justify spending the third band."
+      },
       "dependencies": [
         "pr-497-805db8c35d8a-c9e6f895876e",
         "pr-552-bb1acaab6432-9b4f0fe11a26"
       ],
       "report": "reports/pr-1210-fa834139f1d3-0aed9a26bf3f.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49160571096",
-      "updatedAt": "2026-12-13T21:57:42.923Z",
+      "updatedAt": "2026-12-13T21:57:46.812Z",
       "commentId": 7675369093,
       "needsResume": true
     },
