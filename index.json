@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Exact minimal radix-16 WOTS+C chain counts 34/50/66 at 128/192/256 bits vs SLH-DSA 35/51/67",
       "status": "credited",
-      "points": "260",
+      "points": "283",
       "walletTotalPoints": {
         "impact_points": "0",
         "initial_points": "260",
@@ -35,15 +35,15 @@
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "23",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-1072-8878424a0b88-b5bfd8f68278",
-        "status": "provisional",
+        "status": "settled",
         "budget": 65,
         "band_points": 21,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "42",
+        "returned_points": "23",
         "allocations": [
           {
             "band": 2,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-1072-8878424a0b88-b5bfd8f68278.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49088058458",
-      "updatedAt": "2026-12-13T08:59:13.238Z",
+      "updatedAt": "2026-12-13T08:59:18.983Z",
       "commentId": 7668186781,
       "needsResume": true
     },
