@@ -15,6 +15,23 @@
       "title": "Exact XMSS subtree revocation cover law: any compromised leaf interval is revoked by at most 2H-2 subtree roots, optimally, with no false positives",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "850",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "850",
+        "problem": "post-quantum-signatures",
+        "returned_points": "170",
+        "total_award_budgets": "213675",
+        "total_awarded": "211795",
+        "total_impact_points": "5116",
+        "total_initial_points": "206679",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "34899",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1061-1b4a16f59f66-47a6ffdbcf26.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49097677968",
-      "updatedAt": "2026-12-13T10:29:28.163Z",
+      "updatedAt": "2026-12-13T10:29:32.144Z",
       "commentId": 7669904326,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1043-53d94d8ce417-4bceedc8620b",
