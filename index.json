@@ -20,13 +20,30 @@
       "impactReserve": "45",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1069-8ef75f1b270f-0367a9d55715",
+        "status": "provisional",
+        "budget": 45,
+        "band_points": 15,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-532-d943fbe24b94-22d4e1c1d832",
+            "points": "15",
+            "reason_excerpt": "Useful, replaceable known infrastructure is substantively reused. The downstream proof applies the exact MultiKey.result artifact to its ask-each-key adversary, with N*Qs signing requests, and uses the dependency's multiScheme, keyLog and fixed-permutation machinery to transfer the multi-key bound through a proved transcript coupling. This supplies the existential-security bound rather than merely a citation or import. The reduction is known mathematics and could be reproved directly; the separate recombination dichotomy does not depend on this bound. One infrastructure band is justified, with",
+            "reason_hash": "327e5da632962f6db68c77db21fb290bcfc0a110e92135986c6f06877b9b5a89"
+          }
+        ],
+        "reason": "Award one band, paying 15 points from the existing 45-point downstream attribution reserve. The evidence establishes meaningful mathematical reuse, but not unusually strong impact or reuse warranting credit beyond known infrastructure. The downstream contribution adds scheme-specific coupling, cost accounting and a separate freshness analysis, so the evidence does not indicate merely artificial splitting or circular attribution. The remaining 30 reserve points return to the downstream contributor; the existing upfront payout is unchanged, with no additional issuance or recursive propagation."
+      },
       "dependencies": [
         "pr-532-d943fbe24b94-22d4e1c1d832"
       ],
       "report": "reports/pr-1069-8ef75f1b270f-0367a9d55715.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49111377372",
-      "updatedAt": "2026-12-13T14:02:04.802Z",
+      "updatedAt": "2026-12-13T14:02:09.407Z",
       "commentId": 7673113158,
       "needsResume": true
     },
