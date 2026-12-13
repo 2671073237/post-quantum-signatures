@@ -20,13 +20,30 @@
       "impactReserve": "30",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1004-425c93478edd-65afb6b8e025",
+        "status": "provisional",
+        "budget": 30,
+        "band_points": 10,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-586-fb546b12463f-6f094b1c741e",
+            "points": "10",
+            "reason_excerpt": "Concrete reuse goes beyond an import: the downstream costs_hash proof extracts the exact sponge-block count from SphincsPermCount.result, then uses it to establish seed, parameter, tweakable-hash and leaf costs. The unchanged Cnt/tick/Costs model and bind, sequenceFin, walk and map cost lemmas compose these counts throughout key generation and signing. This is useful but replaceable known counting infrastructure, not discovery of the downstream tree, path or trial-index laws.",
+            "reason_hash": "12276a03006cb75cc6074ee585d7b0b7ba2e041891a2495efaa17c0546ea5fca"
+          }
+        ],
+        "reason": "Award one band (10 points) for demonstrated infrastructure impact. The dependency's leanSPHINCS verifier totals are not themselves reused to obtain the leanXMSS totals; the reused content is general hash accounting and cost composition. The evidence therefore does not justify band2 or band3. No additional award is justified by citations, related parallel results or splitting the reused infrastructure into multiple components. No circular attribution is evidenced. The remaining 20 reserve points return to the downstream contributor; the existing 120-point upfront payout remains unchanged, with "
+      },
       "dependencies": [
         "pr-586-fb546b12463f-6f094b1c741e"
       ],
       "report": "reports/pr-1004-425c93478edd-65afb6b8e025.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49023222168",
-      "updatedAt": "2026-12-13T02:13:50.598Z",
+      "updatedAt": "2026-12-13T02:13:57.654Z",
       "commentId": 7662690491,
       "needsResume": true
     },
