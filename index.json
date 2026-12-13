@@ -15,6 +15,23 @@
       "title": "Hash-predicate grinding keeps SUF-CMA in leanVM's random-permutation game: retrying a signer until a Keccak-256 predicate holds costs no bits (formal)",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "93",
+        "initial_points": "5132",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "5225",
+        "problem": "post-quantum-signatures",
+        "returned_points": "952",
+        "total_award_budgets": "202225",
+        "total_awarded": "200345",
+        "total_impact_points": "5074",
+        "total_initial_points": "195271",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "32651",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1037-8794f30e0d1c-45e4e37078b7.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49041368264",
-      "updatedAt": "2026-12-13T03:38:02.620Z",
+      "updatedAt": "2026-12-13T03:38:06.806Z",
       "commentId": 7664446269,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-924-46989a75f62a-6d319c1531de",
