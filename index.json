@@ -15,6 +15,23 @@
       "title": "Exact register frontier for hash-tree evaluation: Strahler number is necessary and sufficient, full height-h XMSS/FORS tree needs exactly h+1 slots (formal)",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "225",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "225",
+        "problem": "post-quantum-signatures",
+        "returned_points": "45",
+        "total_award_budgets": "206575",
+        "total_awarded": "204695",
+        "total_impact_points": "5074",
+        "total_initial_points": "199621",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "33521",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1091-451de984ad4e-f15baf957edc.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49072826208",
-      "updatedAt": "2026-12-13T05:44:37.973Z",
+      "updatedAt": "2026-12-13T05:44:42.197Z",
       "commentId": 7666634339,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1043-53d94d8ce417-4bceedc8620b",
