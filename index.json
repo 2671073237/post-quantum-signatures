@@ -15,6 +15,23 @@
       "title": "Exact separable strictly-convex cost minimum of constant-sum WOTS+C layers: balanced words are the unique minimizer profile",
       "status": "credited",
       "points": "650",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "650",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "650",
+        "problem": "post-quantum-signatures",
+        "returned_points": "130",
+        "total_award_budgets": "238375",
+        "total_awarded": "236495",
+        "total_impact_points": "5521",
+        "total_initial_points": "230974",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "39434",
+        "transferable": false
+      },
       "awardBudget": "650",
       "initialPaid": "520",
       "impactReserve": "130",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1216-31255aad71af-05ad79ac2424.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49160571096",
-      "updatedAt": "2026-12-13T22:14:59.719Z",
+      "updatedAt": "2026-12-13T22:15:04.252Z",
       "commentId": 7674927562,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1157-a6e212881858-e1e5f03b2e94",
