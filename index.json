@@ -15,6 +15,23 @@
       "title": "WOTS+C adaptor pre-signatures: extraction vs malleability dichotomy",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "325",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "325",
+        "problem": "post-quantum-signatures",
+        "returned_points": "65",
+        "total_award_budgets": "218025",
+        "total_awarded": "216145",
+        "total_impact_points": "5131",
+        "total_initial_points": "211014",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "35754",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1095-04192db6f073-e5c035afa34e.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49111377372",
-      "updatedAt": "2026-12-13T14:33:02.896Z",
+      "updatedAt": "2026-12-13T14:33:07.055Z",
       "commentId": 7667237525,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1059-59d9d8c41a8d-664c8e9fbb43",
