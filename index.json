@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact below-certainty capacity for randomized hash chains, arbitrary query families and a strict two-chain separation",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-996-77318819b282-9283577b2527"
+      ],
       "report": "reports/pr-1142-7cc7477ea50c-db9cb9cf842d.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49127232983",
-      "updatedAt": "2026-12-13T17:42:38.682Z",
+      "updatedAt": "2026-12-13T17:42:42.867Z",
       "commentId": 7669677223,
       "needsResume": true
     },
