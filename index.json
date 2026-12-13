@@ -15,6 +15,23 @@
       "title": "Exact cyclic-rotation orbit census of constant-sum WOTS+C layers",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "post-quantum-signatures",
+        "returned_points": "30",
+        "total_award_budgets": "234875",
+        "total_awarded": "232995",
+        "total_impact_points": "5479",
+        "total_initial_points": "227516",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "38776",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1199-643043d1f06d-8a395bcabf07.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49160571096",
-      "updatedAt": "2026-12-13T21:17:17.941Z",
+      "updatedAt": "2026-12-13T21:17:22.228Z",
       "commentId": 7674209775,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1161-1f496db57f2d-3112234d162e",
