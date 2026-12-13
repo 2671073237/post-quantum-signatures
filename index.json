@@ -15,6 +15,23 @@
       "title": "Exact OptimalOTS byte packing: bytesOfBits of toBits equals bytesOfVector, with exact truncation codec",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "post-quantum-signatures",
+        "returned_points": "30",
+        "total_award_budgets": "215525",
+        "total_awarded": "213645",
+        "total_impact_points": "5116",
+        "total_initial_points": "208529",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "35269",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1048-9c76ecacf5e0-3c584a0318ed.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49111377372",
-      "updatedAt": "2026-12-13T13:15:54.397Z",
+      "updatedAt": "2026-12-13T13:15:58.620Z",
       "commentId": 7668893419,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1055-0293a2bbe1f4-06f57d793832",
