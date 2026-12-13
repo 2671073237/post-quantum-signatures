@@ -15,13 +15,30 @@
       "title": "Exact varint encoding frontier for PQ signature wire lengths: prefix-free LEB128, length intervals, and the Kraft defect",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "post-quantum-signatures",
+        "returned_points": "30",
+        "total_award_budgets": "214675",
+        "total_awarded": "212795",
+        "total_impact_points": "5116",
+        "total_initial_points": "207679",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "35099",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1064-aebe1506fa8b-29deca1e1d1c.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49108588719",
-      "updatedAt": "2026-12-13T12:20:36.410Z",
+      "updatedAt": "2026-12-13T12:20:41.605Z",
       "commentId": 7666659135,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1060-8555125eaca1-3ed04bc412ea",
