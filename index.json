@@ -1,6 +1,34 @@
 {
   "entries": [
     {
+      "id": "pr-608-85baa25d9483-c462268e4ccc",
+      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
+      "chainId": 61999,
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 608,
+      "head": "85baa25d94838f2b48dc7f682a5f2ce0882ce5cd",
+      "wallet": "0x1583c6919D56A2eA15B1E594987Db29442EdE7Fb",
+      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
+      "protocolCommit": "4990e5ece1aba32062c71b1264b27c75ac70ccbf",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "The global SPHINCS- full-word signature-size minima are exactly 2,792 bytes at 2^16 and 3,000 bytes at 2^20 queries (hosted replay, option a + keyrefs)",
+      "status": "provisional",
+      "points": "0",
+      "impact": null,
+      "dependencies": [
+        "pr-387-0d2792ab9d07-8d207b462445",
+        "pr-181-b10a5eb1ace1-59e1066f8702",
+        "pr-188-e3fff8d71526-324c24aa719f",
+        "pr-211-b434f4d61cf8-08c4428156b6"
+      ],
+      "report": "reports/pr-608-85baa25d9483-c462268e4ccc.json",
+      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49127232983",
+      "updatedAt": "2026-12-13T18:27:08.795Z",
+      "commentId": 7677410259,
+      "needsResume": true
+    },
+    {
       "id": "pr-1151-6bf6ce464b06-2d39fc1066eb",
       "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
       "chainId": 61999,
@@ -117,34 +145,6 @@
       "updatedAt": "2026-12-13T18:23:22.441Z",
       "commentId": 7670332368,
       "needsResume": false
-    },
-    {
-      "id": "pr-608-85baa25d9483-c462268e4ccc",
-      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
-      "chainId": 61999,
-      "repository": "MuncleUscles/post-quantum-signatures",
-      "pr": 608,
-      "head": "85baa25d94838f2b48dc7f682a5f2ce0882ce5cd",
-      "wallet": "0x1583c6919D56A2eA15B1E594987Db29442EdE7Fb",
-      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
-      "protocolCommit": "4990e5ece1aba32062c71b1264b27c75ac70ccbf",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "The global SPHINCS- full-word signature-size minima are exactly 2,792 bytes at 2^16 and 3,000 bytes at 2^20 queries (hosted replay, option a + keyrefs)",
-      "status": "provisional",
-      "points": "0",
-      "impact": null,
-      "dependencies": [
-        "pr-387-0d2792ab9d07-8d207b462445",
-        "pr-181-b10a5eb1ace1-59e1066f8702",
-        "pr-188-e3fff8d71526-324c24aa719f",
-        "pr-211-b434f4d61cf8-08c4428156b6"
-      ],
-      "report": "reports/pr-608-85baa25d9483-c462268e4ccc.json",
-      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49127232983",
-      "updatedAt": "2026-12-13T18:22:49.729Z",
-      "commentId": 7677410259,
-      "needsResume": true
     },
     {
       "id": "pr-1148-474d27151f31-9e54be427a24",
