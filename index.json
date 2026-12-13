@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Verifier-optimal radix-16 WOTS+C endpoint at minimal chains 34/50/66: exactly 211/326/442 verifier steps",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-1072-8878424a0b88-b5bfd8f68278"
+      ],
       "report": "reports/pr-1151-6bf6ce464b06-2d39fc1066eb.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49127232983",
-      "updatedAt": "2026-12-13T18:17:46.066Z",
+      "updatedAt": "2026-12-13T18:17:50.653Z",
       "commentId": 7670528066,
       "needsResume": true
     },
