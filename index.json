@@ -15,6 +15,23 @@
       "title": "Fault-tolerant FORS verification collapse: each tolerated root mismatch deletes one tree from the forgery exponent",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "post-quantum-signatures",
+        "returned_points": "30",
+        "total_award_budgets": "211250",
+        "total_awarded": "209370",
+        "total_impact_points": "5116",
+        "total_initial_points": "204254",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "34414",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-992-7995f316de76-610388b6ee7f.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49088058458",
-      "updatedAt": "2026-12-13T08:59:54.814Z",
+      "updatedAt": "2026-12-13T08:59:58.801Z",
       "commentId": 7668656676,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1072-8878424a0b88-b5bfd8f68278",
