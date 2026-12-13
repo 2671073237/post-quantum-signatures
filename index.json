@@ -1,6 +1,32 @@
 {
   "entries": [
     {
+      "id": "pr-1235-2431337b311a-70079833a8d3",
+      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
+      "chainId": 61999,
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 1235,
+      "head": "2431337b311ace48dbe1ad3c542968a55c3fa192",
+      "wallet": "0x61A20910667331e7507e2c3B7442816D82446601",
+      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
+      "protocolCommit": "e204198e7189fc48569d4cdd5b3ca55501d00057",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "leanXMSS in Rust on every key range: tree, key generation and whole signer are #503's pruned key, and the Rust verifier accepts every Rust signature (formal)",
+      "status": "provisional",
+      "points": "0",
+      "impact": null,
+      "dependencies": [
+        "pr-503-dde02afd3c78-aca61c6b4720",
+        "pr-1116-a1ce41f60398-ce6984d6dc09"
+      ],
+      "report": "reports/pr-1235-2431337b311a-70079833a8d3.json",
+      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49160571096",
+      "updatedAt": "2026-12-13T23:32:32.380Z",
+      "commentId": 7680204820,
+      "needsResume": true
+    },
+    {
       "id": "pr-1238-f6f27600080d-9893f2465f7f",
       "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
       "chainId": 61999,
@@ -86,32 +112,6 @@
       "updatedAt": "2026-12-13T23:29:53.804Z",
       "commentId": 7677431916,
       "needsResume": false
-    },
-    {
-      "id": "pr-1235-2431337b311a-70079833a8d3",
-      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
-      "chainId": 61999,
-      "repository": "MuncleUscles/post-quantum-signatures",
-      "pr": 1235,
-      "head": "2431337b311ace48dbe1ad3c542968a55c3fa192",
-      "wallet": "0x61A20910667331e7507e2c3B7442816D82446601",
-      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
-      "protocolCommit": "e204198e7189fc48569d4cdd5b3ca55501d00057",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "leanXMSS in Rust on every key range: tree, key generation and whole signer are #503's pruned key, and the Rust verifier accepts every Rust signature (formal)",
-      "status": "provisional",
-      "points": "0",
-      "impact": null,
-      "dependencies": [
-        "pr-503-dde02afd3c78-aca61c6b4720",
-        "pr-1116-a1ce41f60398-ce6984d6dc09"
-      ],
-      "report": "reports/pr-1235-2431337b311a-70079833a8d3.json",
-      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49160571096",
-      "updatedAt": "2026-12-13T23:28:38.704Z",
-      "commentId": 7680204820,
-      "needsResume": true
     },
     {
       "id": "pr-1234-f12d6c66d1b0-6753194e5e9b",
