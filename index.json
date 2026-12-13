@@ -15,13 +15,30 @@
       "title": "Exact hinted-loader boundary: OptimalOTS loadView agrees with initialState at signature length, length registers exact with sentinel collision at 5505 bits",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "post-quantum-signatures",
+        "returned_points": "30",
+        "total_award_budgets": "240825",
+        "total_awarded": "238915",
+        "total_impact_points": "5563",
+        "total_initial_points": "233352",
+        "total_note_points": "17700",
+        "total_reserved_points": "1910",
+        "total_returned_points": "39852",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1238-f6f27600080d-9893f2465f7f.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49160571096",
-      "updatedAt": "2026-12-13T23:38:00.303Z",
+      "updatedAt": "2026-12-13T23:38:06.001Z",
       "commentId": 7676683536,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1235-2431337b311a-70079833a8d3",
