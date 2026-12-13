@@ -15,6 +15,23 @@
       "title": "Adaptive distinct-key FORS exposure over random signing logs: one key above and two below the 128-bit threshold at the leanSPHINCS proof limit",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "14300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "14300",
+        "problem": "post-quantum-signatures",
+        "returned_points": "3460",
+        "total_award_budgets": "199825",
+        "total_awarded": "197945",
+        "total_impact_points": "5011",
+        "total_initial_points": "192934",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "32234",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1014-66f67944330e-3e34654eee33.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49041368264",
-      "updatedAt": "2026-12-13T02:54:32.506Z",
+      "updatedAt": "2026-12-13T02:54:36.642Z",
       "commentId": 7663553714,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1019-df94cb23ab0b-fb23918fe384",
