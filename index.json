@@ -15,6 +15,23 @@
       "title": "Minimum move in a two-checksum WOTS+C fiber is decided by primality of the chain count: two transfers at composite 58/64, three at prime 43",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "120",
+        "initial_points": "975",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1095",
+        "problem": "post-quantum-signatures",
+        "returned_points": "135",
+        "total_award_budgets": "211475",
+        "total_awarded": "209595",
+        "total_impact_points": "5116",
+        "total_initial_points": "204479",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "34459",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1003-1ff081ef89d1-356336614173.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49092246431",
-      "updatedAt": "2026-12-13T09:31:05.438Z",
+      "updatedAt": "2026-12-13T09:31:09.409Z",
       "commentId": 7668563648,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-942-896bc7593177-acd2d06b31ca",
