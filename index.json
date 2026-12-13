@@ -15,6 +15,23 @@
       "title": "Exact count of 7740-byte signatures the pinned leanSPHINCS verifier accepts, and exactly when it accepts one, via a FORS factorization over 24 trees",
       "status": "credited",
       "points": "1200",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1200",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1200",
+        "problem": "post-quantum-signatures",
+        "returned_points": "240",
+        "total_award_budgets": "227225",
+        "total_awarded": "225345",
+        "total_impact_points": "5417",
+        "total_initial_points": "219928",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "37308",
+        "transferable": false
+      },
       "awardBudget": "1200",
       "initialPaid": "960",
       "impactReserve": "240",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1152-ed85be3cf5a8-db1c61c81096.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49128239680",
-      "updatedAt": "2026-12-13T18:50:31.893Z",
+      "updatedAt": "2026-12-13T18:50:36.080Z",
       "commentId": 7671518757,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1160-72ffc969518c-fc24ad293efb",
