@@ -15,6 +15,23 @@
       "title": "Exact signing-retry lifecycle for pinned leanXMSS and leanSPHINCS: least valid trial, failure iff, split law and sharp attempt bound (formal)",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1350",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1350",
+        "problem": "post-quantum-signatures",
+        "returned_points": "210",
+        "total_award_budgets": "231450",
+        "total_awarded": "229570",
+        "total_impact_points": "5479",
+        "total_initial_points": "224091",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "38091",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1189-7877e201fca6-2e822c7baee9.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49128239680",
-      "updatedAt": "2026-12-13T20:02:37.840Z",
+      "updatedAt": "2026-12-13T20:02:42.921Z",
       "commentId": 7674046291,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1039-0e4af8c7c7c9-fc95b9a581fd",
