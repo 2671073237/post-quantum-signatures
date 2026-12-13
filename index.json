@@ -1,6 +1,29 @@
 {
   "entries": [
     {
+      "id": "pr-942-896bc7593177-acd2d06b31ca",
+      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
+      "chainId": 61999,
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 942,
+      "head": "896bc7593177213b3f255140890e968ba791973b",
+      "wallet": "0x54640c362B96aB9baCb22C82e98587df21655337",
+      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
+      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Exact WOTS+C digit-sum moment law: total, mean, second moment and variance v*c*(c+2)/12 for all c,v",
+      "status": "verifying",
+      "points": "0",
+      "impact": null,
+      "dependencies": [],
+      "report": "reports/pr-942-896bc7593177-acd2d06b31ca.json",
+      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49092246431",
+      "updatedAt": "2026-12-13T09:28:44.622Z",
+      "commentId": 7669476512,
+      "needsResume": true
+    },
+    {
       "id": "pr-1003-1ff081ef89d1-356336614173",
       "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
       "chainId": 61999,
@@ -113,27 +136,6 @@
       "updatedAt": "2026-12-13T09:16:52.424Z",
       "commentId": 7668480220,
       "needsResume": false
-    },
-    {
-      "id": "pr-942-896bc7593177-acd2d06b31ca",
-      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
-      "chainId": 61999,
-      "repository": "MuncleUscles/post-quantum-signatures",
-      "pr": 942,
-      "head": "896bc7593177213b3f255140890e968ba791973b",
-      "wallet": "0x54640c362B96aB9baCb22C82e98587df21655337",
-      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
-      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
-      "title": "Submission PR #942",
-      "status": "verifying",
-      "points": "0",
-      "impact": null,
-      "dependencies": [],
-      "report": "reports/pr-942-896bc7593177-acd2d06b31ca.json",
-      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49090830840",
-      "updatedAt": "2026-12-13T09:16:08.280Z",
-      "commentId": 7669476512,
-      "needsResume": true
     },
     {
       "id": "pr-992-7995f316de76-610388b6ee7f",
