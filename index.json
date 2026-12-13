@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Plain n-of-n multisignatures: existential security bound and exact recombination frontier for strong freshness (formal)",
       "status": "credited",
-      "points": "180",
+      "points": "210",
       "walletTotalPoints": {
         "impact_points": "0",
         "initial_points": "1535",
@@ -35,15 +35,15 @@
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "30",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-1069-8ef75f1b270f-0367a9d55715",
-        "status": "provisional",
+        "status": "settled",
         "budget": 45,
         "band_points": 15,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "15",
+        "returned_points": "30",
         "allocations": [
           {
             "band": 1,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-1069-8ef75f1b270f-0367a9d55715.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49111377372",
-      "updatedAt": "2026-12-13T14:07:21.756Z",
+      "updatedAt": "2026-12-13T14:07:27.829Z",
       "commentId": 7673113158,
       "needsResume": true
     },
