@@ -15,6 +15,23 @@
       "title": "leanXMSS different-randomizer binding: same codeword, lowered-digit preimage or located collision, and graft converse (formal)",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "3875",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "3875",
+        "problem": "post-quantum-signatures",
+        "returned_points": "775",
+        "total_award_budgets": "211950",
+        "total_awarded": "210070",
+        "total_impact_points": "5116",
+        "total_initial_points": "204954",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "34554",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1136-9c4c8ac7a121-ed96ecbf7547.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49092246431",
-      "updatedAt": "2026-12-13T09:35:32.600Z",
+      "updatedAt": "2026-12-13T09:35:36.668Z",
       "commentId": 7669124497,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1114-65843ed18612-b8fedb140e46",
