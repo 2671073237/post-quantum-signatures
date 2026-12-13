@@ -13,15 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Randomized hash-chain encodings with forgery probability below 1 gain no capacity; on 66 chains of 16, two of 2^256 digests forge with probability 1",
-      "status": "provisional",
-      "points": "0",
+      "status": "credited",
+      "points": "380",
+      "awardBudget": "475",
+      "initialPaid": "380",
+      "impactReserve": "95",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-23-49fe380bcf66-dce8a55a095b"
       ],
       "report": "reports/pr-996-77318819b282-9283577b2527.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49023222168",
-      "updatedAt": "2026-12-13T01:51:22.037Z",
+      "updatedAt": "2026-12-13T01:51:27.114Z",
       "commentId": 7662297363,
       "needsResume": true
     },
