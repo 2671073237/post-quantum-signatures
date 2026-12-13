@@ -1,6 +1,29 @@
 {
   "entries": [
     {
+      "id": "pr-1078-b5fdbb919ede-58f0c839ffa3",
+      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
+      "chainId": 61999,
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 1078,
+      "head": "b5fdbb919ede2b4f602cd2501bc9f05b2570a6dd",
+      "wallet": "0x0bA253bF816310c5C5B633F38A59DFB6469b1cd4",
+      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
+      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "leanSPHINCS WOTS+C target-sum code: decodeDigest characterization, antichain, exact verifier chain steps (base2bDigits)",
+      "status": "verifying",
+      "points": "0",
+      "impact": null,
+      "dependencies": [],
+      "report": "reports/pr-1078-b5fdbb919ede-58f0c839ffa3.json",
+      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49075585319",
+      "updatedAt": "2026-12-13T06:16:24.229Z",
+      "commentId": 7667178858,
+      "needsResume": true
+    },
+    {
       "id": "pr-1001-a70a5b3365fa-d84cded64437",
       "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
       "chainId": 61999,
@@ -42,27 +65,6 @@
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49075018532",
       "updatedAt": "2026-12-13T06:14:33.403Z",
       "commentId": 7664538767,
-      "needsResume": true
-    },
-    {
-      "id": "pr-1078-b5fdbb919ede-58f0c839ffa3",
-      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
-      "chainId": 61999,
-      "repository": "MuncleUscles/post-quantum-signatures",
-      "pr": 1078,
-      "head": "b5fdbb919ede2b4f602cd2501bc9f05b2570a6dd",
-      "wallet": "0x0bA253bF816310c5C5B633F38A59DFB6469b1cd4",
-      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
-      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
-      "title": "Submission PR #1078",
-      "status": "verifying",
-      "points": "0",
-      "impact": null,
-      "dependencies": [],
-      "report": "reports/pr-1078-b5fdbb919ede-58f0c839ffa3.json",
-      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49074944239",
-      "updatedAt": "2026-12-13T06:13:41.296Z",
-      "commentId": 7667178858,
       "needsResume": true
     },
     {
