@@ -15,6 +15,23 @@
       "title": "Exact total XMSS authentication-path update cost for P parallel signers: sum max(0,2^(h-t)-P), dyadic partition optimal, 2^s minimax balance (formal)",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "875",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "875",
+        "problem": "post-quantum-signatures",
+        "returned_points": "175",
+        "total_award_budgets": "201275",
+        "total_awarded": "199395",
+        "total_impact_points": "5074",
+        "total_initial_points": "194321",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "32461",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1031-1005f54f01bb-ae8fc7d0052f.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49041368264",
-      "updatedAt": "2026-12-13T03:22:56.484Z",
+      "updatedAt": "2026-12-13T03:23:00.301Z",
       "commentId": 7664281946,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1034-4b24b3780b4c-806274a3299a",
