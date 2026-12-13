@@ -1,6 +1,70 @@
 {
   "entries": [
     {
+      "id": "pr-1232-e8c1d035e41e-be758ff9b140",
+      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
+      "chainId": 61999,
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 1232,
+      "head": "e8c1d035e41e087b30dc77cf36d4c1462787c933",
+      "wallet": "0xAbfc1b8Bd5dd1a9C3383cf60c9388f35558B9BAD",
+      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
+      "protocolCommit": "4990e5ece1aba32062c71b1264b27c75ac70ccbf",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Sharp WOTS+C exposure floor at fixed meet deficit with realizable witnesses and a complete equality criterion",
+      "status": "credited",
+      "points": "260",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1410",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1410",
+        "problem": "post-quantum-signatures",
+        "returned_points": "170",
+        "total_award_budgets": "240675",
+        "total_awarded": "238730",
+        "total_impact_points": "5521",
+        "total_initial_points": "233209",
+        "total_note_points": "17700",
+        "total_reserved_points": "1945",
+        "total_returned_points": "39829",
+        "transferable": false
+      },
+      "awardBudget": "325",
+      "initialPaid": "260",
+      "impactReserve": "65",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-1232-e8c1d035e41e-be758ff9b140",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-830-656b0705e291-08dbd42b6c89",
+            "points": "42",
+            "reason_excerpt": "Substantive reuse of the exact exposure-loss identity, not merely a citation, import, or coefficient definition. The eligible excerpt gives the gap as '(prod over untouched chains) * (X^(c_p) + ... + X^(c_q))'. The downstream exchange proof takes its degree-D coefficient and uses its support, together with positivity of the untouched product, to establish the exact strict-loss threshold c_p <= D. This threshold is then propagated through constrained transfers to prove the complete clipped-histogram equality criterion. Replacing the artifact would require reconstructing that exact loss calculat",
+            "reason_hash": "547f7b621b2b955907c206bbab2261ccf3906f1d1afe3c92ea40f29b4315403c"
+          }
+        ],
+        "reason": "Award two bands, totaling 42 points from the existing 65-point reserve; return 23 points to the downstream contributor and leave the 260-point upfront payout unchanged. The dependency supplies a substantive mechanism, while the downstream result separately establishes row-budget constraints, a realizable extremizer, and the terminating constrained-transfer argument. There is no demonstrated artificial splitting, circular attribution, or duplicate allocation. The evidence does not warrant band3, and the remaining reserve is not spent merely because it is available."
+      },
+      "dependencies": [
+        "pr-830-656b0705e291-08dbd42b6c89"
+      ],
+      "report": "reports/pr-1232-e8c1d035e41e-be758ff9b140.json",
+      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49160571096",
+      "updatedAt": "2026-12-13T23:28:44.930Z",
+      "commentId": 7677431916,
+      "needsResume": true
+    },
+    {
       "id": "pr-1235-2431337b311a-70079833a8d3",
       "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
       "chainId": 61999,
@@ -65,70 +129,6 @@
       "updatedAt": "2026-12-13T23:26:24.275Z",
       "commentId": 7676424701,
       "needsResume": false
-    },
-    {
-      "id": "pr-1232-e8c1d035e41e-be758ff9b140",
-      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
-      "chainId": 61999,
-      "repository": "MuncleUscles/post-quantum-signatures",
-      "pr": 1232,
-      "head": "e8c1d035e41e087b30dc77cf36d4c1462787c933",
-      "wallet": "0xAbfc1b8Bd5dd1a9C3383cf60c9388f35558B9BAD",
-      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
-      "protocolCommit": "4990e5ece1aba32062c71b1264b27c75ac70ccbf",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Sharp WOTS+C exposure floor at fixed meet deficit with realizable witnesses and a complete equality criterion",
-      "status": "credited",
-      "points": "260",
-      "walletTotalPoints": {
-        "impact_points": "0",
-        "initial_points": "1410",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "300",
-        "points": "1410",
-        "problem": "post-quantum-signatures",
-        "returned_points": "170",
-        "total_award_budgets": "240675",
-        "total_awarded": "238730",
-        "total_impact_points": "5521",
-        "total_initial_points": "233209",
-        "total_note_points": "17700",
-        "total_reserved_points": "1945",
-        "total_returned_points": "39829",
-        "transferable": false
-      },
-      "awardBudget": "325",
-      "initialPaid": "260",
-      "impactReserve": "65",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-1232-e8c1d035e41e-be758ff9b140",
-        "status": "provisional",
-        "budget": 65,
-        "band_points": 21,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-830-656b0705e291-08dbd42b6c89",
-            "points": "42",
-            "reason_excerpt": "Substantive reuse of the exact exposure-loss identity, not merely a citation, import, or coefficient definition. The eligible excerpt gives the gap as '(prod over untouched chains) * (X^(c_p) + ... + X^(c_q))'. The downstream exchange proof takes its degree-D coefficient and uses its support, together with positivity of the untouched product, to establish the exact strict-loss threshold c_p <= D. This threshold is then propagated through constrained transfers to prove the complete clipped-histogram equality criterion. Replacing the artifact would require reconstructing that exact loss calculat",
-            "reason_hash": "547f7b621b2b955907c206bbab2261ccf3906f1d1afe3c92ea40f29b4315403c"
-          }
-        ],
-        "reason": "Award two bands, totaling 42 points from the existing 65-point reserve; return 23 points to the downstream contributor and leave the 260-point upfront payout unchanged. The dependency supplies a substantive mechanism, while the downstream result separately establishes row-budget constraints, a realizable extremizer, and the terminating constrained-transfer argument. There is no demonstrated artificial splitting, circular attribution, or duplicate allocation. The evidence does not warrant band3, and the remaining reserve is not spent merely because it is available."
-      },
-      "dependencies": [
-        "pr-830-656b0705e291-08dbd42b6c89"
-      ],
-      "report": "reports/pr-1232-e8c1d035e41e-be758ff9b140.json",
-      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49160571096",
-      "updatedAt": "2026-12-13T23:24:44.037Z",
-      "commentId": 7677431916,
-      "needsResume": true
     },
     {
       "id": "pr-1221-99277566bb29-146a25a478b9",
