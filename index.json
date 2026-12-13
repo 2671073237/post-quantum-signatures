@@ -15,6 +15,23 @@
       "title": "Exact multiproof-size law for PORS+FP revealed leaves: split-convolution distribution, partition, per-level exact mean",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1925",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1925",
+        "problem": "post-quantum-signatures",
+        "returned_points": "385",
+        "total_award_budgets": "219725",
+        "total_awarded": "217845",
+        "total_impact_points": "5131",
+        "total_initial_points": "212714",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "36094",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1168-e6508cb3ee05-96b799f06c4e.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49127232983",
-      "updatedAt": "2026-12-13T15:55:52.768Z",
+      "updatedAt": "2026-12-13T15:55:56.667Z",
       "commentId": 7674636256,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1084-8a41edd88324-a48c521ec1b1",
