@@ -1,6 +1,29 @@
 {
   "entries": [
     {
+      "id": "pr-1137-8a61090b5810-cf4daf8b9cae",
+      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
+      "chainId": 61999,
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 1137,
+      "head": "8a61090b5810c48a547fdb0e9b11f1c76239da9d",
+      "wallet": "0xb8d8a2D3c37E6c30146bDcFa58E1a72D28A1bc77",
+      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
+      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Optimal six-byte joint fast path for three WOTS+C counters under a thirteen-byte ceiling",
+      "status": "verifying",
+      "points": "0",
+      "impact": null,
+      "dependencies": [],
+      "report": "reports/pr-1137-8a61090b5810-cf4daf8b9cae.json",
+      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49097677968",
+      "updatedAt": "2026-12-13T10:33:45.927Z",
+      "commentId": 7669972941,
+      "needsResume": true
+    },
+    {
       "id": "pr-1133-0b7afe524c79-e47aa9c5a44e",
       "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
       "chainId": 61999,
@@ -228,27 +251,6 @@
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49096824462",
       "updatedAt": "2026-12-13T10:16:26.592Z",
       "commentId": 7669352134,
-      "needsResume": true
-    },
-    {
-      "id": "pr-1137-8a61090b5810-cf4daf8b9cae",
-      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
-      "chainId": 61999,
-      "repository": "MuncleUscles/post-quantum-signatures",
-      "pr": 1137,
-      "head": "8a61090b5810c48a547fdb0e9b11f1c76239da9d",
-      "wallet": "0xb8d8a2D3c37E6c30146bDcFa58E1a72D28A1bc77",
-      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
-      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
-      "title": "Submission PR #1137",
-      "status": "verifying",
-      "points": "0",
-      "impact": null,
-      "dependencies": [],
-      "report": "reports/pr-1137-8a61090b5810-cf4daf8b9cae.json",
-      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49095995778",
-      "updatedAt": "2026-12-13T10:10:37.639Z",
-      "commentId": 7669972941,
       "needsResume": true
     },
     {
