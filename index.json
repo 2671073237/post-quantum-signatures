@@ -20,13 +20,30 @@
       "impactReserve": "65",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1006-2442b0dd05d8-24e85a55b545",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-952-2a967e1536aa-7689594ad3b8",
+            "points": "42",
+            "reason_excerpt": "Substantive reuse of the concrete encoder: its full-image cardinality supplies N distinct transmitted words, and its inner protection supplies a strict surviving-chain witness after excluding rival agreements and lost blocks and padding smaller coalitions. These ingredients establish attainment with one fixed radix-16 inner map across all exposure counts, including the concrete chain counts. Replacing them would require another encoder with matching cardinality and protection guarantees, not merely a citation substitution. This supports band2, but not band3: the new converse is independent, an",
+            "reason_hash": "e9628ff6e20b823471f5f1518ce2941f9509f56ba9a2fad19f3e02e8d63e96b6"
+          }
+        ],
+        "reason": "The evidence supports meaningful reuse beyond routine infrastructure. The earlier encoder has standalone mathematical content, while the downstream result adds a matching converse and simultaneous loss profile; the award does not duplicate credit for those new contributions. No artificial splitting or circular attribution is demonstrated. Allocate two bands, totaling 42 points from the existing 65-point reserve; return the remaining 23 points to the downstream contributor. The upfront payout remains unchanged, with no extra issuance or recursive propagation."
+      },
       "dependencies": [
         "pr-952-2a967e1536aa-7689594ad3b8"
       ],
       "report": "reports/pr-1006-2442b0dd05d8-24e85a55b545.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49023222168",
-      "updatedAt": "2026-12-13T02:32:40.218Z",
+      "updatedAt": "2026-12-13T02:32:45.651Z",
       "commentId": 7662791576,
       "needsResume": true
     },
