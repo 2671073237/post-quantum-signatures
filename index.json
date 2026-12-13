@@ -15,13 +15,30 @@
       "title": "Chameleon hashing makes hash-based signatures redactable: one outer SLH-DSA signature serves every message, non-trapdoor redaction extracts a forgery",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "3759",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "3759",
+        "problem": "post-quantum-signatures",
+        "returned_points": "659",
+        "total_award_budgets": "229600",
+        "total_awarded": "227720",
+        "total_impact_points": "5417",
+        "total_initial_points": "222303",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "37783",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1183-873fac07b08b-5b08cbefd019.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49128239680",
-      "updatedAt": "2026-12-13T19:28:08.488Z",
+      "updatedAt": "2026-12-13T19:28:13.210Z",
       "commentId": 7675399473,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1180-812b620f6868-c336f01b307a",
