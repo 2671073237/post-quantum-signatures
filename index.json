@@ -15,6 +15,23 @@
       "title": "Accepted leanSPHINCS verification: 489 tweakable hashes and a sharp 7740-byte field capacity",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "18996",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "18996",
+        "problem": "post-quantum-signatures",
+        "returned_points": "3696",
+        "total_award_budgets": "202375",
+        "total_awarded": "200495",
+        "total_impact_points": "5074",
+        "total_initial_points": "195421",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "32681",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1038-bca6a7e72289-897f953cb8aa.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49041368264",
-      "updatedAt": "2026-12-13T03:43:36.720Z",
+      "updatedAt": "2026-12-13T03:43:39.754Z",
       "commentId": 7664616560,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1041-cf40dac28fd4-bfcda74f080b",
