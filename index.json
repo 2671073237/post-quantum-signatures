@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "id": "pr-1004-425c93478edd-65afb6b8e025",
+      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
+      "chainId": 61999,
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 1004,
+      "head": "425c93478edd75c6b91a949293f552751b621d46",
+      "wallet": "0x61A20910667331e7507e2c3B7442816D82446601",
+      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
+      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "leanXMSS on the pinned code: key generation makes exactly 233*2^32 + 1 Keccak-f calls, a signature 233*2^32 - 96 plus its failed trials (formal)",
+      "status": "provisional",
+      "points": "0",
+      "impact": null,
+      "dependencies": [
+        "pr-586-fb546b12463f-6f094b1c741e"
+      ],
+      "report": "reports/pr-1004-425c93478edd-65afb6b8e025.json",
+      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49023222168",
+      "updatedAt": "2026-12-13T02:10:41.562Z",
+      "commentId": 7662690491,
+      "needsResume": true
+    },
+    {
       "id": "pr-1000-24934fe86bf4-f3160a1a1271",
       "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
       "chainId": 61999,
@@ -53,31 +78,6 @@
       "updatedAt": "2026-12-13T02:10:24.585Z",
       "commentId": 7662467346,
       "needsResume": false
-    },
-    {
-      "id": "pr-1004-425c93478edd-65afb6b8e025",
-      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
-      "chainId": 61999,
-      "repository": "MuncleUscles/post-quantum-signatures",
-      "pr": 1004,
-      "head": "425c93478edd75c6b91a949293f552751b621d46",
-      "wallet": "0x61A20910667331e7507e2c3B7442816D82446601",
-      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
-      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "leanXMSS on the pinned code: key generation makes exactly 233*2^32 + 1 Keccak-f calls, a signature 233*2^32 - 96 plus its failed trials (formal)",
-      "status": "provisional",
-      "points": "0",
-      "impact": null,
-      "dependencies": [
-        "pr-586-fb546b12463f-6f094b1c741e"
-      ],
-      "report": "reports/pr-1004-425c93478edd-65afb6b8e025.json",
-      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49023222168",
-      "updatedAt": "2026-12-13T02:08:17.780Z",
-      "commentId": 7662690491,
-      "needsResume": true
     },
     {
       "id": "pr-999-c6f8a0fbf363-a3abfc632174",
