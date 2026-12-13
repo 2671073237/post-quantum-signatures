@@ -15,6 +15,23 @@
       "title": "One parity bit is exactly the price of single-bit-flip detection for XMSS leaf-index storage, at every width",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "post-quantum-signatures",
+        "returned_points": "30",
+        "total_award_budgets": "220850",
+        "total_awarded": "218970",
+        "total_impact_points": "5131",
+        "total_initial_points": "213839",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "36319",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1102-9714f8192e02-e12d436cbe1c.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49127232983",
-      "updatedAt": "2026-12-13T16:23:17.374Z",
+      "updatedAt": "2026-12-13T16:23:21.737Z",
       "commentId": 7667724503,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1104-478d02f9277a-a712402982d4",
