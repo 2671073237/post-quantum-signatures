@@ -20,13 +20,30 @@
       "impactReserve": "65",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1232-e8c1d035e41e-be758ff9b140",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-830-656b0705e291-08dbd42b6c89",
+            "points": "42",
+            "reason_excerpt": "Substantive reuse of the exact exposure-loss identity, not merely a citation, import, or coefficient definition. The eligible excerpt gives the gap as '(prod over untouched chains) * (X^(c_p) + ... + X^(c_q))'. The downstream exchange proof takes its degree-D coefficient and uses its support, together with positivity of the untouched product, to establish the exact strict-loss threshold c_p <= D. This threshold is then propagated through constrained transfers to prove the complete clipped-histogram equality criterion. Replacing the artifact would require reconstructing that exact loss calculat",
+            "reason_hash": "547f7b621b2b955907c206bbab2261ccf3906f1d1afe3c92ea40f29b4315403c"
+          }
+        ],
+        "reason": "Award two bands, totaling 42 points from the existing 65-point reserve; return 23 points to the downstream contributor and leave the 260-point upfront payout unchanged. The dependency supplies a substantive mechanism, while the downstream result separately establishes row-budget constraints, a realizable extremizer, and the terminating constrained-transfer argument. There is no demonstrated artificial splitting, circular attribution, or duplicate allocation. The evidence does not warrant band3, and the remaining reserve is not spent merely because it is available."
+      },
       "dependencies": [
         "pr-830-656b0705e291-08dbd42b6c89"
       ],
       "report": "reports/pr-1232-e8c1d035e41e-be758ff9b140.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49160571096",
-      "updatedAt": "2026-12-13T23:24:34.933Z",
+      "updatedAt": "2026-12-13T23:24:38.685Z",
       "commentId": 7677431916,
       "needsResume": true
     },
