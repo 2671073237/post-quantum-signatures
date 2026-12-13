@@ -15,6 +15,23 @@
       "title": "Exact leanXMSS batch byte and verification frontier from partial WOTS+C chain preimages",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "22621",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "22621",
+        "problem": "post-quantum-signatures",
+        "returned_points": "4421",
+        "total_award_budgets": "227225",
+        "total_awarded": "225345",
+        "total_impact_points": "5417",
+        "total_initial_points": "219928",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "37308",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1160-72ffc969518c-fc24ad293efb.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49128239680",
-      "updatedAt": "2026-12-13T18:51:12.401Z",
+      "updatedAt": "2026-12-13T18:51:16.653Z",
       "commentId": 7670986037,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1152-ed85be3cf5a8-db1c61c81096",
