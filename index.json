@@ -13,15 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact inversion census of constant-sum WOTS+C layers: inversions = non-inversions, equal pairs C(v,2)X, 4I+v(v-1)X=v(v-1)N (formal)",
-      "status": "provisional",
+      "status": "expired",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1135-447038af9299-ee292744e4e3.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49087957462",
-      "updatedAt": "2026-12-13T08:38:21.654Z",
+      "updatedAt": "2026-12-13T08:38:26.509Z",
       "commentId": 7668420206,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1072-8878424a0b88-b5bfd8f68278",
