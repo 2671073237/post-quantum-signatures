@@ -15,13 +15,30 @@
       "title": "Hedged randomizer derivation: RNG failure cannot force reuse iff seed, opt_rand and message are all bound (formal)",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "post-quantum-signatures",
+        "returned_points": "0",
+        "total_award_budgets": "240825",
+        "total_awarded": "238945",
+        "total_impact_points": "5593",
+        "total_initial_points": "233352",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "39852",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1240-2893c9628f92-6b479984f15a.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49162008637",
-      "updatedAt": "2026-12-13T23:47:20.367Z",
+      "updatedAt": "2026-12-13T23:47:25.038Z",
       "commentId": 7676632438,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1241-9f7fc740dc28-03bff6a3df10",
