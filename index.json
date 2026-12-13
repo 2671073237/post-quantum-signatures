@@ -1,6 +1,29 @@
 {
   "entries": [
     {
+      "id": "pr-1111-22141342df2f-9f13b1cf3d68",
+      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
+      "chainId": 61999,
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 1111,
+      "head": "22141342df2f7f60c7538470d17792509bec7bc7",
+      "wallet": "0x692805aA827C81Ce247416222D5609A1f825dE92",
+      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
+      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Exact EIP-7623 token census and variance for PQ signature calldata: C(B,k)255^k strings at B+3k tokens, mean 1021B/256, variance 2295B/65536 (formal)",
+      "status": "verifying",
+      "points": "0",
+      "impact": null,
+      "dependencies": [],
+      "report": "reports/pr-1111-22141342df2f-9f13b1cf3d68.json",
+      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49077439292",
+      "updatedAt": "2026-12-13T06:45:50.400Z",
+      "commentId": 7667382776,
+      "needsResume": true
+    },
+    {
       "id": "pr-1069-4c059deec056-3dd71c1ad106",
       "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
       "chainId": 61999,
@@ -196,27 +219,6 @@
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49077272055",
       "updatedAt": "2026-12-13T06:34:48.742Z",
       "commentId": 7667178858,
-      "needsResume": true
-    },
-    {
-      "id": "pr-1111-22141342df2f-9f13b1cf3d68",
-      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
-      "chainId": 61999,
-      "repository": "MuncleUscles/post-quantum-signatures",
-      "pr": 1111,
-      "head": "22141342df2f7f60c7538470d17792509bec7bc7",
-      "wallet": "0x692805aA827C81Ce247416222D5609A1f825dE92",
-      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
-      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
-      "title": "Submission PR #1111",
-      "status": "verifying",
-      "points": "0",
-      "impact": null,
-      "dependencies": [],
-      "report": "reports/pr-1111-22141342df2f-9f13b1cf3d68.json",
-      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49076400668",
-      "updatedAt": "2026-12-13T06:33:02.689Z",
-      "commentId": 7667382776,
       "needsResume": true
     },
     {
