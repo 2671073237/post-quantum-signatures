@@ -15,13 +15,30 @@
       "title": "LM-OTS RFC 8554 checksum encoding is exact, minimal, and antichain at all four n=32 parameter sets",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "post-quantum-signatures",
+        "returned_points": "0",
+        "total_award_budgets": "215525",
+        "total_awarded": "213645",
+        "total_impact_points": "5116",
+        "total_initial_points": "208529",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "35269",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1068-383de9d1db8a-3cba26ac558e.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49111377372",
-      "updatedAt": "2026-12-13T13:30:59.963Z",
+      "updatedAt": "2026-12-13T13:31:06.334Z",
       "commentId": 7666280924,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1066-05644608b3b8-c20021c4394b",
