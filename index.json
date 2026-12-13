@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact third moment of Hamming distance over ordered pairs of constant-sum WOTS+C layer words",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-1009-64b9ac79efb4-a5de765816dc.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49041368264",
-      "updatedAt": "2026-12-13T02:43:46.258Z",
+      "updatedAt": "2026-12-13T02:43:50.312Z",
       "commentId": 7663925047,
       "needsResume": true
     },
