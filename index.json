@@ -15,6 +15,23 @@
       "title": "Exact storage/update frontier for append-only dyadic PQ epoch-root accumulators: popcount root floor, feasible interval [pc n, n], exact batch merge count",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "post-quantum-signatures",
+        "returned_points": "30",
+        "total_award_budgets": "197850",
+        "total_awarded": "195970",
+        "total_impact_points": "4959",
+        "total_initial_points": "191011",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "31891",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1000-24934fe86bf4-f3160a1a1271.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49023222168",
-      "updatedAt": "2026-12-13T02:10:19.530Z",
+      "updatedAt": "2026-12-13T02:10:24.585Z",
       "commentId": 7662467346,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1004-425c93478edd-65afb6b8e025",
