@@ -1,6 +1,87 @@
 {
   "entries": [
     {
+      "id": "pr-608-85baa25d9483-c462268e4ccc",
+      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
+      "chainId": 61999,
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 608,
+      "head": "85baa25d94838f2b48dc7f682a5f2ce0882ce5cd",
+      "wallet": "0x1583c6919D56A2eA15B1E594987Db29442EdE7Fb",
+      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
+      "protocolCommit": "4990e5ece1aba32062c71b1264b27c75ac70ccbf",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "The global SPHINCS- full-word signature-size minima are exactly 2,792 bytes at 2^16 and 3,000 bytes at 2^20 queries (hosted replay, option a + keyrefs)",
+      "status": "credited",
+      "points": "720",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "720",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "720",
+        "problem": "post-quantum-signatures",
+        "returned_points": "0",
+        "total_award_budgets": "225875",
+        "total_awarded": "223785",
+        "total_impact_points": "5217",
+        "total_initial_points": "218568",
+        "total_note_points": "17700",
+        "total_reserved_points": "2090",
+        "total_returned_points": "37028",
+        "transferable": false
+      },
+      "awardBudget": "900",
+      "initialPaid": "720",
+      "impactReserve": "180",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-608-85baa25d9483-c462268e4ccc",
+        "status": "provisional",
+        "budget": 180,
+        "band_points": 60,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-188-e3fff8d71526-324c24aa719f",
+            "points": "60",
+            "reason_excerpt": "Useful, replaceable formal infrastructure: the downstream PORS predicate reuses choice/tree/cost, with Shape-isomorphism transfer lemmas connecting the local model, while average/mass supply counting identities in the total lemma. This is concrete integration beyond an import or citation. The excerpt's 2,920/3,096-byte witnesses do not establish the downstream global minima, so no discovery or higher-band credit is warranted.",
+            "reason_hash": "1fa1ac8225ce54cbad60bbc2e4775bf9ae9bdc5bedce279a536754833ef43d84"
+          },
+          {
+            "band": 1,
+            "id": "pr-387-0d2792ab9d07-8d207b462445",
+            "points": "60",
+            "reason_excerpt": "The downstream feasibility predicates concretely reuse this artifact's layer and PORS signer/verifier/bytes components, avoiding duplicated model definitions in the rendered statement. That supplies useful model infrastructure. The excerpt establishes a multi-layer lower bound, but its engineered proof reference does not demonstrate that this bound substantively replaces a downstream proof kernel; the award is therefore limited to band1.",
+            "reason_hash": "d6a6815215ea63ad9b639775bec826737f1eb2d335dbb7670e8a57febaa2bdd1"
+          },
+          {
+            "band": 1,
+            "id": "pr-211-b434f4d61cf8-08c4428156b6",
+            "points": "60",
+            "reason_excerpt": "The downstream FORS predicate directly uses forsSign/forsVerify/forsBytes/risk for its cost and risk constraints, providing a distinct, reusable model component. The excerpt concerns the restricted power-of-two minimum, not the downstream unrestricted minimum. Credit is for replaceable formal infrastructure, not reuse of that minimum as a new discovery.",
+            "reason_hash": "ecb9682f0be135b3f8156cfe2273d693fc47055d5ae64fcf2bd34d865f218852"
+          }
+        ],
+        "reason": "Verified proof-body occurrence is accepted, but the early And-elimination references alone earn nothing. The supported impact is concrete reuse of model definitions and transfer/counting infrastructure in the settled hosted replay, not demonstrated dependence on the earlier headline theorems. The three band1 awards cover distinct chooser/counting, PORS-cost, and FORS-cost components without separately rewarding their overlapping theorem claims. The remaining candidate supplies the expectation definition, but the evidence does not demonstrate substantive downstream use of its antitonicity theor"
+      },
+      "dependencies": [
+        "pr-387-0d2792ab9d07-8d207b462445",
+        "pr-181-b10a5eb1ace1-59e1066f8702",
+        "pr-188-e3fff8d71526-324c24aa719f",
+        "pr-211-b434f4d61cf8-08c4428156b6"
+      ],
+      "report": "reports/pr-608-85baa25d9483-c462268e4ccc.json",
+      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49128239680",
+      "updatedAt": "2026-12-13T18:34:22.262Z",
+      "commentId": 7677410259,
+      "needsResume": true
+    },
+    {
       "id": "pr-1151-6bf6ce464b06-2d39fc1066eb",
       "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
       "chainId": 61999,
@@ -85,87 +166,6 @@
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49128239680",
       "updatedAt": "2026-12-13T18:32:51.987Z",
       "commentId": 7675066954,
-      "needsResume": true
-    },
-    {
-      "id": "pr-608-85baa25d9483-c462268e4ccc",
-      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
-      "chainId": 61999,
-      "repository": "MuncleUscles/post-quantum-signatures",
-      "pr": 608,
-      "head": "85baa25d94838f2b48dc7f682a5f2ce0882ce5cd",
-      "wallet": "0x1583c6919D56A2eA15B1E594987Db29442EdE7Fb",
-      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
-      "protocolCommit": "4990e5ece1aba32062c71b1264b27c75ac70ccbf",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "The global SPHINCS- full-word signature-size minima are exactly 2,792 bytes at 2^16 and 3,000 bytes at 2^20 queries (hosted replay, option a + keyrefs)",
-      "status": "credited",
-      "points": "720",
-      "walletTotalPoints": {
-        "impact_points": "0",
-        "initial_points": "720",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "720",
-        "problem": "post-quantum-signatures",
-        "returned_points": "0",
-        "total_award_budgets": "225875",
-        "total_awarded": "223785",
-        "total_impact_points": "5217",
-        "total_initial_points": "218568",
-        "total_note_points": "17700",
-        "total_reserved_points": "2090",
-        "total_returned_points": "37028",
-        "transferable": false
-      },
-      "awardBudget": "900",
-      "initialPaid": "720",
-      "impactReserve": "180",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-608-85baa25d9483-c462268e4ccc",
-        "status": "provisional",
-        "budget": 180,
-        "band_points": 60,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 1,
-            "id": "pr-188-e3fff8d71526-324c24aa719f",
-            "points": "60",
-            "reason_excerpt": "Useful, replaceable formal infrastructure: the downstream PORS predicate reuses choice/tree/cost, with Shape-isomorphism transfer lemmas connecting the local model, while average/mass supply counting identities in the total lemma. This is concrete integration beyond an import or citation. The excerpt's 2,920/3,096-byte witnesses do not establish the downstream global minima, so no discovery or higher-band credit is warranted.",
-            "reason_hash": "1fa1ac8225ce54cbad60bbc2e4775bf9ae9bdc5bedce279a536754833ef43d84"
-          },
-          {
-            "band": 1,
-            "id": "pr-387-0d2792ab9d07-8d207b462445",
-            "points": "60",
-            "reason_excerpt": "The downstream feasibility predicates concretely reuse this artifact's layer and PORS signer/verifier/bytes components, avoiding duplicated model definitions in the rendered statement. That supplies useful model infrastructure. The excerpt establishes a multi-layer lower bound, but its engineered proof reference does not demonstrate that this bound substantively replaces a downstream proof kernel; the award is therefore limited to band1.",
-            "reason_hash": "d6a6815215ea63ad9b639775bec826737f1eb2d335dbb7670e8a57febaa2bdd1"
-          },
-          {
-            "band": 1,
-            "id": "pr-211-b434f4d61cf8-08c4428156b6",
-            "points": "60",
-            "reason_excerpt": "The downstream FORS predicate directly uses forsSign/forsVerify/forsBytes/risk for its cost and risk constraints, providing a distinct, reusable model component. The excerpt concerns the restricted power-of-two minimum, not the downstream unrestricted minimum. Credit is for replaceable formal infrastructure, not reuse of that minimum as a new discovery.",
-            "reason_hash": "ecb9682f0be135b3f8156cfe2273d693fc47055d5ae64fcf2bd34d865f218852"
-          }
-        ],
-        "reason": "Verified proof-body occurrence is accepted, but the early And-elimination references alone earn nothing. The supported impact is concrete reuse of model definitions and transfer/counting infrastructure in the settled hosted replay, not demonstrated dependence on the earlier headline theorems. The three band1 awards cover distinct chooser/counting, PORS-cost, and FORS-cost components without separately rewarding their overlapping theorem claims. The remaining candidate supplies the expectation definition, but the evidence does not demonstrate substantive downstream use of its antitonicity theor"
-      },
-      "dependencies": [
-        "pr-387-0d2792ab9d07-8d207b462445",
-        "pr-181-b10a5eb1ace1-59e1066f8702",
-        "pr-188-e3fff8d71526-324c24aa719f",
-        "pr-211-b434f4d61cf8-08c4428156b6"
-      ],
-      "report": "reports/pr-608-85baa25d9483-c462268e4ccc.json",
-      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49127232983",
-      "updatedAt": "2026-12-13T18:30:20.225Z",
-      "commentId": 7677410259,
       "needsResume": true
     },
     {
