@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Q-tolerant encodings on [w]^k: exceeding Sperner capacity costs exactly floor(k/2)+1 comparable pairs per codeword, independent of chain length",
       "status": "credited",
-      "points": "120",
+      "points": "140",
       "walletTotalPoints": {
         "impact_points": "0",
         "initial_points": "2539",
@@ -35,15 +35,15 @@
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "20",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-930-67aaf1983660-4a2383d2e976",
-        "status": "provisional",
+        "status": "settled",
         "budget": 30,
         "band_points": 10,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "10",
+        "returned_points": "20",
         "allocations": [
           {
             "band": 1,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-930-67aaf1983660-4a2383d2e976.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49023222168",
-      "updatedAt": "2026-12-13T01:01:00.784Z",
+      "updatedAt": "2026-12-13T01:01:05.746Z",
       "commentId": 7662919580,
       "needsResume": true
     },
