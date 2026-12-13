@@ -15,13 +15,30 @@
       "title": "XMSS h=10 MSB-first index reading transplants leaf 1 to leaf 512: 32 palindromic fixed leaves, 496 pairs",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "3250",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "3250",
+        "problem": "post-quantum-signatures",
+        "returned_points": "590",
+        "total_award_budgets": "239700",
+        "total_awarded": "237820",
+        "total_impact_points": "5521",
+        "total_initial_points": "232299",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "39699",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1218-bcc1a2c4d8bc-5ce2e5c810b5.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49160571096",
-      "updatedAt": "2026-12-13T23:00:01.744Z",
+      "updatedAt": "2026-12-13T23:00:07.135Z",
       "commentId": 7681841158,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1230-d496b68b9143-6b067f11a57b",
