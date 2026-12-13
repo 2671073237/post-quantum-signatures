@@ -15,13 +15,30 @@
       "title": "Exact HSS level/height frontier at fixed capacity: RFC 8554 signature bytes vs setup leaf key generations, price intervals",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1275",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1275",
+        "problem": "post-quantum-signatures",
+        "returned_points": "255",
+        "total_award_budgets": "215525",
+        "total_awarded": "213645",
+        "total_impact_points": "5116",
+        "total_initial_points": "208529",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "35269",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1071-13612c226085-b1b214ee8f91.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49111377372",
-      "updatedAt": "2026-12-13T13:32:33.115Z",
+      "updatedAt": "2026-12-13T13:32:38.844Z",
       "commentId": 7665733581,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1068-383de9d1db8a-3cba26ac558e",
