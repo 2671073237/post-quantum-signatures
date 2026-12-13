@@ -15,6 +15,23 @@
       "title": "Arbitrary-depth stateless hypertree + few-time signature SUF-CMA composition with exact binomial leaf-load weights (formal)",
       "status": "credited",
       "points": "1200",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "16150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "16150",
+        "problem": "post-quantum-signatures",
+        "returned_points": "3830",
+        "total_award_budgets": "213900",
+        "total_awarded": "212020",
+        "total_impact_points": "5116",
+        "total_initial_points": "206904",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "34944",
+        "transferable": false
+      },
       "awardBudget": "1200",
       "initialPaid": "960",
       "impactReserve": "240",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1127-7104dc012538-69ea2a269fc7.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49097677968",
-      "updatedAt": "2026-12-13T10:31:03.913Z",
+      "updatedAt": "2026-12-13T10:31:07.689Z",
       "commentId": 7668979875,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1146-a9aa94ba78d8-4d49f411a733",
