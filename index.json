@@ -15,13 +15,30 @@
       "title": "Exact ML-DSA key and signature size law for all FIPS 204 parameter sets",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "post-quantum-signatures",
+        "returned_points": "0",
+        "total_award_budgets": "218950",
+        "total_awarded": "217070",
+        "total_impact_points": "5131",
+        "total_initial_points": "211939",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "35939",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1099-af136f3dbc8b-764e04444762.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49111377372",
-      "updatedAt": "2026-12-13T15:11:57.176Z",
+      "updatedAt": "2026-12-13T15:12:02.753Z",
       "commentId": 7667218320,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1067-e9ac85edf726-ff476f7b1a7b",
