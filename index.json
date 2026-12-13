@@ -15,6 +15,23 @@
       "title": "OptimalOTS: over half of honest trials accept with at least 15 distinct-input compression blocks",
       "status": "credited",
       "points": "650",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "14950",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "14950",
+        "problem": "post-quantum-signatures",
+        "returned_points": "3590",
+        "total_award_budgets": "205875",
+        "total_awarded": "203995",
+        "total_impact_points": "5074",
+        "total_initial_points": "198921",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "33381",
+        "transferable": false
+      },
       "awardBudget": "650",
       "initialPaid": "520",
       "impactReserve": "130",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1057-6e603ae270bd-a47eca768329.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49041368264",
-      "updatedAt": "2026-12-13T04:50:17.329Z",
+      "updatedAt": "2026-12-13T04:50:21.240Z",
       "commentId": 7665537178,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1058-3a3af37b9c2b-6ad383280e47",
