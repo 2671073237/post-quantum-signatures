@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Sharp block-compromise thresholds for few-time hash chains at every exposure count with one fixed encoder",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-952-2a967e1536aa-7689594ad3b8"
+      ],
       "report": "reports/pr-1006-2442b0dd05d8-24e85a55b545.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49023222168",
-      "updatedAt": "2026-12-13T02:23:24.209Z",
+      "updatedAt": "2026-12-13T02:23:28.912Z",
       "commentId": 7662791576,
       "needsResume": true
     },
