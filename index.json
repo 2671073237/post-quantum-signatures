@@ -15,13 +15,30 @@
       "title": "Exact erasure threshold for Reed-Solomon shard dissemination: Singleton bound plus sharp k-of-n reconstruction",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "475",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "475",
+        "problem": "post-quantum-signatures",
+        "returned_points": "95",
+        "total_award_budgets": "222250",
+        "total_awarded": "220370",
+        "total_impact_points": "5131",
+        "total_initial_points": "215239",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "36599",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1120-8e2517b65cdf-0842c36cf959.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49127232983",
-      "updatedAt": "2026-12-13T17:06:58.197Z",
+      "updatedAt": "2026-12-13T17:07:03.609Z",
       "commentId": 7670769813,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1125-d0bff71df160-f722b62165f9",
