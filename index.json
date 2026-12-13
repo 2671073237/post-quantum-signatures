@@ -15,6 +15,23 @@
       "title": "Exact midpoint count of constant-sum WOTS+C layer geodesics: parity obstruction and surplus/deficit half-swap census product",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "20",
+        "initial_points": "1730",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1750",
+        "problem": "post-quantum-signatures",
+        "returned_points": "270",
+        "total_award_budgets": "218025",
+        "total_awarded": "216145",
+        "total_impact_points": "5131",
+        "total_initial_points": "211014",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "35754",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1059-59d9d8c41a8d-664c8e9fbb43.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49111377372",
-      "updatedAt": "2026-12-13T14:33:42.786Z",
+      "updatedAt": "2026-12-13T14:33:46.923Z",
       "commentId": 7673865152,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1095-04192db6f073-e5c035afa34e",
