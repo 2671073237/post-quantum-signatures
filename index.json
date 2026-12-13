@@ -15,6 +15,23 @@
       "title": "Exact pattern-guessing (partial min-entropy) law of constant-sum WOTS+C layers: sharp k-digit guessing maxima at leanXMSS/leanSPHINCS (formal)",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "450",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "450",
+        "problem": "post-quantum-signatures",
+        "returned_points": "90",
+        "total_award_budgets": "239225",
+        "total_awarded": "237345",
+        "total_impact_points": "5521",
+        "total_initial_points": "231824",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "39604",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1226-b6ca55b1c714-4cf9839af3d3.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49160571096",
-      "updatedAt": "2026-12-13T22:47:46.830Z",
+      "updatedAt": "2026-12-13T22:47:50.671Z",
       "commentId": 7677141174,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1227-063d473f1cc7-e291271a9c41",
