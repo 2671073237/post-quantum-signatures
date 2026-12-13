@@ -15,6 +15,23 @@
       "title": "Exact LMS/HSS node-numbering law: level-offset uniqueness, sibling iff, root climb in exactly h steps, verifier fold, index decomposition",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1500",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1500",
+        "problem": "post-quantum-signatures",
+        "returned_points": "300",
+        "total_award_budgets": "239075",
+        "total_awarded": "237195",
+        "total_impact_points": "5521",
+        "total_initial_points": "231674",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "39574",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1223-ed10b269f79d-e7de343122c4.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49160571096",
-      "updatedAt": "2026-12-13T22:43:24.959Z",
+      "updatedAt": "2026-12-13T22:43:28.819Z",
       "commentId": 7676084145,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1155-3663023d78bf-780682580a5d",
