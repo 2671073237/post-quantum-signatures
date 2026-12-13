@@ -20,13 +20,30 @@
       "impactReserve": "65",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1072-8878424a0b88-b5bfd8f68278",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-214-20e608527418-6b22dce147c2",
+            "points": "42",
+            "reason_excerpt": "The proof body of pr-1072 explicitly invokes the pr-214 universal constant-sum layer ceiling (LayerCapSelf.result.1) three times in theorems ceiling33, ceiling49, and ceiling65 to establish the impossibility half (M v T < 2^128/192/256 for v ≤ 33/49/65). These imported ceiling results are then combined with the new attainability bounds and monotonicity to yield the exact minimality iff statements. This is substantive reuse of a credited prior result beyond routine infrastructure: without pr-214, the impossibility direction of the three-level minimality theorem would not be proved. The use is n",
+            "reason_hash": "31b7c50104877e6338c818ab14bf8d12ba825762bc8a427fa87560cbb54439c7"
+          }
+        ],
+        "reason": "Only one eligible dependency (pr-214) is listed. The downstream result's proof body demonstrably imports pr-214's LayerCapSelf.result.1 in three places to supply the universal impossibility half of exact minimality at 128/192/256 bits. This is well-supported substantive reuse that goes beyond routine infrastructure: it is the credited combinatorial ceiling that, together with the new DP attainability bounds, closes the minimality iff. Band 2 is appropriate; band 3 requires unusually strong impact, which is not demonstrated (the submission itself adds the attainability and tradeoff corollaries)"
+      },
       "dependencies": [
         "pr-214-20e608527418-6b22dce147c2"
       ],
       "report": "reports/pr-1072-8878424a0b88-b5bfd8f68278.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49088058458",
-      "updatedAt": "2026-12-13T08:53:29.280Z",
+      "updatedAt": "2026-12-13T08:53:34.383Z",
       "commentId": 7668186781,
       "needsResume": true
     },
