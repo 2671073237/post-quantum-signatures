@@ -20,13 +20,30 @@
       "impactReserve": "30",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1151-6bf6ce464b06-2d39fc1066eb",
+        "status": "provisional",
+        "budget": 30,
+        "band_points": 10,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-1072-8878424a0b88-b5bfd8f68278",
+            "points": "20",
+            "reason_excerpt": "Substantive reuse beyond routine infrastructure: the eligible record establishes that a layer reaches capacity 2^128 iff v>=34, 2^192 iff v>=50, and 2^256 iff v>=66. The downstream proof extracts these three exact minimality equivalences and uses them to establish that its verifier-optimal endpoints occur at the smallest feasible signature sizes. Replacing this dependency would require reproving the capacity lower bounds across smaller chain counts, not merely substituting a standard identity. Credit is limited to this minimality contribution; the downstream capacity cliffs, verifier endpoints",
+            "reason_hash": "0537a21ccb191d7f9020512187bee717d69900da60075548ec857c35a8b53b57"
+          }
+        ],
+        "reason": "Award two bands, totaling 20 points from the existing 30-point reserve. The earlier chain-count optimization and the later verifier-work optimization have distinct mathematical content, so the evidence supports meaningful reuse rather than mere citation, duplication or artificial splitting. The imported minimality statements are not used to prove the new capacity cliffs, which limits the demonstrated impact and does not justify band3. No circular attribution is evidenced, and no recursive credit is assigned to earlier dependencies. The remaining 10 reserve points return to the downstream contr"
+      },
       "dependencies": [
         "pr-1072-8878424a0b88-b5bfd8f68278"
       ],
       "report": "reports/pr-1151-6bf6ce464b06-2d39fc1066eb.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49127232983",
-      "updatedAt": "2026-12-13T18:26:46.492Z",
+      "updatedAt": "2026-12-13T18:26:50.810Z",
       "commentId": 7670528066,
       "needsResume": true
     },
