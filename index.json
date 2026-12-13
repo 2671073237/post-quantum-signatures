@@ -15,6 +15,23 @@
       "title": "Erase-budget XMSS counter frontier exact: capacity min(2^b, b+2E+1), full capacity iff E >= (2^b-b)/2, Gray code not erase-optimal for b >= 3",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "3250",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "3250",
+        "problem": "post-quantum-signatures",
+        "returned_points": "650",
+        "total_award_budgets": "201750",
+        "total_awarded": "199870",
+        "total_impact_points": "5074",
+        "total_initial_points": "194796",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "32556",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1035-1aa8b9f0d0d4-814194700972.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49041368264",
-      "updatedAt": "2026-12-13T03:34:35.734Z",
+      "updatedAt": "2026-12-13T03:34:39.479Z",
       "commentId": 7664457993,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1038-bca6a7e72289-897f953cb8aa",
