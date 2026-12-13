@@ -15,6 +15,23 @@
       "title": "XMSS auth-path index aliasing: fold sees only index mod 2^H, b-bit field accepts exactly 2^(b-H) encodings, range check is the exact fix (formal)",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1025",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1025",
+        "problem": "post-quantum-signatures",
+        "returned_points": "205",
+        "total_award_budgets": "232000",
+        "total_awarded": "230120",
+        "total_impact_points": "5479",
+        "total_initial_points": "224641",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "38201",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1039-0e4af8c7c7c9-fc95b9a581fd.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49128239680",
-      "updatedAt": "2026-12-13T20:11:12.544Z",
+      "updatedAt": "2026-12-13T20:11:16.726Z",
       "commentId": 7678934717,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1163-6866d520aa03-03f3f03659ba",
