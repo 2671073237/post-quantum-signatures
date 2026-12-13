@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-996-77318819b282-9283577b2527",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-23-49fe380bcf66-dce8a55a095b",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse is demonstrated beyond imports or citation: big_antichain uses the antichain/CoverFree equivalence, the capacity argument applies the middle-layer bound at r = 1, and the 66-chain specialization uses mid_66_16. The join model and its supporting lemmas also enter the safe-answer incomparability argument. These components supply the deterministic mathematical interface and quantitative bounds transferred to the randomized setting. Although established antichain mathematics is replaceable and receives no discovery credit, this integrated reuse supports band2. The redundant uses ",
+            "reason_hash": "83fe913486355e6b9e086a0433a01e78c85d3fca172794d677cc43233705ba39"
+          }
+        ],
+        "reason": "Award two bands, totaling 62 points from the existing 95-point reserve; the remaining 33 points return to the downstream contributor. The new safe-answer transfer remains the downstream contribution. No additional award is warranted for citations, transitive dependencies, or duplicated uses of the same mathematical components. The evidence does not establish unusually strong impact meriting band3 or indicate artificial splitting or circular attribution. The upfront payout is unchanged, and no recursive allocation occurs."
+      },
       "dependencies": [
         "pr-23-49fe380bcf66-dce8a55a095b"
       ],
       "report": "reports/pr-996-77318819b282-9283577b2527.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49023222168",
-      "updatedAt": "2026-12-13T01:53:08.970Z",
+      "updatedAt": "2026-12-13T01:53:14.282Z",
       "commentId": 7662297363,
       "needsResume": true
     },
