@@ -15,6 +15,23 @@
       "title": "Exact maximum exposure of exactly three signatures on the leanSPHINCS WOTS+C layer: 77.6623% of the codebook, with attaining triple",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1125",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1125",
+        "problem": "post-quantum-signatures",
+        "returned_points": "225",
+        "total_award_budgets": "200950",
+        "total_awarded": "199070",
+        "total_impact_points": "5074",
+        "total_initial_points": "193996",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "32396",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1026-5f86b4599282-5fb1f9009441.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49041368264",
-      "updatedAt": "2026-12-13T03:16:36.476Z",
+      "updatedAt": "2026-12-13T03:16:40.451Z",
       "commentId": 7664367535,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1028-af9321e87d89-bc403a0bfa56",
