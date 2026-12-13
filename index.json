@@ -15,6 +15,23 @@
       "title": "Exact spot-check frontier for hash-based signature batches: one invalid signature makes the saving fraction equal the false-acceptance rate (formal)",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "post-quantum-signatures",
+        "returned_points": "30",
+        "total_award_budgets": "222025",
+        "total_awarded": "220145",
+        "total_impact_points": "5131",
+        "total_initial_points": "215014",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "36554",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1115-e12f56dd9991-87fab4caa186.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49127232983",
-      "updatedAt": "2026-12-13T16:48:58.015Z",
+      "updatedAt": "2026-12-13T16:49:01.550Z",
       "commentId": 7667650935,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1116-a1ce41f60398-ce6984d6dc09",
