@@ -15,6 +15,23 @@
       "title": "Exact forward-secure hash-based signer state law: dyadic future cover has popcount(2^H-t) node seeds and is optimal",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "700",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "700",
+        "problem": "post-quantum-signatures",
+        "returned_points": "140",
+        "total_award_budgets": "192400",
+        "total_awarded": "190520",
+        "total_impact_points": "4887",
+        "total_initial_points": "185633",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "30873",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-950-acb436fa4711-a9b5c5326212.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49023222168",
-      "updatedAt": "2026-12-13T00:34:46.795Z",
+      "updatedAt": "2026-12-13T00:34:52.919Z",
       "commentId": 7662661929,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-970-c76dbdf8f19f-b9ea7b1c0117",
