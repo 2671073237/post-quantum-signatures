@@ -1,6 +1,32 @@
 {
   "entries": [
     {
+      "id": "pr-1210-fa834139f1d3-0aed9a26bf3f",
+      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
+      "chainId": 61999,
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 1210,
+      "head": "fa834139f1d350885768d2e15fc01e62090c7457",
+      "wallet": "0xa61c1b753b6Fd9542790f8991fF8f8a93d56173b",
+      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
+      "protocolCommit": "4990e5ece1aba32062c71b1264b27c75ac70ccbf",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "#497's QROM hidden-seed bound is tight: phase-kickback Grover attains 2q sqrt|S| exactly at q = 1 and to first order; 2^62 queries move 7/32 (formal)",
+      "status": "provisional",
+      "points": "0",
+      "impact": null,
+      "dependencies": [
+        "pr-497-805db8c35d8a-c9e6f895876e",
+        "pr-552-bb1acaab6432-9b4f0fe11a26"
+      ],
+      "report": "reports/pr-1210-fa834139f1d3-0aed9a26bf3f.json",
+      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49160571096",
+      "updatedAt": "2026-12-13T21:54:16.443Z",
+      "commentId": 7675369093,
+      "needsResume": true
+    },
+    {
       "id": "pr-1207-9698660cbf46-797f4fb30a8b",
       "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
       "chainId": 61999,
@@ -100,32 +126,6 @@
       "updatedAt": "2026-12-13T21:49:53.317Z",
       "commentId": 7674748559,
       "needsResume": false
-    },
-    {
-      "id": "pr-1210-fa834139f1d3-0aed9a26bf3f",
-      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
-      "chainId": 61999,
-      "repository": "MuncleUscles/post-quantum-signatures",
-      "pr": 1210,
-      "head": "fa834139f1d350885768d2e15fc01e62090c7457",
-      "wallet": "0xa61c1b753b6Fd9542790f8991fF8f8a93d56173b",
-      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
-      "protocolCommit": "4990e5ece1aba32062c71b1264b27c75ac70ccbf",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "#497's QROM hidden-seed bound is tight: phase-kickback Grover attains 2q sqrt|S| exactly at q = 1 and to first order; 2^62 queries move 7/32 (formal)",
-      "status": "provisional",
-      "points": "0",
-      "impact": null,
-      "dependencies": [
-        "pr-497-805db8c35d8a-c9e6f895876e",
-        "pr-552-bb1acaab6432-9b4f0fe11a26"
-      ],
-      "report": "reports/pr-1210-fa834139f1d3-0aed9a26bf3f.json",
-      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49160571096",
-      "updatedAt": "2026-12-13T21:49:17.209Z",
-      "commentId": 7675369093,
-      "needsResume": true
     },
     {
       "id": "pr-1159-355d8ecc374b-5166f3f3d631",
