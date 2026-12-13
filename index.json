@@ -20,13 +20,30 @@
       "impactReserve": "130",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1142-7cc7477ea50c-db9cb9cf842d",
+        "status": "provisional",
+        "budget": 130,
+        "band_points": 43,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-996-77318819b282-9283577b2527",
+            "points": "86",
+            "reason_excerpt": "The verified proof body of SupportTags.result uses PR 996 in three substantive ways. First, the fixed-size theorem's necessity direction calls RandCap.result.2.1 directly, so the exact capacity equivalence and the 66-chain figure 793789278901572117765429666259733617420 depend on that upper bound. Second, the general necessity theorem relies on PR 996's exists_safe and on its Wins and forgeProb definitions, and the safe_mass bound relies on weight_sum. Third, the whole result is stated in PR 996's IsDist/forgeProb game. This is more than citation, and the sharp necessity direction cannot be swa",
+            "reason_hash": "6d8b43a2c908100fca93451a24a220249ae0149c906fdd197b0bd63796df7c3b"
+          }
+        ],
+        "reason": "Only PR 996 is an eligible dependency, and its proof-body use is verified. It supplies the game definitions and the necessity bound that the downstream sharp-capacity equivalence needs, so the reuse is well supported and substantive. The award is capped at band 2 because PR 1142 contributes the main new discovery (the order-reflecting label construction, the mixed-size criterion and the separation). One band is used and the rest of the reserve is left unspent."
+      },
       "dependencies": [
         "pr-996-77318819b282-9283577b2527"
       ],
       "report": "reports/pr-1142-7cc7477ea50c-db9cb9cf842d.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49127232983",
-      "updatedAt": "2026-12-13T17:53:03.554Z",
+      "updatedAt": "2026-12-13T17:53:07.667Z",
       "commentId": 7669677223,
       "needsResume": true
     },
