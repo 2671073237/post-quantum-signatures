@@ -15,6 +15,23 @@
       "title": "Exact min-entropy and uniform extrema for the FORS multi-query collision polynomial on [0, 2/(r+1)]",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "225",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "225",
+        "problem": "post-quantum-signatures",
+        "returned_points": "45",
+        "total_award_budgets": "215750",
+        "total_awarded": "213870",
+        "total_impact_points": "5116",
+        "total_initial_points": "208754",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "35314",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1075-0f19b221dd8a-b0b371d6b9af.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49111377372",
-      "updatedAt": "2026-12-13T13:48:11.124Z",
+      "updatedAt": "2026-12-13T13:48:15.825Z",
       "commentId": 7671466786,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1077-20f8dc29baa5-62b19fbc1cbf",
