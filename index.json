@@ -15,6 +15,23 @@
       "title": "FORS/XMSS stateless load spectrum law: exact joint factorial moments of N_r, mean, variance/covariance inputs, load partition",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1100",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1100",
+        "problem": "post-quantum-signatures",
+        "returned_points": "220",
+        "total_award_budgets": "222250",
+        "total_awarded": "220370",
+        "total_impact_points": "5131",
+        "total_initial_points": "215239",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "36599",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1117-1f83a5470359-beb5336dd535.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49127232983",
-      "updatedAt": "2026-12-13T17:01:41.453Z",
+      "updatedAt": "2026-12-13T17:01:45.664Z",
       "commentId": 7667770305,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1120-8e2517b65cdf-0842c36cf959",
