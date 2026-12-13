@@ -15,13 +15,30 @@
       "title": "Exact time-memory-data tradeoff for hash-chain preimage tables: coverage, merge waste, multi-target necessity, balance",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "600",
+        "problem": "post-quantum-signatures",
+        "returned_points": "120",
+        "total_award_budgets": "234875",
+        "total_awarded": "232995",
+        "total_impact_points": "5479",
+        "total_initial_points": "227516",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "38776",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1200-3553a09529f6-8e64a8d334b5.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49160571096",
-      "updatedAt": "2026-12-13T21:19:03.638Z",
+      "updatedAt": "2026-12-13T21:19:08.719Z",
       "commentId": 7674258426,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1199-643043d1f06d-8a395bcabf07",
