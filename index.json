@@ -15,6 +15,23 @@
       "title": "XMSS authentication-path sibling-block involution law: sibling map pairs {2p,2p+1}, side is the index bit, each node serves exactly 2^k leaves (formal)",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "700",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "700",
+        "problem": "post-quantum-signatures",
+        "returned_points": "140",
+        "total_award_budgets": "200475",
+        "total_awarded": "198595",
+        "total_impact_points": "5074",
+        "total_initial_points": "193521",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "32301",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1023-55297865555b-5bc8d0d63d61.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49041368264",
-      "updatedAt": "2026-12-13T03:06:59.095Z",
+      "updatedAt": "2026-12-13T03:07:03.132Z",
       "commentId": 7663829534,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1015-0a6db25be6f8-33f1412c12da",
