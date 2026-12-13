@@ -15,13 +15,30 @@
       "title": "Forking lemma for Fiat-Shamir rewinding: exact fork-pair count, acceptance bound, variance excess and sharp knowledge-error threshold",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "120",
+        "initial_points": "975",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1095",
+        "problem": "post-quantum-signatures",
+        "returned_points": "135",
+        "total_award_budgets": "225875",
+        "total_awarded": "223995",
+        "total_impact_points": "5417",
+        "total_initial_points": "218578",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "37038",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1198-4847f946b3c4-929da1e853f6.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49128239680",
-      "updatedAt": "2026-12-13T18:38:57.910Z",
+      "updatedAt": "2026-12-13T18:39:03.019Z",
       "commentId": 7675066954,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1074-474b6081ed23-023b9137f245",
