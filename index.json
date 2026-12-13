@@ -15,6 +15,23 @@
       "title": "Exact min-cut and nested verifier-work laws for OptimalOTS disclosure DAGs",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "25921",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "25921",
+        "problem": "post-quantum-signatures",
+        "returned_points": "5081",
+        "total_award_budgets": "237400",
+        "total_awarded": "235455",
+        "total_impact_points": "5479",
+        "total_initial_points": "229976",
+        "total_note_points": "17700",
+        "total_reserved_points": "1945",
+        "total_returned_points": "39216",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1158-ca93019022aa-13fa0981dcc5.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49160571096",
-      "updatedAt": "2026-12-13T22:01:00.290Z",
+      "updatedAt": "2026-12-13T22:01:04.732Z",
       "commentId": 7680920331,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1215-a8e23528362d-aeb2206568fb",
