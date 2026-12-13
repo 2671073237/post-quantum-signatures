@@ -15,6 +15,23 @@
       "title": "Exact second-largest-digit law for constant-sum WOTS+C layers",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "625",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "625",
+        "problem": "post-quantum-signatures",
+        "returned_points": "125",
+        "total_award_budgets": "236450",
+        "total_awarded": "234570",
+        "total_impact_points": "5479",
+        "total_initial_points": "229091",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "39091",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1206-29b97679b67b-d13dabb53f5e.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49160571096",
-      "updatedAt": "2026-12-13T21:49:48.619Z",
+      "updatedAt": "2026-12-13T21:49:53.317Z",
       "commentId": 7674748559,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1210-fa834139f1d3-0aed9a26bf3f",
