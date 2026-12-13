@@ -15,6 +15,23 @@
       "title": "XMSS counter torn-write ambiguity is exactly 2^hamming: Gray frontier, whole-space worst case, total budget",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "20",
+        "initial_points": "1505",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1525",
+        "problem": "post-quantum-signatures",
+        "returned_points": "225",
+        "total_award_budgets": "216125",
+        "total_awarded": "214245",
+        "total_impact_points": "5131",
+        "total_initial_points": "209114",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "35374",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1073-ed67830f2988-1753bee115b1.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49111377372",
-      "updatedAt": "2026-12-13T14:13:23.121Z",
+      "updatedAt": "2026-12-13T14:13:28.062Z",
       "commentId": 7673488648,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1090-c234f9256e42-343dafb11c5d",
