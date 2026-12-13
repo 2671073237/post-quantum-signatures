@@ -15,6 +15,23 @@
       "title": "Exact distribution (PMF) of the Hamming distance over ordered pairs of constant-sum WOTS+C layer words",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "775",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "775",
+        "problem": "post-quantum-signatures",
+        "returned_points": "155",
+        "total_award_budgets": "228400",
+        "total_awarded": "226520",
+        "total_impact_points": "5417",
+        "total_initial_points": "221103",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "37543",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1170-389fba9e88b0-0e369a4370a5.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49128239680",
-      "updatedAt": "2026-12-13T19:08:45.523Z",
+      "updatedAt": "2026-12-13T19:08:49.288Z",
       "commentId": 7672743180,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1165-dd1593098e97-3bdcf4031e4c",
