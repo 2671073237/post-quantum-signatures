@@ -15,6 +15,23 @@
       "title": "Exact PORS+FP leaf-index span, order-statistic distributions, first-moment laws, and Octopus single-subtree containment",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "225",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "225",
+        "problem": "post-quantum-signatures",
+        "returned_points": "45",
+        "total_award_budgets": "202600",
+        "total_awarded": "200720",
+        "total_impact_points": "5074",
+        "total_initial_points": "195646",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "32726",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-924-46989a75f62a-6d319c1531de.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49041368264",
-      "updatedAt": "2026-12-13T03:48:28.295Z",
+      "updatedAt": "2026-12-13T03:48:32.061Z",
       "commentId": 7665102727,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1043-53d94d8ce417-4bceedc8620b",
