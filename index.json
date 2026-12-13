@@ -15,6 +15,23 @@
       "title": "Exact inversion census of constant-sum WOTS+C layers by word enumeration: inversions = non-inversions, equal pairs C(v,2)X, 4I+v(v-1)X=v(v-1)N (formal)",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "post-quantum-signatures",
+        "returned_points": "30",
+        "total_award_budgets": "224200",
+        "total_awarded": "222190",
+        "total_impact_points": "5131",
+        "total_initial_points": "217059",
+        "total_note_points": "17700",
+        "total_reserved_points": "2010",
+        "total_returned_points": "36859",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1144-f073fcd826c4-f0045da3d0ca.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49127232983",
-      "updatedAt": "2026-12-13T17:53:46.639Z",
+      "updatedAt": "2026-12-13T17:53:50.609Z",
       "commentId": 7669062111,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1142-7cc7477ea50c-db9cb9cf842d",
