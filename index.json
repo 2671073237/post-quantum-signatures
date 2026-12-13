@@ -15,13 +15,30 @@
       "title": "FORS index-only leaf derivation collapses k index matches to one revealed set: 14^14 forgeable tuples from one signature",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "3025",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "3025",
+        "problem": "post-quantum-signatures",
+        "returned_points": "545",
+        "total_award_budgets": "208550",
+        "total_awarded": "206670",
+        "total_impact_points": "5074",
+        "total_initial_points": "201596",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "33916",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1047-5838b1f3e370-5769d0c80419.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49078112753",
-      "updatedAt": "2026-12-13T07:07:13.059Z",
+      "updatedAt": "2026-12-13T07:07:18.936Z",
       "commentId": 7666163788,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1078-b5fdbb919ede-58f0c839ffa3",
