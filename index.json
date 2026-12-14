@@ -15,6 +15,23 @@
       "title": "Exact pattern-collision (Renyi-2) law of constant-sum WOTS+C layers: squared-fiber numerators and q-query bounds at leanXMSS/leanSPHINCS (formal)",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "925",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "925",
+        "problem": "post-quantum-signatures",
+        "returned_points": "185",
+        "total_award_budgets": "242525",
+        "total_awarded": "240645",
+        "total_impact_points": "5603",
+        "total_initial_points": "235042",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "40182",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1258-e3051d5b6a60-eeba89890dab.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49162008637",
-      "updatedAt": "2026-12-14T01:07:36.985Z",
+      "updatedAt": "2026-12-14T01:07:41.124Z",
       "commentId": 7682166847,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1256-b11c0a080354-7219e6029bdb",
