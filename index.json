@@ -1,6 +1,70 @@
 {
   "entries": [
     {
+      "id": "pr-1444-b7c64763f98d-fe70f56f3b50",
+      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
+      "chainId": 61999,
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 1444,
+      "head": "b7c64763f98d341eab26d35d22794651d67fd0c6",
+      "wallet": "0x61A20910667331e7507e2c3B7442816D82446601",
+      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
+      "protocolCommit": "05a99f553d7919ce0cb8f4b60ce76d6614269d97",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "leanXMSS whole verifier in the ROM, many keys, at most one signature per leaf: any other accepted claim has probability at most 3(q+93)/2^128 (formal)",
+      "status": "credited",
+      "points": "380",
+      "walletTotalPoints": {
+        "impact_points": "10",
+        "initial_points": "2601",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2611",
+        "problem": "post-quantum-signatures",
+        "returned_points": "321",
+        "total_award_budgets": "271125",
+        "total_awarded": "269150",
+        "total_impact_points": "6124",
+        "total_initial_points": "263026",
+        "total_note_points": "17700",
+        "total_reserved_points": "1975",
+        "total_returned_points": "45286",
+        "transferable": false
+      },
+      "awardBudget": "475",
+      "initialPaid": "380",
+      "impactReserve": "95",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-1444-b7c64763f98d-fe70f56f3b50",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-957-516816254129-d033750b4750",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse goes beyond importing an oracle interface: the downstream proof uses the earlier hidden-value event Bad and counting lemma good_ge to bound hidden-step discovery throughout the whole verifier computation, and uses part 3 of its result to derive the closed-form bound 3(q+93)/2^128. The exact earlier artifact's proof-body use is independently verified. This transfers a chain-inversion probability argument into a materially broader forgery game, rather than merely citing it. Band3 is not justified: the downstream work supplies the whole-verifier descent and constant-sum reductio",
+            "reason_hash": "7d7a1a715daf91b2eaeca9c982fdcfefac53b9ee7f58b6ce72e07554031ea408"
+          }
+        ],
+        "reason": "Award two bands, totaling 62 points from the existing 95-point reserve; return the remaining 33 points to the downstream contributor. The upfront payout is unchanged. The award recognizes the reused probability argument, not discovery credit for generic random-oracle infrastructure. The evidence supports a genuine extension rather than artificial splitting, circular attribution, or duplicate awards. No allocation is made for unlisted work, and the remaining band is not spent merely because reserve remains."
+      },
+      "dependencies": [
+        "pr-957-516816254129-d033750b4750"
+      ],
+      "report": "reports/pr-1444-b7c64763f98d-fe70f56f3b50.json",
+      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49280222411",
+      "updatedAt": "2026-12-14T19:07:07.198Z",
+      "commentId": 7707043544,
+      "needsResume": true
+    },
+    {
       "id": "pr-1476-0d8db7152be1-3561cd236b68",
       "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
       "chainId": 61999,
@@ -93,70 +157,6 @@
       "updatedAt": "2026-12-14T19:06:12.323Z",
       "commentId": 7691359964,
       "needsResume": false
-    },
-    {
-      "id": "pr-1444-b7c64763f98d-fe70f56f3b50",
-      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
-      "chainId": 61999,
-      "repository": "MuncleUscles/post-quantum-signatures",
-      "pr": 1444,
-      "head": "b7c64763f98d341eab26d35d22794651d67fd0c6",
-      "wallet": "0x61A20910667331e7507e2c3B7442816D82446601",
-      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
-      "protocolCommit": "05a99f553d7919ce0cb8f4b60ce76d6614269d97",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "leanXMSS whole verifier in the ROM, many keys, at most one signature per leaf: any other accepted claim has probability at most 3(q+93)/2^128 (formal)",
-      "status": "credited",
-      "points": "380",
-      "walletTotalPoints": {
-        "impact_points": "10",
-        "initial_points": "2601",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "2611",
-        "problem": "post-quantum-signatures",
-        "returned_points": "321",
-        "total_award_budgets": "271125",
-        "total_awarded": "269150",
-        "total_impact_points": "6124",
-        "total_initial_points": "263026",
-        "total_note_points": "17700",
-        "total_reserved_points": "1975",
-        "total_returned_points": "45286",
-        "transferable": false
-      },
-      "awardBudget": "475",
-      "initialPaid": "380",
-      "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-1444-b7c64763f98d-fe70f56f3b50",
-        "status": "provisional",
-        "budget": 95,
-        "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-957-516816254129-d033750b4750",
-            "points": "62",
-            "reason_excerpt": "Substantive reuse goes beyond importing an oracle interface: the downstream proof uses the earlier hidden-value event Bad and counting lemma good_ge to bound hidden-step discovery throughout the whole verifier computation, and uses part 3 of its result to derive the closed-form bound 3(q+93)/2^128. The exact earlier artifact's proof-body use is independently verified. This transfers a chain-inversion probability argument into a materially broader forgery game, rather than merely citing it. Band3 is not justified: the downstream work supplies the whole-verifier descent and constant-sum reductio",
-            "reason_hash": "7d7a1a715daf91b2eaeca9c982fdcfefac53b9ee7f58b6ce72e07554031ea408"
-          }
-        ],
-        "reason": "Award two bands, totaling 62 points from the existing 95-point reserve; return the remaining 33 points to the downstream contributor. The upfront payout is unchanged. The award recognizes the reused probability argument, not discovery credit for generic random-oracle infrastructure. The evidence supports a genuine extension rather than artificial splitting, circular attribution, or duplicate awards. No allocation is made for unlisted work, and the remaining band is not spent merely because reserve remains."
-      },
-      "dependencies": [
-        "pr-957-516816254129-d033750b4750"
-      ],
-      "report": "reports/pr-1444-b7c64763f98d-fe70f56f3b50.json",
-      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49280222411",
-      "updatedAt": "2026-12-14T19:03:02.300Z",
-      "commentId": 7707043544,
-      "needsResume": true
     },
     {
       "id": "pr-1442-7d4e4b638fd0-f7485f51cc82",
