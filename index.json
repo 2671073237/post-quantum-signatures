@@ -15,13 +15,30 @@
       "title": "Length-extension law: one secret-prefix tag forges exactly A^l suffixes, truncation to t of t+u bits leaves exactly 2^u candidate states",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "375",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "375",
+        "problem": "post-quantum-signatures",
+        "returned_points": "75",
+        "total_award_budgets": "270650",
+        "total_awarded": "268770",
+        "total_impact_points": "6124",
+        "total_initial_points": "262646",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "45286",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1467-364e45fd687a-dc2cfcc5a6a2.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49280222411",
-      "updatedAt": "2026-12-14T18:32:06.965Z",
+      "updatedAt": "2026-12-14T18:32:12.900Z",
       "commentId": 7690433282,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1472-8e2c979a6cce-d8a7853f150c",
