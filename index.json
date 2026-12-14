@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "id": "pr-1424-8c20afe47a8f-6a8e3bbc8244",
+      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
+      "chainId": 61999,
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 1424,
+      "head": "8c20afe47a8f7d4c9c0fa33273943fbca36d7585",
+      "wallet": "0x2e91d81d8caac7d854cc2370956c4d24c68b1f88",
+      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
+      "protocolCommit": "e204198e7189fc48569d4cdd5b3ca55501d00057",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Sharp minimax constant for randomized two-chain signatures: worst-pair safety is asymptotic to 1/(2M)",
+      "status": "provisional",
+      "points": "0",
+      "impact": null,
+      "dependencies": [
+        "pr-1277-c4b34659caa0-e5acba7c3c66"
+      ],
+      "report": "reports/pr-1424-8c20afe47a8f-6a8e3bbc8244.json",
+      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49274098929",
+      "updatedAt": "2026-12-14T14:38:47.517Z",
+      "commentId": 7686938598,
+      "needsResume": true
+    },
+    {
       "id": "pr-1425-cb8682becdfc-30c2682466ab",
       "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
       "chainId": 61999,
@@ -81,31 +106,6 @@
       "updatedAt": "2026-12-14T14:36:24.103Z",
       "commentId": 7700763729,
       "needsResume": false
-    },
-    {
-      "id": "pr-1424-8c20afe47a8f-6a8e3bbc8244",
-      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
-      "chainId": 61999,
-      "repository": "MuncleUscles/post-quantum-signatures",
-      "pr": 1424,
-      "head": "8c20afe47a8f7d4c9c0fa33273943fbca36d7585",
-      "wallet": "0x2e91d81d8caac7d854cc2370956c4d24c68b1f88",
-      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
-      "protocolCommit": "e204198e7189fc48569d4cdd5b3ca55501d00057",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Sharp minimax constant for randomized two-chain signatures: worst-pair safety is asymptotic to 1/(2M)",
-      "status": "provisional",
-      "points": "0",
-      "impact": null,
-      "dependencies": [
-        "pr-1277-c4b34659caa0-e5acba7c3c66"
-      ],
-      "report": "reports/pr-1424-8c20afe47a8f-6a8e3bbc8244.json",
-      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49274098929",
-      "updatedAt": "2026-12-14T14:34:50.460Z",
-      "commentId": 7686938598,
-      "needsResume": true
     },
     {
       "id": "pr-1423-21483502166a-ad19a7ab2aaf",
