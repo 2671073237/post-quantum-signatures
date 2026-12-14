@@ -1,6 +1,70 @@
 {
   "entries": [
     {
+      "id": "pr-1354-2e0617ca1448-f4d60b5039a9",
+      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
+      "chainId": 61999,
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 1354,
+      "head": "2e0617ca144881e9a7ac398273d616c6daa81eee",
+      "wallet": "0x2161258CDde4065182C83A6e792b6e5841cCB7B5",
+      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
+      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Rerandomizable signatures: byte-level SUF-CMA is impossible, quotient SUF-CMA at no loss (formal)",
+      "status": "credited",
+      "points": "120",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1825",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1825",
+        "problem": "post-quantum-signatures",
+        "returned_points": "205",
+        "total_award_budgets": "258975",
+        "total_awarded": "257065",
+        "total_impact_points": "5757",
+        "total_initial_points": "251308",
+        "total_note_points": "17700",
+        "total_reserved_points": "1910",
+        "total_returned_points": "43288",
+        "transferable": false
+      },
+      "awardBudget": "150",
+      "initialPaid": "120",
+      "impactReserve": "30",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-1354-2e0617ca1448-f4d60b5039a9",
+        "status": "provisional",
+        "budget": 30,
+        "band_points": 10,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-532-d943fbe24b94-22d4e1c1d832",
+            "points": "10",
+            "reason_excerpt": "The proof body of Rerand.result uses pr-532 directly. It applies MultiKey.result at N=1 and reuses multiScheme, keyLog, implWM, genKeys, gen1, liftL and the query-cost lemmas. The one-key coupling gameMulti_eq and the main inequality both rest on this. The use is real and checked, so it earns credit. It is still the degenerate one-key case of a multi-key theorem, and the multi-key generality is not exercised. The new transcript-projection and cost-accounting work was done downstream, and a direct one-key reduction could replace the import. That makes this useful but replaceable infrastructure,",
+            "reason_hash": "74d9b3061000984f152f2a1340896e5d1dd8873affadc9ec810e5b84d1039a19"
+          }
+        ],
+        "reason": "One eligible dependency, pr-532, has verified proof-body use. It supplies the multi-key bound at one key and its supporting definitions, which the quotient-game reduction relies on. Because the one-key specialization is replaceable and the downstream result adds its own coupling and cost accounting, I allocate a single band (10 points) and leave the rest of the reserve unspent. No artificial splitting, circular attribution or duplication was found."
+      },
+      "dependencies": [
+        "pr-532-d943fbe24b94-22d4e1c1d832"
+      ],
+      "report": "reports/pr-1354-2e0617ca1448-f4d60b5039a9.json",
+      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49225565806",
+      "updatedAt": "2026-12-14T09:08:41.429Z",
+      "commentId": 7690088043,
+      "needsResume": true
+    },
+    {
       "id": "pr-1358-6e809e917380-64af8e37a209",
       "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
       "chainId": 61999,
@@ -79,70 +143,6 @@
       "updatedAt": "2026-12-14T09:06:21.321Z",
       "commentId": 7690849736,
       "needsResume": false
-    },
-    {
-      "id": "pr-1354-2e0617ca1448-f4d60b5039a9",
-      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
-      "chainId": 61999,
-      "repository": "MuncleUscles/post-quantum-signatures",
-      "pr": 1354,
-      "head": "2e0617ca144881e9a7ac398273d616c6daa81eee",
-      "wallet": "0x2161258CDde4065182C83A6e792b6e5841cCB7B5",
-      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
-      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Rerandomizable signatures: byte-level SUF-CMA is impossible, quotient SUF-CMA at no loss (formal)",
-      "status": "credited",
-      "points": "120",
-      "walletTotalPoints": {
-        "impact_points": "0",
-        "initial_points": "1825",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "1825",
-        "problem": "post-quantum-signatures",
-        "returned_points": "205",
-        "total_award_budgets": "258975",
-        "total_awarded": "257065",
-        "total_impact_points": "5757",
-        "total_initial_points": "251308",
-        "total_note_points": "17700",
-        "total_reserved_points": "1910",
-        "total_returned_points": "43288",
-        "transferable": false
-      },
-      "awardBudget": "150",
-      "initialPaid": "120",
-      "impactReserve": "30",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-1354-2e0617ca1448-f4d60b5039a9",
-        "status": "provisional",
-        "budget": 30,
-        "band_points": 10,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 1,
-            "id": "pr-532-d943fbe24b94-22d4e1c1d832",
-            "points": "10",
-            "reason_excerpt": "The proof body of Rerand.result uses pr-532 directly. It applies MultiKey.result at N=1 and reuses multiScheme, keyLog, implWM, genKeys, gen1, liftL and the query-cost lemmas. The one-key coupling gameMulti_eq and the main inequality both rest on this. The use is real and checked, so it earns credit. It is still the degenerate one-key case of a multi-key theorem, and the multi-key generality is not exercised. The new transcript-projection and cost-accounting work was done downstream, and a direct one-key reduction could replace the import. That makes this useful but replaceable infrastructure,",
-            "reason_hash": "74d9b3061000984f152f2a1340896e5d1dd8873affadc9ec810e5b84d1039a19"
-          }
-        ],
-        "reason": "One eligible dependency, pr-532, has verified proof-body use. It supplies the multi-key bound at one key and its supporting definitions, which the quotient-game reduction relies on. Because the one-key specialization is replaceable and the downstream result adds its own coupling and cost accounting, I allocate a single band (10 points) and leave the rest of the reserve unspent. No artificial splitting, circular attribution or duplication was found."
-      },
-      "dependencies": [
-        "pr-532-d943fbe24b94-22d4e1c1d832"
-      ],
-      "report": "reports/pr-1354-2e0617ca1448-f4d60b5039a9.json",
-      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49225565806",
-      "updatedAt": "2026-12-14T09:04:34.802Z",
-      "commentId": 7690088043,
-      "needsResume": true
     },
     {
       "id": "pr-1352-40a20c3da35f-5a1c61a19a8d",
