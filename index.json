@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Sanitizable signatures: sanitizer rewrites the mutable part, fixed part stays SUF-CMA (formal)",
       "status": "credited",
-      "points": "120",
+      "points": "140",
       "walletTotalPoints": {
         "impact_points": "0",
         "initial_points": "1685",
@@ -35,15 +35,15 @@
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "20",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-1221-815078b91239-092f4799e3a8",
-        "status": "provisional",
+        "status": "settled",
         "budget": 30,
         "band_points": 10,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "10",
+        "returned_points": "20",
         "allocations": [
           {
             "band": 1,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-1221-815078b91239-092f4799e3a8.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49162008637",
-      "updatedAt": "2026-12-14T00:49:32.069Z",
+      "updatedAt": "2026-12-14T00:49:36.879Z",
       "commentId": 7683244162,
       "needsResume": true
     },
