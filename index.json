@@ -15,15 +15,32 @@
       "title": "Designated confirmer signatures: confirmer confirms and converts but cannot forge, SUF-CMA at no loss (formal)",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1705",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1705",
+        "problem": "post-quantum-signatures",
+        "returned_points": "205",
+        "total_award_budgets": "251150",
+        "total_awarded": "249270",
+        "total_impact_points": "5695",
+        "total_initial_points": "243575",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "41815",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [
         "pr-532-d943fbe24b94-22d4e1c1d832"
       ],
       "report": "reports/pr-1345-267636304f9d-f8846355820c.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49225565806",
-      "updatedAt": "2026-12-14T06:27:31.077Z",
+      "updatedAt": "2026-12-14T06:27:36.728Z",
       "commentId": 7684058886,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-972-04ca9623242e-d1f62e142ed1",
