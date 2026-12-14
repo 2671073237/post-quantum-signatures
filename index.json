@@ -15,13 +15,30 @@
       "title": "Exact extremal cubed-digit law for the leanSPHINCS and leanXMSS WOTS+C constant-sum layers",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "post-quantum-signatures",
+        "returned_points": "0",
+        "total_award_budgets": "242525",
+        "total_awarded": "240645",
+        "total_impact_points": "5603",
+        "total_initial_points": "235042",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "40182",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1262-5d22a08b79aa-b32d739accfc.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49162008637",
-      "updatedAt": "2026-12-14T01:09:17.326Z",
+      "updatedAt": "2026-12-14T01:09:22.859Z",
       "commentId": 7679893899,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1258-e3051d5b6a60-eeba89890dab",
