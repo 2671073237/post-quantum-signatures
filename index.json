@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact digit-occupancy census of cap-3 WOTS+C layers: mask distribution, complement symmetry, missing-endpoint laws, full-occupancy iff",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1499-24394d2af532-167764d13d5d.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49370934687",
-      "updatedAt": "2026-12-14T20:50:52.603Z",
+      "updatedAt": "2026-12-14T20:50:58.061Z",
       "commentId": 7692238146,
-      "needsResume": true
+      "needsResume": true,
+      "decidedAt": "2026-12-14T20:50:58.061Z"
     },
     {
       "id": "pr-1497-2d5114a869ba-bc4d1e0c4fb9",
