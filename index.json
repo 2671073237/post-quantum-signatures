@@ -1,6 +1,70 @@
 {
   "entries": [
     {
+      "id": "pr-1463-ebe3188d5c7c-a3f8e7fc092b",
+      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
+      "chainId": 61999,
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 1463,
+      "head": "ebe3188d5c7cc702535638773be206ed6cffd025",
+      "wallet": "0xAbfc1b8Bd5dd1a9C3383cf60c9388f35558B9BAD",
+      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
+      "protocolCommit": "e204198e7189fc48569d4cdd5b3ca55501d00057",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Prescribed XMSS signer loads admit contiguous ranges that reduce or preserve path changes at every level",
+      "status": "credited",
+      "points": "380",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1813",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1813",
+        "problem": "post-quantum-signatures",
+        "returned_points": "193",
+        "total_award_budgets": "270025",
+        "total_awarded": "268050",
+        "total_impact_points": "6062",
+        "total_initial_points": "261988",
+        "total_note_points": "17700",
+        "total_reserved_points": "1975",
+        "total_returned_points": "45128",
+        "transferable": false
+      },
+      "awardBudget": "475",
+      "initialPaid": "380",
+      "impactReserve": "95",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-1463-ebe3188d5c7c-a3f8e7fc092b",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-1031-1005f54f01bb-ae8fc7d0052f",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse goes beyond imports or routine infrastructure. In Quota.premium, the earlier result's attaining unrestricted witness proves necessity of the exact surcharge, while its universal lower bound proves sufficiency. This supplies the sharp comparator over schedules allowing repeated leaves and empty workers; the prescribed-load packing theorem alone does not establish that comparison. The downstream compression proof also uses the earlier distinct-label bound to initialize its merge invariant. Replacing this evidence would require re-establishing mathematical bounds and attainment,",
+            "reason_hash": "faf70f3beef95e95d16dce363a123995df03376c37b02b64b41962b45cd0e69c"
+          }
+        ],
+        "reason": "Award two bands, totaling 62 points from the existing 95-point reserve. The evidence demonstrates meaningful reuse of an earlier sharp optimization result in a distinct prescribed-load extension, with no demonstrated artificial splitting, circular attribution or duplicate allocation. Routine structural definitions receive no separate award. The remaining 33 points return to the downstream contributor; the upfront payout and fixed total budget remain unchanged, with no recursive propagation."
+      },
+      "dependencies": [
+        "pr-1031-1005f54f01bb-ae8fc7d0052f"
+      ],
+      "report": "reports/pr-1463-ebe3188d5c7c-a3f8e7fc092b.json",
+      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49280222411",
+      "updatedAt": "2026-12-14T17:55:08.330Z",
+      "commentId": 7690602123,
+      "needsResume": true
+    },
+    {
       "id": "pr-1464-afbec10d8e15-955118dfc757",
       "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
       "chainId": 61999,
@@ -68,70 +132,6 @@
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49280222411",
       "updatedAt": "2026-12-14T17:48:44.742Z",
       "commentId": 7690100497,
-      "needsResume": true
-    },
-    {
-      "id": "pr-1463-ebe3188d5c7c-a3f8e7fc092b",
-      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
-      "chainId": 61999,
-      "repository": "MuncleUscles/post-quantum-signatures",
-      "pr": 1463,
-      "head": "ebe3188d5c7cc702535638773be206ed6cffd025",
-      "wallet": "0xAbfc1b8Bd5dd1a9C3383cf60c9388f35558B9BAD",
-      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
-      "protocolCommit": "e204198e7189fc48569d4cdd5b3ca55501d00057",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Prescribed XMSS signer loads admit contiguous ranges that reduce or preserve path changes at every level",
-      "status": "credited",
-      "points": "380",
-      "walletTotalPoints": {
-        "impact_points": "0",
-        "initial_points": "1813",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "300",
-        "points": "1813",
-        "problem": "post-quantum-signatures",
-        "returned_points": "193",
-        "total_award_budgets": "270025",
-        "total_awarded": "268050",
-        "total_impact_points": "6062",
-        "total_initial_points": "261988",
-        "total_note_points": "17700",
-        "total_reserved_points": "1975",
-        "total_returned_points": "45128",
-        "transferable": false
-      },
-      "awardBudget": "475",
-      "initialPaid": "380",
-      "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-1463-ebe3188d5c7c-a3f8e7fc092b",
-        "status": "provisional",
-        "budget": 95,
-        "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-1031-1005f54f01bb-ae8fc7d0052f",
-            "points": "62",
-            "reason_excerpt": "Substantive reuse goes beyond imports or routine infrastructure. In Quota.premium, the earlier result's attaining unrestricted witness proves necessity of the exact surcharge, while its universal lower bound proves sufficiency. This supplies the sharp comparator over schedules allowing repeated leaves and empty workers; the prescribed-load packing theorem alone does not establish that comparison. The downstream compression proof also uses the earlier distinct-label bound to initialize its merge invariant. Replacing this evidence would require re-establishing mathematical bounds and attainment,",
-            "reason_hash": "faf70f3beef95e95d16dce363a123995df03376c37b02b64b41962b45cd0e69c"
-          }
-        ],
-        "reason": "Award two bands, totaling 62 points from the existing 95-point reserve. The evidence demonstrates meaningful reuse of an earlier sharp optimization result in a distinct prescribed-load extension, with no demonstrated artificial splitting, circular attribution or duplicate allocation. Routine structural definitions receive no separate award. The remaining 33 points return to the downstream contributor; the upfront payout and fixed total budget remain unchanged, with no recursive propagation."
-      },
-      "dependencies": [
-        "pr-1031-1005f54f01bb-ae8fc7d0052f"
-      ],
-      "report": "reports/pr-1463-ebe3188d5c7c-a3f8e7fc092b.json",
-      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49280222411",
-      "updatedAt": "2026-12-14T17:45:54.856Z",
-      "commentId": 7690602123,
       "needsResume": true
     },
     {
