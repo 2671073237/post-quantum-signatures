@@ -15,6 +15,23 @@
       "title": "leanXMSS tweak address encoding exact: injective, domain-separated, sharp node truncation (formal)",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "post-quantum-signatures",
+        "returned_points": "30",
+        "total_award_budgets": "262875",
+        "total_awarded": "260995",
+        "total_impact_points": "5907",
+        "total_initial_points": "255088",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "43948",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1393-693a624eb06f-213b17b8bd1a.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49274098929",
-      "updatedAt": "2026-12-14T12:26:55.824Z",
+      "updatedAt": "2026-12-14T12:27:00.330Z",
       "commentId": 7685980353,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1383-4312c5ae8bb4-ce2a853fbc46",
