@@ -15,6 +15,23 @@
       "title": "WOTS+C parameter-migration forgery frontier: exact interval [L, v'c'], raising the target sum breaks issued signatures, lowering it is safe",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "post-quantum-signatures",
+        "returned_points": "30",
+        "total_award_budgets": "257025",
+        "total_awarded": "255145",
+        "total_impact_points": "5757",
+        "total_initial_points": "249388",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "42928",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1344-b74e9f35c86a-b1a33ccde371.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49225565806",
-      "updatedAt": "2026-12-14T08:29:57.258Z",
+      "updatedAt": "2026-12-14T08:30:01.470Z",
       "commentId": 7683183761,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1348-c6908e95a3ed-c2de97de3fc3",
