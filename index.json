@@ -15,13 +15,30 @@
       "title": "SLH-DSA 128s vs 128f exact size frontier: 7856 vs 17088 bytes, the 9232-byte premium is 525 extra WOTS+ chains, not path length",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "3550",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "3550",
+        "problem": "post-quantum-signatures",
+        "returned_points": "650",
+        "total_award_budgets": "268000",
+        "total_awarded": "266120",
+        "total_impact_points": "6000",
+        "total_initial_points": "260120",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "44880",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1440-cc4ddab58d4b-5fc31effbe7a.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49276623136",
-      "updatedAt": "2026-12-14T16:02:39.079Z",
+      "updatedAt": "2026-12-14T16:02:46.051Z",
       "commentId": 7694267673,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1439-b0ae2d1cd6fb-29f8bc5e2032",
