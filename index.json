@@ -15,6 +15,23 @@
       "title": "Exact compressed-oracle instability for pooled leanXMSS key, randomizer and accepted digest targets",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "29671",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "29671",
+        "problem": "post-quantum-signatures",
+        "returned_points": "5831",
+        "total_award_budgets": "264750",
+        "total_awarded": "262870",
+        "total_impact_points": "5907",
+        "total_initial_points": "256963",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "44323",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1411-6d5aa38f7f1b-d3645881ad5e.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49274098929",
-      "updatedAt": "2026-12-14T13:21:07.621Z",
+      "updatedAt": "2026-12-14T13:21:12.770Z",
       "commentId": 7691243773,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1418-2d0b03ebf6d4-541dd6f5e70d",
