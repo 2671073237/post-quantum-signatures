@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "PORS+FP global byte floor (III-C combiner, lower bound only): 2,792 B at 2^16 queries, 3,000 B at 2^20",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -23,7 +23,7 @@
       ],
       "report": "reports/pr-1229-a0e2281b0a61-35ab551c1106.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49162596972",
-      "updatedAt": "2026-12-14T02:43:03.668Z",
+      "updatedAt": "2026-12-14T02:43:07.336Z",
       "commentId": 7685575942,
       "needsResume": true
     },
