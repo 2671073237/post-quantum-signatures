@@ -15,6 +15,23 @@
       "title": "HashSig codec exact: little-endian roundtrip, 16n digest payload parsing, truncateHash forgets exactly the high half (formal)",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "325",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "325",
+        "problem": "post-quantum-signatures",
+        "returned_points": "65",
+        "total_award_budgets": "243075",
+        "total_awarded": "241195",
+        "total_impact_points": "5603",
+        "total_initial_points": "235592",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "40292",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1268-b19539fd17b3-8930a0dc55e1.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49162008637",
-      "updatedAt": "2026-12-14T01:29:45.099Z",
+      "updatedAt": "2026-12-14T01:29:50.407Z",
       "commentId": 7680249142,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1272-8ce22d17a1a7-431d2f39055a",
