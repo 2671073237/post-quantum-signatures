@@ -13,15 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Worst-pair safety in randomized two-chain signatures is of order 1/M: antichain mass bound and a star encoder",
-      "status": "provisional",
-      "points": "0",
+      "status": "credited",
+      "points": "380",
+      "awardBudget": "475",
+      "initialPaid": "380",
+      "impactReserve": "95",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-996-77318819b282-9283577b2527"
       ],
       "report": "reports/pr-1277-c4b34659caa0-e5acba7c3c66.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49162008637",
-      "updatedAt": "2026-12-14T02:01:16.873Z",
+      "updatedAt": "2026-12-14T02:01:21.625Z",
       "commentId": 7679080458,
       "needsResume": true
     },
