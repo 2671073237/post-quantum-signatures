@@ -13,13 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Cyclic differences and a shorter first block give 550, 1,736, 3,647 and 6,616 chains for two through five uses",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-952-2a967e1536aa-7689594ad3b8",
+        "pr-68-2ae357c83507-93fcc1ffe799"
+      ],
       "report": "reports/pr-1335-d27d892a412b-98c8bc8d6b5b.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49225565806",
-      "updatedAt": "2026-12-14T07:35:45.523Z",
+      "updatedAt": "2026-12-14T07:35:50.064Z",
       "commentId": 7682554994,
       "needsResume": true
     },
