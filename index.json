@@ -20,13 +20,30 @@
       "impactReserve": "30",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1354-2e0617ca1448-f4d60b5039a9",
+        "status": "provisional",
+        "budget": 30,
+        "band_points": 10,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-532-d943fbe24b94-22d4e1c1d832",
+            "points": "10",
+            "reason_excerpt": "The proof body of Rerand.result uses pr-532 directly. It applies MultiKey.result at N=1 and reuses multiScheme, keyLog, implWM, genKeys, gen1, liftL and the query-cost lemmas. The one-key coupling gameMulti_eq and the main inequality both rest on this. The use is real and checked, so it earns credit. It is still the degenerate one-key case of a multi-key theorem, and the multi-key generality is not exercised. The new transcript-projection and cost-accounting work was done downstream, and a direct one-key reduction could replace the import. That makes this useful but replaceable infrastructure,",
+            "reason_hash": "74d9b3061000984f152f2a1340896e5d1dd8873affadc9ec810e5b84d1039a19"
+          }
+        ],
+        "reason": "One eligible dependency, pr-532, has verified proof-body use. It supplies the multi-key bound at one key and its supporting definitions, which the quotient-game reduction relies on. Because the one-key specialization is replaceable and the downstream result adds its own coupling and cost accounting, I allocate a single band (10 points) and leave the rest of the reserve unspent. No artificial splitting, circular attribution or duplication was found."
+      },
       "dependencies": [
         "pr-532-d943fbe24b94-22d4e1c1d832"
       ],
       "report": "reports/pr-1354-2e0617ca1448-f4d60b5039a9.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49225565806",
-      "updatedAt": "2026-12-14T09:04:24.067Z",
+      "updatedAt": "2026-12-14T09:04:28.956Z",
       "commentId": 7690088043,
       "needsResume": true
     },
