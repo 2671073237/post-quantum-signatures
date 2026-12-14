@@ -15,6 +15,23 @@
       "title": "Exact multi-level HSS law: capacity, counter decomposition, minimum state, work conservation, binding necessity, RFC 8554 census (formal)",
       "status": "credited",
       "points": "1200",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1200",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1200",
+        "problem": "post-quantum-signatures",
+        "returned_points": "240",
+        "total_award_budgets": "255225",
+        "total_awarded": "253345",
+        "total_impact_points": "5695",
+        "total_initial_points": "247650",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "42630",
+        "transferable": false
+      },
       "awardBudget": "1200",
       "initialPaid": "960",
       "impactReserve": "240",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1332-94d8813f3f12-e2ba00f7f364.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49225565806",
-      "updatedAt": "2026-12-14T07:26:06.200Z",
+      "updatedAt": "2026-12-14T07:26:11.162Z",
       "commentId": 7682379464,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1321-2f9d0ad26849-812401c291ef",
