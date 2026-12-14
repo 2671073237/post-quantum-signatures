@@ -15,6 +15,23 @@
       "title": "EthLib claim-set XMSS aggregate proofs are exact: accepted sizes are 1620*n for n>=distinct claims, duplicate padding free, foreign padding rejected",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1275",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1275",
+        "problem": "post-quantum-signatures",
+        "returned_points": "255",
+        "total_award_budgets": "271500",
+        "total_awarded": "269620",
+        "total_impact_points": "6186",
+        "total_initial_points": "263434",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "45394",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1448-c1adb1242b0b-50c98842129d.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49330840292",
-      "updatedAt": "2026-12-14T19:18:08.207Z",
+      "updatedAt": "2026-12-14T19:18:12.359Z",
       "commentId": 7708616405,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1444-b7c64763f98d-fe70f56f3b50",
