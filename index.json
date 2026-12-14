@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "id": "pr-1444-b7c64763f98d-fe70f56f3b50",
+      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
+      "chainId": 61999,
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 1444,
+      "head": "b7c64763f98d341eab26d35d22794651d67fd0c6",
+      "wallet": "0x61A20910667331e7507e2c3B7442816D82446601",
+      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
+      "protocolCommit": "05a99f553d7919ce0cb8f4b60ce76d6614269d97",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "leanXMSS whole verifier in the ROM, many keys, at most one signature per leaf: any other accepted claim has probability at most 3(q+93)/2^128 (formal)",
+      "status": "provisional",
+      "points": "0",
+      "impact": null,
+      "dependencies": [
+        "pr-957-516816254129-d033750b4750"
+      ],
+      "report": "reports/pr-1444-b7c64763f98d-fe70f56f3b50.json",
+      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49280222411",
+      "updatedAt": "2026-12-14T18:54:29.276Z",
+      "commentId": 7707043544,
+      "needsResume": true
+    },
+    {
       "id": "pr-1442-7d4e4b638fd0-f7485f51cc82",
       "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
       "chainId": 61999,
@@ -83,31 +108,6 @@
       "updatedAt": "2026-12-14T18:49:03.556Z",
       "commentId": 7691130455,
       "needsResume": false
-    },
-    {
-      "id": "pr-1444-b7c64763f98d-fe70f56f3b50",
-      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
-      "chainId": 61999,
-      "repository": "MuncleUscles/post-quantum-signatures",
-      "pr": 1444,
-      "head": "b7c64763f98d341eab26d35d22794651d67fd0c6",
-      "wallet": "0x61A20910667331e7507e2c3B7442816D82446601",
-      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
-      "protocolCommit": "05a99f553d7919ce0cb8f4b60ce76d6614269d97",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "leanXMSS whole verifier in the ROM, many keys, at most one signature per leaf: any other accepted claim has probability at most 3(q+93)/2^128 (formal)",
-      "status": "provisional",
-      "points": "0",
-      "impact": null,
-      "dependencies": [
-        "pr-957-516816254129-d033750b4750"
-      ],
-      "report": "reports/pr-1444-b7c64763f98d-fe70f56f3b50.json",
-      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49280222411",
-      "updatedAt": "2026-12-14T18:48:24.087Z",
-      "commentId": 7707043544,
-      "needsResume": true
     },
     {
       "id": "pr-1473-f1ac00fc95f5-28459a3c1264",
