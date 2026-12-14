@@ -15,6 +15,23 @@
       "title": "Split-height hypertree exact signing frontier: balanced heights minimise signing hashes, top height prices keygen, signature nodes invariant",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "300",
+        "problem": "post-quantum-signatures",
+        "returned_points": "60",
+        "total_award_budgets": "255375",
+        "total_awarded": "253495",
+        "total_impact_points": "5695",
+        "total_initial_points": "247800",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "42660",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1333-c0c091c149fd-c5343b010637.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49225565806",
-      "updatedAt": "2026-12-14T07:32:55.674Z",
+      "updatedAt": "2026-12-14T07:33:00.375Z",
       "commentId": 7682457333,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1306-91bf75055b4a-915f758c5c41",
