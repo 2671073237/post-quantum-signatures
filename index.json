@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Rerandomizable signatures: byte-level SUF-CMA is impossible, quotient SUF-CMA at no loss (formal)",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-532-d943fbe24b94-22d4e1c1d832"
+      ],
       "report": "reports/pr-1354-2e0617ca1448-f4d60b5039a9.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49225565806",
-      "updatedAt": "2026-12-14T08:51:00.838Z",
+      "updatedAt": "2026-12-14T08:51:05.895Z",
       "commentId": 7690088043,
       "needsResume": true
     },
