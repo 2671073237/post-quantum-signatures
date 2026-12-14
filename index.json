@@ -20,14 +20,38 @@
       "impactReserve": "30",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-634-f8d2ed597aef-c114cab9c71c",
+        "status": "provisional",
+        "budget": 30,
+        "band_points": 10,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-157-ded52f575ede-acdb13eae7d4",
+            "points": "10",
+            "reason_excerpt": "The downstream certificate proof substantively uses this artifact's words and ub definitions: tabVal_check verifies bounds on ub, and tabValF_sound transfers those bounds to the exact words count before tabBnd_sound establishes the new table bound. This is useful, replaceable counting infrastructure, not discovery impact. The copied gas_floor conjunct earns no additional credit.",
+            "reason_hash": "eb1cc8896ec6bf4f062a4a95bb5760ef4904887859cc6712dfc2eff6b37e4891"
+          },
+          {
+            "band": 1,
+            "id": "pr-197-aee4701fe2e2-f5066ddf1b41",
+            "points": "10",
+            "reason_excerpt": "The downstream ub_eq_words proof explicitly applies this artifact's count_eq digit-extraction identity. That identity connects the computationally checked ub bounds to exact word counts in tabValF_sound and hence tabBnd_sound. This is meaningful reuse of known Kronecker-substitution infrastructure, warranting modest credit rather than discovery credit. Reusing the elementary numerical inequality in the final conjunct earns nothing additional.",
+            "reason_hash": "326579687fd9c9dd39fd87bedc0a6090d1edf0f0ab68ec5cd8985bb38f771bab"
+          }
+        ],
+        "reason": "Award two bands total, paying 20 points from the existing 30-point attribution reserve. The dependencies provide distinct infrastructure used in the new certificate soundness chain; neither citations nor duplicated final conjuncts justify further awards. The evidence does not demonstrate unusually strong impact or substantive reuse beyond known infrastructure, and does not establish circular attribution or artificial splitting warranting rejection of these uses. The remaining 10 reserve points return to the downstream contributor; the upfront payout and fixed total budget remain unchanged, wit"
+      },
       "dependencies": [
         "pr-157-ded52f575ede-acdb13eae7d4",
         "pr-197-aee4701fe2e2-f5066ddf1b41"
       ],
       "report": "reports/pr-634-f8d2ed597aef-c114cab9c71c.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49253618536",
-      "updatedAt": "2026-12-14T10:09:48.457Z",
+      "updatedAt": "2026-12-14T10:09:54.023Z",
       "commentId": 7694080331,
       "needsResume": true
     },
