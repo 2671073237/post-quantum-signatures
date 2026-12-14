@@ -1,6 +1,70 @@
 {
   "entries": [
     {
+      "id": "pr-1434-ec04853c28ba-32839a802406",
+      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
+      "chainId": 61999,
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 1434,
+      "head": "ec04853c28ba1d4d8240105bdc69c0b57008962f",
+      "wallet": "0x61A20910667331e7507e2c3B7442816D82446601",
+      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
+      "protocolCommit": "05a99f553d7919ce0cb8f4b60ce76d6614269d97",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "leanXMSS tree layer in the ROM for any number of keys on any ranges, pruned keys included: exact optimum 1-(1-2^-128)^(q+33), no multi-key loss (formal)",
+      "status": "credited",
+      "points": "380",
+      "walletTotalPoints": {
+        "impact_points": "10",
+        "initial_points": "2188",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2198",
+        "problem": "post-quantum-signatures",
+        "returned_points": "288",
+        "total_award_budgets": "268850",
+        "total_awarded": "266875",
+        "total_impact_points": "6000",
+        "total_initial_points": "260875",
+        "total_note_points": "17700",
+        "total_reserved_points": "1975",
+        "total_returned_points": "44955",
+        "transferable": false
+      },
+      "awardBudget": "475",
+      "initialPaid": "380",
+      "impactReserve": "95",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-1434-ec04853c28ba-32839a802406",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-957-516816254129-d033750b4750",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse extends beyond importing a replaceable random-oracle framework. The downstream proof uses the earlier oracle-step lemmas throughout and applies its exact chain-inversion theorem in part (1c), converting a numerical comparison of optima into a comparison between the tree and chain games for q >= 31. This is a concrete mathematical consequence of the earlier result. The shared oracle and query-cost definitions also make that comparison coherent, but receive no separate award or discovery credit. The evidence supports band2, not unusually strong band3 impact.",
+            "reason_hash": "cbdf373668350ee35b4344cf9887e7a864ab49081281ab528a9a250a41846007"
+          }
+        ],
+        "reason": "Award two bands, totaling 62 points, from the downstream result's existing 95-point reserve; return the remaining 33 points to the downstream contributor. The upfront payout remains unchanged. Verified proof-body use is supported by a specific theorem-level application, rather than citation or import alone. The tree-layer optimum and matching attack are distinct downstream advances, so the evidence does not indicate artificial splitting, circular attribution, or duplicate awards. No recursive propagation or additional points are authorized."
+      },
+      "dependencies": [
+        "pr-957-516816254129-d033750b4750"
+      ],
+      "report": "reports/pr-1434-ec04853c28ba-32839a802406.json",
+      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49280222411",
+      "updatedAt": "2026-12-14T17:02:28.489Z",
+      "commentId": 7703751403,
+      "needsResume": true
+    },
+    {
       "id": "pr-1450-67480b089476-7bd1ba0a9805",
       "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
       "chainId": 61999,
@@ -83,70 +147,6 @@
       "updatedAt": "2026-12-14T16:57:53.609Z",
       "commentId": 7702003992,
       "needsResume": false
-    },
-    {
-      "id": "pr-1434-ec04853c28ba-32839a802406",
-      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
-      "chainId": 61999,
-      "repository": "MuncleUscles/post-quantum-signatures",
-      "pr": 1434,
-      "head": "ec04853c28ba1d4d8240105bdc69c0b57008962f",
-      "wallet": "0x61A20910667331e7507e2c3B7442816D82446601",
-      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
-      "protocolCommit": "05a99f553d7919ce0cb8f4b60ce76d6614269d97",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "leanXMSS tree layer in the ROM for any number of keys on any ranges, pruned keys included: exact optimum 1-(1-2^-128)^(q+33), no multi-key loss (formal)",
-      "status": "credited",
-      "points": "380",
-      "walletTotalPoints": {
-        "impact_points": "10",
-        "initial_points": "2188",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "2198",
-        "problem": "post-quantum-signatures",
-        "returned_points": "288",
-        "total_award_budgets": "268850",
-        "total_awarded": "266875",
-        "total_impact_points": "6000",
-        "total_initial_points": "260875",
-        "total_note_points": "17700",
-        "total_reserved_points": "1975",
-        "total_returned_points": "44955",
-        "transferable": false
-      },
-      "awardBudget": "475",
-      "initialPaid": "380",
-      "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-1434-ec04853c28ba-32839a802406",
-        "status": "provisional",
-        "budget": 95,
-        "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-957-516816254129-d033750b4750",
-            "points": "62",
-            "reason_excerpt": "Substantive reuse extends beyond importing a replaceable random-oracle framework. The downstream proof uses the earlier oracle-step lemmas throughout and applies its exact chain-inversion theorem in part (1c), converting a numerical comparison of optima into a comparison between the tree and chain games for q >= 31. This is a concrete mathematical consequence of the earlier result. The shared oracle and query-cost definitions also make that comparison coherent, but receive no separate award or discovery credit. The evidence supports band2, not unusually strong band3 impact.",
-            "reason_hash": "cbdf373668350ee35b4344cf9887e7a864ab49081281ab528a9a250a41846007"
-          }
-        ],
-        "reason": "Award two bands, totaling 62 points, from the downstream result's existing 95-point reserve; return the remaining 33 points to the downstream contributor. The upfront payout remains unchanged. Verified proof-body use is supported by a specific theorem-level application, rather than citation or import alone. The tree-layer optimum and matching attack are distinct downstream advances, so the evidence does not indicate artificial splitting, circular attribution, or duplicate awards. No recursive propagation or additional points are authorized."
-      },
-      "dependencies": [
-        "pr-957-516816254129-d033750b4750"
-      ],
-      "report": "reports/pr-1434-ec04853c28ba-32839a802406.json",
-      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49280222411",
-      "updatedAt": "2026-12-14T16:56:15.716Z",
-      "commentId": 7703751403,
-      "needsResume": true
     },
     {
       "id": "pr-1448-d948f1ce8539-1e28a9b4dd5e",
