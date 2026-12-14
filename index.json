@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Cross-layer WOTS+C key reuse: exact forgery hash-work transfer and downward impossibility",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1492-0876fc3e6f21-194387b8ea9b.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49370934687",
-      "updatedAt": "2026-12-14T20:21:20.083Z",
+      "updatedAt": "2026-12-14T20:21:25.257Z",
       "commentId": 7692110019,
-      "needsResume": true
+      "needsResume": true,
+      "decidedAt": "2026-12-14T20:21:25.257Z"
     },
     {
       "id": "pr-1491-8b59c3ae7a08-5772de46a3dd",
