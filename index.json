@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanXMSS verifier first-failure taxonomy: exact acceptance iff, codeword-first precedence, root-mismatch dichotomy (0 hypotheses)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1515-54d6c78fdf79-acd1e6c02f22.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49372920042",
-      "updatedAt": "2026-12-14T22:31:35.298Z",
+      "updatedAt": "2026-12-14T22:31:40.289Z",
       "commentId": 7692828792,
-      "needsResume": true
+      "needsResume": true,
+      "decidedAt": "2026-12-14T22:31:40.289Z"
     },
     {
       "id": "pr-1520-90826281f3a9-20590a35c38d",
