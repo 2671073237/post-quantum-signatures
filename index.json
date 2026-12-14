@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Prescribed XMSS signer loads admit contiguous ranges that reduce or preserve path changes at every level",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-1031-1005f54f01bb-ae8fc7d0052f"
+      ],
       "report": "reports/pr-1463-ebe3188d5c7c-a3f8e7fc092b.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49280222411",
-      "updatedAt": "2026-12-14T17:33:15.170Z",
+      "updatedAt": "2026-12-14T17:33:20.609Z",
       "commentId": 7690602123,
       "needsResume": true
     },
