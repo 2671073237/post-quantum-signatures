@@ -15,6 +15,23 @@
       "title": "Exact dyadic-block law for PORS+FP revealed leaves: maximal-subtree decomposition distribution, partition, sibling-corrected mean",
       "status": "credited",
       "points": "900",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2975",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2975",
+        "problem": "post-quantum-signatures",
+        "returned_points": "595",
+        "total_award_budgets": "261675",
+        "total_awarded": "259615",
+        "total_impact_points": "5787",
+        "total_initial_points": "253828",
+        "total_note_points": "17700",
+        "total_reserved_points": "2060",
+        "total_returned_points": "43648",
+        "transferable": false
+      },
       "awardBudget": "900",
       "initialPaid": "720",
       "impactReserve": "180",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1522-614baccd9b56-0426171ec169.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49254267221",
-      "updatedAt": "2026-12-14T10:52:35.421Z",
+      "updatedAt": "2026-12-14T10:52:40.493Z",
       "commentId": 7693080479,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-285-3e13f51faa78-ad550da77882",
