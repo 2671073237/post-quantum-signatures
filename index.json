@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Formal: exact total adjacent ascents / min-max product over every constant-sum WOTS+C layer",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1486-39751dcf634e-4b012c205a99.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49372920042",
-      "updatedAt": "2026-12-14T22:25:46.562Z",
+      "updatedAt": "2026-12-14T22:25:50.873Z",
       "commentId": 7714948463,
-      "needsResume": true
+      "needsResume": true,
+      "decidedAt": "2026-12-14T22:25:50.873Z"
     },
     {
       "id": "pr-1515-54d6c78fdf79-acd1e6c02f22",
