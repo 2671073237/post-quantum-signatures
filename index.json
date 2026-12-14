@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanXMSS tree layer in the ROM for any number of keys on any ranges, pruned keys included: exact optimum 1-(1-2^-128)^(q+33), no multi-key loss (formal)",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-1434-ec04853c28ba-32839a802406.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49280222411",
-      "updatedAt": "2026-12-14T16:47:40.483Z",
+      "updatedAt": "2026-12-14T16:47:45.509Z",
       "commentId": 7703751403,
       "needsResume": true
     },
