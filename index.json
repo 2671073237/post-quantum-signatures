@@ -15,6 +15,23 @@
       "title": "Exact signer-set encoding frontier for hash-based signature committees: bitmap vs index vs complement, 512-member thresholds 56/456 (formal)",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "375",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "375",
+        "problem": "post-quantum-signatures",
+        "returned_points": "75",
+        "total_award_budgets": "269400",
+        "total_awarded": "267520",
+        "total_impact_points": "6062",
+        "total_initial_points": "261458",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "45098",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1451-7dd6e227bd11-b1b6065fee5e.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49280222411",
-      "updatedAt": "2026-12-14T17:18:30.173Z",
+      "updatedAt": "2026-12-14T17:18:35.631Z",
       "commentId": 7689542801,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1450-67480b089476-7bd1ba0a9805",
