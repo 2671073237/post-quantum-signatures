@@ -15,13 +15,30 @@
       "title": "XMSS signature size 1556 is exact: 4 + 16*(1+64+32), parameters uniquely recovered, zero checksum chains",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "post-quantum-signatures",
+        "returned_points": "0",
+        "total_award_budgets": "244775",
+        "total_awarded": "242895",
+        "total_impact_points": "5665",
+        "total_initial_points": "237230",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "40570",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1259-910abeb1a1dc-b9254a48d3c3.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49162596972",
-      "updatedAt": "2026-12-14T02:31:09.646Z",
+      "updatedAt": "2026-12-14T02:31:14.939Z",
       "commentId": 7685171737,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1280-14cf296097ba-c520bcb0fc89",
