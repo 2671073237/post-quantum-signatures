@@ -15,13 +15,30 @@
       "title": "XMSS/FORS authentication-path sibling partition: every other leaf in exactly one sibling subtree",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "post-quantum-signatures",
+        "returned_points": "0",
+        "total_award_budgets": "241275",
+        "total_awarded": "239395",
+        "total_impact_points": "5593",
+        "total_initial_points": "233802",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "39942",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1246-1aefb46d6d35-9fcea9ad188e.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49162008637",
-      "updatedAt": "2026-12-14T00:16:03.041Z",
+      "updatedAt": "2026-12-14T00:16:08.145Z",
       "commentId": 7676796574,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1242-4cee957390ab-6b46d9f3d1bd",
