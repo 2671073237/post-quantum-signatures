@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "#470's QROM multi-target one-wayness bound is tight in order: Grover with a challenge-shifted start wins b(1 - b), b = (2k+1)^2 (1/|Y| + 1/|M|) (formal)",
       "status": "credited",
-      "points": "380",
+      "points": "382",
       "walletTotalPoints": {
         "impact_points": "169",
         "initial_points": "2133",
@@ -35,15 +35,15 @@
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "2",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-1505-307d72c311c7-a4dd2d534108",
-        "status": "provisional",
+        "status": "settled",
         "budget": 95,
         "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "93",
+        "returned_points": "2",
         "allocations": [
           {
             "band": 2,
@@ -68,7 +68,7 @@
       ],
       "report": "reports/pr-1505-307d72c311c7-a4dd2d534108.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49370934687",
-      "updatedAt": "2026-12-14T21:53:56.077Z",
+      "updatedAt": "2026-12-14T21:54:03.428Z",
       "commentId": 7692431667,
       "needsResume": true,
       "decidedAt": "2026-12-14T21:45:14.109Z"
