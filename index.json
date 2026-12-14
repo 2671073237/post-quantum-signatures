@@ -15,13 +15,30 @@
       "title": "ML-DSA SampleInBall challenge polynomial norm package (formal)",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "post-quantum-signatures",
+        "returned_points": "0",
+        "total_award_budgets": "262350",
+        "total_awarded": "260470",
+        "total_impact_points": "5907",
+        "total_initial_points": "254563",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "43843",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1385-10ef8b2496fc-5287aabcec29.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49274098929",
-      "updatedAt": "2026-12-14T12:05:50.424Z",
+      "updatedAt": "2026-12-14T12:05:56.225Z",
       "commentId": 7694058023,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1386-f556582c537e-a39c9e02c61c",
