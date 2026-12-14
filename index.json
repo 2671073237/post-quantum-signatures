@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exactly-t-zero FORS+C any-subset omission spectrum: disjoint exposure, C(k,t) price, empty-tree first-failure iff",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1503-b0fe74f2d143-cf4009e96dc0.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49370934687",
-      "updatedAt": "2026-12-14T21:27:45.829Z",
+      "updatedAt": "2026-12-14T21:27:50.269Z",
       "commentId": 7692398688,
-      "needsResume": true
+      "needsResume": true,
+      "decidedAt": "2026-12-14T21:27:50.269Z"
     },
     {
       "id": "pr-1501-3d93c92f1d82-aa9f7e35cb57",
