@@ -15,13 +15,30 @@
       "title": "XMSS bitmask alias exact frontier: mask reuse iff same-children alias, 2^(2n) alias pairs (formal)",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "20",
+        "initial_points": "3030",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "3050",
+        "problem": "post-quantum-signatures",
+        "returned_points": "530",
+        "total_award_budgets": "264750",
+        "total_awarded": "262870",
+        "total_impact_points": "5907",
+        "total_initial_points": "256963",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "44323",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1384-643a997ec65b-7f20150ea62f.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49274098929",
-      "updatedAt": "2026-12-14T13:22:43.248Z",
+      "updatedAt": "2026-12-14T13:22:50.013Z",
       "commentId": 7699676563,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1411-6d5aa38f7f1b-d3645881ad5e",
