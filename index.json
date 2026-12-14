@@ -15,6 +15,23 @@
       "title": "XMSS h=10 randomized-hashing tweak space has exactly 1,029,120 inputs: 20-bit address width is necessary and sufficient, slack exactly 19,456",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "3550",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "3550",
+        "problem": "post-quantum-signatures",
+        "returned_points": "650",
+        "total_award_budgets": "248375",
+        "total_awarded": "246495",
+        "total_impact_points": "5695",
+        "total_initial_points": "240800",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "41260",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1305-91e7d1f17ade-b3de0a14e622.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49162664941",
-      "updatedAt": "2026-12-14T04:48:56.964Z",
+      "updatedAt": "2026-12-14T04:49:00.725Z",
       "commentId": 7684607053,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1314-e2318ac1cf9e-bd70407fde14",
