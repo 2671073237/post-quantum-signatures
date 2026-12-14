@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1434-ec04853c28ba-32839a802406",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-957-516816254129-d033750b4750",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse extends beyond importing a replaceable random-oracle framework. The downstream proof uses the earlier oracle-step lemmas throughout and applies its exact chain-inversion theorem in part (1c), converting a numerical comparison of optima into a comparison between the tree and chain games for q >= 31. This is a concrete mathematical consequence of the earlier result. The shared oracle and query-cost definitions also make that comparison coherent, but receive no separate award or discovery credit. The evidence supports band2, not unusually strong band3 impact.",
+            "reason_hash": "cbdf373668350ee35b4344cf9887e7a864ab49081281ab528a9a250a41846007"
+          }
+        ],
+        "reason": "Award two bands, totaling 62 points, from the downstream result's existing 95-point reserve; return the remaining 33 points to the downstream contributor. The upfront payout remains unchanged. Verified proof-body use is supported by a specific theorem-level application, rather than citation or import alone. The tree-layer optimum and matching attack are distinct downstream advances, so the evidence does not indicate artificial splitting, circular attribution, or duplicate awards. No recursive propagation or additional points are authorized."
+      },
       "dependencies": [
         "pr-957-516816254129-d033750b4750"
       ],
       "report": "reports/pr-1434-ec04853c28ba-32839a802406.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49280222411",
-      "updatedAt": "2026-12-14T16:56:03.921Z",
+      "updatedAt": "2026-12-14T16:56:09.319Z",
       "commentId": 7703751403,
       "needsResume": true
     },
