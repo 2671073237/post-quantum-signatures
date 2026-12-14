@@ -20,14 +20,38 @@
       "impactReserve": "45",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1280-c530295f8a68-6528eb4800f7",
+        "status": "provisional",
+        "budget": 45,
+        "band_points": 15,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-1072-8878424a0b88-b5bfd8f68278",
+            "points": "15",
+            "reason_excerpt": "The credited excerpt establishes that a capacity-reaching layer exists exactly when v >= 34/50/66. The downstream proof extracts these three equivalences through minimality_ax, establishing the minimal-chain-count setting for its total-length optimization. This is useful prerequisite reuse, but its role is limited: the heterogeneous-cap impossibility bounds and witnesses are proved separately, and the equivalences are also repeated as final conjuncts. This closely related follow-on does not demonstrate impact warranting a higher band.",
+            "reason_hash": "91f2e41d3b98ad291b45ca2ee7c48c138f0119b33c65116806ba3123dae9c9ed"
+          },
+          {
+            "band": 1,
+            "id": "pr-830-656b0705e291-08dbd42b6c89",
+            "points": "15",
+            "reason_excerpt": "The credited excerpt states that concentrating one capacity unit cannot increase any layer coefficient, with an explicit generating-polynomial gap. The downstream exchange_ax reverses this comparison during exists_terminal, reducing arbitrary cap profiles to balanced profiles before applying exact numerical bounds. This is genuine proof-enabling reuse, not citation-only use. However, the exchange is replaceable elementary generating-polynomial infrastructure; the downstream proof supplies termination, balanced-profile classification and the exact thresholds. Modest infrastructure credit is app",
+            "reason_hash": "4ca0a342fc0efaa156a58e490d68dee669e719da3e8e2cf93d75cb55d25bad7e"
+          }
+        ],
+        "reason": "Award two bands, totaling 30 points from the existing 45-point reserve. The dependencies serve distinct mathematical roles, without demonstrated circular attribution or duplicate payment for the same step. The related-objective splitting and repeated minimality conjuncts limit the demonstrated impact of the first dependency; neither reuse supports a higher band. The remaining 15 points return to the downstream contributor, with the 180-point upfront payout unchanged and no recursive propagation."
+      },
       "dependencies": [
         "pr-1072-8878424a0b88-b5bfd8f68278",
         "pr-830-656b0705e291-08dbd42b6c89"
       ],
       "report": "reports/pr-1280-c530295f8a68-6528eb4800f7.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49162596972",
-      "updatedAt": "2026-12-14T03:42:53.147Z",
+      "updatedAt": "2026-12-14T03:42:57.437Z",
       "commentId": 7685769501,
       "needsResume": true
     },
