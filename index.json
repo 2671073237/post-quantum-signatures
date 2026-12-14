@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1463-ebe3188d5c7c-a3f8e7fc092b",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-1031-1005f54f01bb-ae8fc7d0052f",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse goes beyond imports or routine infrastructure. In Quota.premium, the earlier result's attaining unrestricted witness proves necessity of the exact surcharge, while its universal lower bound proves sufficiency. This supplies the sharp comparator over schedules allowing repeated leaves and empty workers; the prescribed-load packing theorem alone does not establish that comparison. The downstream compression proof also uses the earlier distinct-label bound to initialize its merge invariant. Replacing this evidence would require re-establishing mathematical bounds and attainment,",
+            "reason_hash": "faf70f3beef95e95d16dce363a123995df03376c37b02b64b41962b45cd0e69c"
+          }
+        ],
+        "reason": "Award two bands, totaling 62 points from the existing 95-point reserve. The evidence demonstrates meaningful reuse of an earlier sharp optimization result in a distinct prescribed-load extension, with no demonstrated artificial splitting, circular attribution or duplicate allocation. Routine structural definitions receive no separate award. The remaining 33 points return to the downstream contributor; the upfront payout and fixed total budget remain unchanged, with no recursive propagation."
+      },
       "dependencies": [
         "pr-1031-1005f54f01bb-ae8fc7d0052f"
       ],
       "report": "reports/pr-1463-ebe3188d5c7c-a3f8e7fc092b.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49280222411",
-      "updatedAt": "2026-12-14T17:45:43.409Z",
+      "updatedAt": "2026-12-14T17:45:48.007Z",
       "commentId": 7690602123,
       "needsResume": true
     },
