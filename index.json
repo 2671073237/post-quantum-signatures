@@ -15,6 +15,23 @@
       "title": "Joint coherent recording of internal-node collisions and archived second preimages in height-32 leanXMSS",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "29521",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "29521",
+        "problem": "post-quantum-signatures",
+        "returned_points": "5801",
+        "total_award_budgets": "255925",
+        "total_awarded": "254045",
+        "total_impact_points": "5695",
+        "total_initial_points": "248350",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "42770",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1306-91bf75055b4a-915f758c5c41.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49225565806",
-      "updatedAt": "2026-12-14T07:40:45.920Z",
+      "updatedAt": "2026-12-14T07:40:50.939Z",
       "commentId": 7690450756,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1324-dbd91d6c07bb-eabe4fd10ae8",
