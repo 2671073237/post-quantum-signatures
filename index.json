@@ -13,15 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanXMSS whole verifier in the ROM, many keys, at most one signature per leaf: any other accepted claim has probability at most 3(q+93)/2^128 (formal)",
-      "status": "provisional",
-      "points": "0",
+      "status": "credited",
+      "points": "380",
+      "awardBudget": "475",
+      "initialPaid": "380",
+      "impactReserve": "95",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-957-516816254129-d033750b4750"
       ],
       "report": "reports/pr-1444-b7c64763f98d-fe70f56f3b50.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49280222411",
-      "updatedAt": "2026-12-14T19:01:31.795Z",
+      "updatedAt": "2026-12-14T19:01:36.537Z",
       "commentId": 7707043544,
       "needsResume": true
     },
