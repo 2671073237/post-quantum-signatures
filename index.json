@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "id": "pr-1539-b548d90f2d55-82841062f700",
+      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
+      "chainId": 61999,
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 1539,
+      "head": "b548d90f2d55682881b6d1787f42600c8e5c7514",
+      "wallet": "0x6510d6C38bD9eA919dd72152bE19FbEBa756A958",
+      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
+      "protocolCommit": "4990e5ece1aba32062c71b1264b27c75ac70ccbf",
+      "title": "Submission PR #1539",
+      "status": "invalid",
+      "points": "0",
+      "impact": null,
+      "dependencies": [],
+      "report": "reports/pr-1539-b548d90f2d55-82841062f700.json",
+      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49420071496",
+      "updatedAt": "2026-12-14T23:59:56.296Z",
+      "commentId": 7694129977,
+      "githubAuthorId": 280220303,
+      "prCreatedAt": "2026-12-14T09:38:09Z",
+      "failureKind": "intake-trivial",
+      "needsResume": false,
+      "decidedAt": "2026-12-14T23:59:56.296Z"
+    },
+    {
       "id": "pr-1557-7d1f3b39b23b-611905c146bc",
       "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
       "chainId": 61999,
