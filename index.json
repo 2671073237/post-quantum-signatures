@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1426-0c7513b63c28-90102286f5d0",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-503-dde02afd3c78-aca61c6b4720",
+            "points": "31",
+            "reason_excerpt": "Useful but replaceable known infrastructure. The downstream acceptance classification uses this artifact's exact pruned-node, surrogate, path, key-generation and signer definitions as its mathematical objects, and applies its conservativity theorem to identify the full-range case with the pinned keygen. This is substantive reuse, not merely an import or citation. However, the definitions formalize an existing construction, and the demonstrated theorem application is a compatibility bridge; the evidence does not establish impact beyond infrastructure sufficient for band2.",
+            "reason_hash": "2888447dde69f8396e78f600656894f6984b36e5ed5032844d5ea34c52e59f5f"
+          }
+        ],
+        "reason": "Award one band, paying 31 points from the existing 95-point reserve. The earlier correctness/conservativity infrastructure and the downstream acceptance/extraction classification have distinct mathematical roles; no artificial splitting, circular attribution or duplicated discovery credit is established. The new extraction, surrogate-opening and boundary results remain downstream contributions. Return the unallocated 64 points to the downstream contributor, leaving the 380-point upfront payout and fixed 475-point total budget unchanged. No recursive propagation occurs."
+      },
       "dependencies": [
         "pr-503-dde02afd3c78-aca61c6b4720"
       ],
       "report": "reports/pr-1426-0c7513b63c28-90102286f5d0.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49276623136",
-      "updatedAt": "2026-12-14T15:10:12.043Z",
+      "updatedAt": "2026-12-14T15:10:16.823Z",
       "commentId": 7687317350,
       "needsResume": true
     },
