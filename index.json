@@ -15,6 +15,23 @@
       "title": "Partial WOTS+C verification impossibility: omitting any mass-carrying chain admits a one-swap forgery, exact hash saving priced",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "post-quantum-signatures",
+        "returned_points": "30",
+        "total_award_budgets": "270175",
+        "total_awarded": "268295",
+        "total_impact_points": "6124",
+        "total_initial_points": "262171",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "45191",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1395-d6c5f043ece9-50c7a1c47b42.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49280222411",
-      "updatedAt": "2026-12-14T17:57:05.481Z",
+      "updatedAt": "2026-12-14T17:57:09.576Z",
       "commentId": 7704979878,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1463-ebe3188d5c7c-a3f8e7fc092b",
