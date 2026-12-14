@@ -15,6 +15,23 @@
       "title": "Exact WOTS+C digit-product law: product moments (c/2)^v mean and nonzero-product census c^v for all c,v",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "375",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "375",
+        "problem": "post-quantum-signatures",
+        "returned_points": "75",
+        "total_award_budgets": "271350",
+        "total_awarded": "269375",
+        "total_impact_points": "6124",
+        "total_initial_points": "263251",
+        "total_note_points": "17700",
+        "total_reserved_points": "1975",
+        "total_returned_points": "45331",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1476-0d8db7152be1-3561cd236b68.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49280222411",
-      "updatedAt": "2026-12-14T19:06:47.085Z",
+      "updatedAt": "2026-12-14T19:06:53.014Z",
       "commentId": 7691177998,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1477-74585bee75f6-c6fb9dc32459",
