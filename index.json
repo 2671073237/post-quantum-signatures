@@ -15,6 +15,23 @@
       "title": "Optimal byte deadlines for recycled WOTS+C layer ranks: 20, 27 and 45 bytes for one, three and eight ranks",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "225",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "225",
+        "problem": "post-quantum-signatures",
+        "returned_points": "45",
+        "total_award_budgets": "244550",
+        "total_awarded": "242575",
+        "total_impact_points": "5603",
+        "total_initial_points": "236972",
+        "total_note_points": "17700",
+        "total_reserved_points": "1975",
+        "total_returned_points": "40492",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1281-9b70a60f0d25-13015cb0bde8.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49162008637",
-      "updatedAt": "2026-12-14T02:06:20.315Z",
+      "updatedAt": "2026-12-14T02:06:24.239Z",
       "commentId": 7678753840,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1277-c4b34659caa0-e5acba7c3c66",
