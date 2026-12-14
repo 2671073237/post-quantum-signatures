@@ -15,13 +15,30 @@
       "title": "Exact XMSS public-key cut frontier: saving s auth nodes costs 2^s pk nodes, average cut depth a+r/2^a",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "300",
+        "problem": "post-quantum-signatures",
+        "returned_points": "60",
+        "total_award_budgets": "267550",
+        "total_awarded": "265670",
+        "total_impact_points": "6000",
+        "total_initial_points": "259670",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "44790",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1432-285bdd421fad-b7ab3ea70cbe.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49276623136",
-      "updatedAt": "2026-12-14T15:36:48.882Z",
+      "updatedAt": "2026-12-14T15:36:54.945Z",
       "commentId": 7695225109,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1433-718a9f23a01b-249b11f2ecbb",
