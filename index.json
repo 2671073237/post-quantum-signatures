@@ -15,13 +15,30 @@
       "title": "Commit-reveal last-revealer bias frontier: one rushing participant forces any parity-beacon outcome, majority forcing iff colluders outnumber honest",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "375",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "375",
+        "problem": "post-quantum-signatures",
+        "returned_points": "75",
+        "total_award_budgets": "269550",
+        "total_awarded": "267670",
+        "total_impact_points": "6062",
+        "total_initial_points": "261608",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "45128",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1457-f649bd27e722-c771c749e5f6.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49280222411",
-      "updatedAt": "2026-12-14T17:38:15.489Z",
+      "updatedAt": "2026-12-14T17:38:22.181Z",
       "commentId": 7689850454,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1456-219ee186e70e-c6d071e0e56f",
