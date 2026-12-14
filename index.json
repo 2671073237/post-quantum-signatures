@@ -20,13 +20,30 @@
       "impactReserve": "180",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-285-3e13f51faa78-ad550da77882",
+        "status": "provisional",
+        "budget": 180,
+        "band_points": 60,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-176-77580120ca72-0a98d89cfe29",
+            "points": "120",
+            "reason_excerpt": "The credited record supplies the kernel-checked universal lower bound of 155,179 gas under forsPlain with signing at most 10,000,000. The downstream proof applies that exact lower bound to establish the universal conjunct of its exact-floor theorem, alongside its new attaining-witness certification. This reuses a substantive mathematical result, not merely definitions or routine infrastructure; replacing it would require another proof of the global lower bound. The earlier record proves the lower bound, while the downstream contribution certifies attainment, so the demonstrated reuse is neithe",
+            "reason_hash": "c308c4ab299ff4b76742672bcbdedd18e3fe290b91472d6fa5d1160b26a900d8"
+          }
+        ],
+        "reason": "Allocate two bands, totaling 120 points, from the existing 180-point attribution reserve. Return the remaining 60 points to the downstream contributor; the upfront payout remains unchanged. The award rests on the concrete reuse of the global lower bound, with no separate credit for citations, imports, identities, or the downstream witness work."
+      },
       "dependencies": [
         "pr-176-77580120ca72-0a98d89cfe29"
       ],
       "report": "reports/pr-285-3e13f51faa78-ad550da77882.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49254011934",
-      "updatedAt": "2026-12-14T10:42:25.164Z",
+      "updatedAt": "2026-12-14T10:42:29.727Z",
       "commentId": 7694842124,
       "needsResume": true
     },
