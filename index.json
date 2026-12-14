@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Sanitizable signatures: sanitizer rewrites the mutable part, fixed part stays SUF-CMA (formal)",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-532-d943fbe24b94-22d4e1c1d832"
+      ],
       "report": "reports/pr-1221-815078b91239-092f4799e3a8.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49162008637",
-      "updatedAt": "2026-12-14T00:26:25.740Z",
+      "updatedAt": "2026-12-14T00:26:30.027Z",
       "commentId": 7683244162,
       "needsResume": true
     },
