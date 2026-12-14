@@ -1,6 +1,70 @@
 {
   "entries": [
     {
+      "id": "pr-1277-c4b34659caa0-e5acba7c3c66",
+      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
+      "chainId": 61999,
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 1277,
+      "head": "c4b34659caa0b9dc6e16d48e103303fd892815d6",
+      "wallet": "0x2e91d81d8caac7d854cc2370956c4d24c68b1f88",
+      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
+      "protocolCommit": "4990e5ece1aba32062c71b1264b27c75ac70ccbf",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Worst-pair safety in randomized two-chain signatures is of order 1/M: antichain mass bound and a star encoder",
+      "status": "credited",
+      "points": "380",
+      "walletTotalPoints": {
+        "impact_points": "42",
+        "initial_points": "1671",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1713",
+        "problem": "post-quantum-signatures",
+        "returned_points": "131",
+        "total_award_budgets": "244325",
+        "total_awarded": "242350",
+        "total_impact_points": "5603",
+        "total_initial_points": "236747",
+        "total_note_points": "17700",
+        "total_reserved_points": "1975",
+        "total_returned_points": "40447",
+        "transferable": false
+      },
+      "awardBudget": "475",
+      "initialPaid": "380",
+      "impactReserve": "95",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-1277-c4b34659caa0-e5acba7c3c66",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-996-77318819b282-9283577b2527",
+            "points": "62",
+            "reason_excerpt": "Substantive theorem reuse beyond routine infrastructure: the downstream proof directly applies RandCap.result.2.1 to obtain a query with forgery probability one when the layer-capacity bound is exceeded. Combined with its two-chain layer projection, this proves the stated positive-safety constraint choose(M,r) <= w. The eligible excerpt supports precisely this below-certainty capacity obstruction. The exact distribution, acceptance and probability definitions also keep the new bounds in the same game, but receive no separate award. Replacing the capacity theorem would require reproving a mathe",
+            "reason_hash": "f7bd5bf6262e90cc53e3ca1c15dcef94da2c9e985a9eb3dd2d2eeab929086974"
+          }
+        ],
+        "reason": "Award two bands, totaling 62 points from the existing 95-point reserve; return the remaining 33 points to the downstream contributor without changing the upfront payout. The inherited capacity obstruction materially supplies one component of the downstream result. The new antichain mass argument and star construction remain downstream contributions, so their novelty does not justify a third band for this dependency. No duplicate or recursive credit is allocated."
+      },
+      "dependencies": [
+        "pr-996-77318819b282-9283577b2527"
+      ],
+      "report": "reports/pr-1277-c4b34659caa0-e5acba7c3c66.json",
+      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49162596972",
+      "updatedAt": "2026-12-14T02:12:08.862Z",
+      "commentId": 7679080458,
+      "needsResume": true
+    },
+    {
       "id": "pr-1271-76c151103648-9d733cd11bdb",
       "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
       "chainId": 61999,
@@ -76,70 +140,6 @@
       "updatedAt": "2026-12-14T02:06:24.239Z",
       "commentId": 7678753840,
       "needsResume": false
-    },
-    {
-      "id": "pr-1277-c4b34659caa0-e5acba7c3c66",
-      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
-      "chainId": 61999,
-      "repository": "MuncleUscles/post-quantum-signatures",
-      "pr": 1277,
-      "head": "c4b34659caa0b9dc6e16d48e103303fd892815d6",
-      "wallet": "0x2e91d81d8caac7d854cc2370956c4d24c68b1f88",
-      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
-      "protocolCommit": "4990e5ece1aba32062c71b1264b27c75ac70ccbf",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Worst-pair safety in randomized two-chain signatures is of order 1/M: antichain mass bound and a star encoder",
-      "status": "credited",
-      "points": "380",
-      "walletTotalPoints": {
-        "impact_points": "42",
-        "initial_points": "1671",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "1713",
-        "problem": "post-quantum-signatures",
-        "returned_points": "131",
-        "total_award_budgets": "244325",
-        "total_awarded": "242350",
-        "total_impact_points": "5603",
-        "total_initial_points": "236747",
-        "total_note_points": "17700",
-        "total_reserved_points": "1975",
-        "total_returned_points": "40447",
-        "transferable": false
-      },
-      "awardBudget": "475",
-      "initialPaid": "380",
-      "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-1277-c4b34659caa0-e5acba7c3c66",
-        "status": "provisional",
-        "budget": 95,
-        "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-996-77318819b282-9283577b2527",
-            "points": "62",
-            "reason_excerpt": "Substantive theorem reuse beyond routine infrastructure: the downstream proof directly applies RandCap.result.2.1 to obtain a query with forgery probability one when the layer-capacity bound is exceeded. Combined with its two-chain layer projection, this proves the stated positive-safety constraint choose(M,r) <= w. The eligible excerpt supports precisely this below-certainty capacity obstruction. The exact distribution, acceptance and probability definitions also keep the new bounds in the same game, but receive no separate award. Replacing the capacity theorem would require reproving a mathe",
-            "reason_hash": "f7bd5bf6262e90cc53e3ca1c15dcef94da2c9e985a9eb3dd2d2eeab929086974"
-          }
-        ],
-        "reason": "Award two bands, totaling 62 points from the existing 95-point reserve; return the remaining 33 points to the downstream contributor without changing the upfront payout. The inherited capacity obstruction materially supplies one component of the downstream result. The new antichain mass argument and star construction remain downstream contributions, so their novelty does not justify a third band for this dependency. No duplicate or recursive credit is allocated."
-      },
-      "dependencies": [
-        "pr-996-77318819b282-9283577b2527"
-      ],
-      "report": "reports/pr-1277-c4b34659caa0-e5acba7c3c66.json",
-      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49162008637",
-      "updatedAt": "2026-12-14T02:03:49.910Z",
-      "commentId": 7679080458,
-      "needsResume": true
     },
     {
       "id": "pr-1280-8bbd4c91d51d-2e875b431475",
