@@ -15,13 +15,30 @@
       "title": "Exact EIP-7623 calldata-floor crossover and Pareto separation for post-quantum signatures",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "225",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "225",
+        "problem": "post-quantum-signatures",
+        "returned_points": "45",
+        "total_award_budgets": "249325",
+        "total_awarded": "247445",
+        "total_impact_points": "5695",
+        "total_initial_points": "241750",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "41450",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-242-d86593069963-218541bfe537.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49162664941",
-      "updatedAt": "2026-12-14T05:15:47.459Z",
+      "updatedAt": "2026-12-14T05:15:52.996Z",
       "commentId": 7688102670,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1121-a2f2f1fa8370-7022172e1a0a",
