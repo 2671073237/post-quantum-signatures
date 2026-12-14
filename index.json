@@ -15,13 +15,30 @@
       "title": "Exact signer-grinding best-so-far record law: improvements <= first deficit + 1 sharp iff unit drops, exact merge and running-minimum encoding (formal)",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "375",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "375",
+        "problem": "post-quantum-signatures",
+        "returned_points": "75",
+        "total_award_budgets": "249325",
+        "total_awarded": "247445",
+        "total_impact_points": "5695",
+        "total_initial_points": "241750",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "41450",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1318-23f0bd1fd972-630c69149b44.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49162664941",
-      "updatedAt": "2026-12-14T05:18:21.379Z",
+      "updatedAt": "2026-12-14T05:18:26.731Z",
       "commentId": 7681711087,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1126-f396bff46d3b-fa5c9a78918a",
