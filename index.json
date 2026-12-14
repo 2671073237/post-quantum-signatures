@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact minimal total chain length at minimal WOTS+C chain counts: S_min = 489/733/975 with heterogeneous caps",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -22,7 +22,7 @@
       ],
       "report": "reports/pr-1280-c530295f8a68-6528eb4800f7.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49162596972",
-      "updatedAt": "2026-12-14T03:33:56.834Z",
+      "updatedAt": "2026-12-14T03:34:01.088Z",
       "commentId": 7685769501,
       "needsResume": true
     },
