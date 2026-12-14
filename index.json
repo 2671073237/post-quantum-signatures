@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Designated confirmer signatures: confirmer confirms and converts but cannot forge, SUF-CMA at no loss (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-1345-267636304f9d-f8846355820c.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49225565806",
-      "updatedAt": "2026-12-14T06:27:26.860Z",
+      "updatedAt": "2026-12-14T06:27:31.077Z",
       "commentId": 7684058886,
       "needsResume": true
     },
