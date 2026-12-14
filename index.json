@@ -20,14 +20,38 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1335-d27d892a412b-98c8bc8d6b5b",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-952-2a967e1536aa-7689594ad3b8",
+            "points": "31",
+            "reason_excerpt": "The proof uses SlopeTag.squeeze to rule out r rivals blocking r+1 occupied slots, and SlopeTag.result.1 supplies actual comparison encoders in every Match conclusion. This is mathematical use, not merely citation. However, the squeezing step is routine pigeonhole infrastructure, and the comparison encoders do not establish the new cyclic designs or shortened encoders. Useful but replaceable reuse warrants one band, not discovery credit.",
+            "reason_hash": "44077c33fa8c71c9870652530987c0aa109e083f991ad2bd6cdc08b5e98ec145"
+          },
+          {
+            "band": 1,
+            "id": "pr-68-2ae357c83507-93fcc1ffe799",
+            "points": "31",
+            "reason_excerpt": "The bounded record describes the general prime-field concatenation theorem instantiated by liftCode. The downstream proof also uses ks_noForge in encodedSafe: coverage of the short block forces an equal constant coefficient, reconstructing coverage of the original zero-evaluation block and yielding a contradiction. Digit and image lemmas complete the injective CoverFree encoder. This is concrete, substantial implementation reuse, but its mathematical content is established Reed–Solomon/Kautz–Singleton infrastructure; one modest infrastructure band is justified.",
+            "reason_hash": "9aff10b7b45d5a07f5f22344e9e3919917edf67fe3a82306b47b968761843720"
+          }
+        ],
+        "reason": "Award two bands total, paying 62 points from the existing 95-point reserve. Neither dependency's demonstrated role warrants a higher band: the new designs, certificates and shortening construction remain downstream contributions. The awards cover distinct uses without separately rewarding helper lemmas, imports or transitive dependencies. No artificial splitting, circular attribution or duplicate allocation is demonstrated. The remaining 33 points return to the downstream contributor; the 380-point upfront payout and fixed 475-point total budget remain unchanged. No recursive propagation occur"
+      },
       "dependencies": [
         "pr-952-2a967e1536aa-7689594ad3b8",
         "pr-68-2ae357c83507-93fcc1ffe799"
       ],
       "report": "reports/pr-1335-d27d892a412b-98c8bc8d6b5b.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49225565806",
-      "updatedAt": "2026-12-14T07:48:02.909Z",
+      "updatedAt": "2026-12-14T07:48:07.378Z",
       "commentId": 7682554994,
       "needsResume": true
     },
