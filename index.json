@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1424-8c20afe47a8f-6a8e3bbc8244",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-1277-c4b34659caa0-e5acba7c3c66",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse on both sides of the sharp minimax sandwich: the earlier antichain bound gives choose(M,2) q <= M, which the downstream proof combines with its size hypothesis to obtain q <= e^4 for clipping the Link residual; the earlier star construction supplies the matching uniform lower bound 1/(2M). These are concrete mathematical inputs, not citations or routine infrastructure. Replacing them would require an alternative quantitative bound and construction. The downstream Free/Solo/Link decomposition and reciprocal reweighting remain distinct new work; the evidence supports band2, not",
+            "reason_hash": "89f228fbe84e8555e730b6267c4779a06c15a7fa27bda17b08a6fe9d72ae60a6"
+          }
+        ],
+        "reason": "Allocate two bands, totaling 62 points, from the existing 95-point attribution reserve. The demonstrated reuse is substantive, with no evidence of artificial splitting, circular attribution, or duplicate allocation. No separate award is made for inherited model definitions or normalization. The remaining 33 reserve points return to the downstream contributor; the 380-point upfront payout and fixed 475-point total budget remain unchanged, with no recursive propagation."
+      },
       "dependencies": [
         "pr-1277-c4b34659caa0-e5acba7c3c66"
       ],
       "report": "reports/pr-1424-8c20afe47a8f-6a8e3bbc8244.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49274098929",
-      "updatedAt": "2026-12-14T14:43:00.622Z",
+      "updatedAt": "2026-12-14T14:43:05.468Z",
       "commentId": 7686938598,
       "needsResume": true
     },
