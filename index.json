@@ -20,14 +20,38 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1505-307d72c311c7-a4dd2d534108",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-552-bb1acaab6432-9b4f0fe11a26",
+            "points": "62",
+            "reason_excerpt": "The downstream proof body uses #552's Grover machinery in the main argument. groverU and groverStart define the attack. run_even and success_run give the exact winning weight in win_eq. succ_poly gives the polynomial lower bound. groverU_adv and nsq_start give admissibility. The downstream work adds a challenge-register conjugation (conj) and the oracle-dependent target. It cannot be done without #552's amplitude dynamics, which are not routine infrastructure. The Grover algorithm itself is known mathematics, so this earns reuse credit for the formalized dynamics, not discovery credit.",
+            "reason_hash": "016e5b7572bf390f3325c5a43cea6e224239edad021b08fad702e69d7735114d"
+          },
+          {
+            "band": 1,
+            "id": "pr-470-0e9f4015977c-9600369d6d4d",
+            "points": "31",
+            "reason_excerpt": "The downstream result is a lower bound on #470's game owAvg. It also invokes #470's clause 1 for the upper half and to show the bound is matched. This use is real and necessary: the game definition is the subject of the statement. It is largely definitional and a cited upper bound, and the new content (the conjugation, the preimage-count moments and the averaging) is built mostly on #552's dynamics. So this is useful but modest, replaceable reuse, band 1, and it is not more substantive than the Grover reuse.",
+            "reason_hash": "aba143b27d93f3f82e8822019f29c2d70ba714f65974b4c3c3775ed9a113986b"
+          }
+        ],
+        "reason": "Both dependencies are verified as used in the proof body, but the three-band ceiling means they cannot both receive band 2. #552's Grover dynamics carry the main attack analysis and get band 2. #470 supplies the game and the upper half and gets band 1. Neither award counts wallet or identity differences. No further reserve is spent, and the remainder returns to the downstream contributor."
+      },
       "dependencies": [
         "pr-470-0e9f4015977c-9600369d6d4d",
         "pr-552-bb1acaab6432-9b4f0fe11a26"
       ],
       "report": "reports/pr-1505-307d72c311c7-a4dd2d534108.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49370934687",
-      "updatedAt": "2026-12-14T21:47:23.758Z",
+      "updatedAt": "2026-12-14T21:47:28.523Z",
       "commentId": 7692431667,
       "needsResume": true,
       "decidedAt": "2026-12-14T21:45:14.109Z"
