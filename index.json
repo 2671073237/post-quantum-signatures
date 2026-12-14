@@ -15,6 +15,23 @@
       "title": "Exact total pairwise digit distance over every constant-sum WOTS+C layer",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2050",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2050",
+        "problem": "post-quantum-signatures",
+        "returned_points": "410",
+        "total_award_budgets": "253225",
+        "total_awarded": "251345",
+        "total_impact_points": "5695",
+        "total_initial_points": "245650",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "42230",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1126-451c3efffd12-a61dbb9ef43a.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49225565806",
-      "updatedAt": "2026-12-14T07:07:53.794Z",
+      "updatedAt": "2026-12-14T07:07:58.141Z",
       "commentId": 7689248202,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1321-2f9d0ad26849-812401c291ef",
