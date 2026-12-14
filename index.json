@@ -15,13 +15,30 @@
       "title": "Exact second moment of the maximum digit over every constant-sum WOTS+C layer",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "525",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "525",
+        "problem": "post-quantum-signatures",
+        "returned_points": "105",
+        "total_award_budgets": "249650",
+        "total_awarded": "247770",
+        "total_impact_points": "5695",
+        "total_initial_points": "242075",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "41515",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1123-9f7a702cc203-10a0cd8ecd53.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49162664941",
-      "updatedAt": "2026-12-14T05:34:58.139Z",
+      "updatedAt": "2026-12-14T05:35:03.655Z",
       "commentId": 7688176782,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1255-7bcd6adf09c7-ef05ac5feaf5",
