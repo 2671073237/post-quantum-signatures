@@ -15,13 +15,30 @@
       "title": "LMS/HSS (RFC 8554) node-field saturation threshold h <= 31 iff, truncated-code collision at h = 32, and full-keyspace node census",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "post-quantum-signatures",
+        "returned_points": "0",
+        "total_award_budgets": "263100",
+        "total_awarded": "261220",
+        "total_impact_points": "5907",
+        "total_initial_points": "255313",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "43993",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1383-4312c5ae8bb4-ce2a853fbc46.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49274098929",
-      "updatedAt": "2026-12-14T12:32:20.171Z",
+      "updatedAt": "2026-12-14T12:32:26.313Z",
       "commentId": 7698314702,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1391-8c5c587881dc-6565bd4d8650",
