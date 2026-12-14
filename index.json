@@ -15,6 +15,23 @@
       "title": "Exact index-XOR law for PORS+FP revealed leaves: top-bit parity recurrence, partition, signed uniformity defect",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2075",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2075",
+        "problem": "post-quantum-signatures",
+        "returned_points": "415",
+        "total_award_budgets": "257325",
+        "total_awarded": "255445",
+        "total_impact_points": "5757",
+        "total_initial_points": "249688",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "42988",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1267-2683788f7feb-95180c2e28bf.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49225565806",
-      "updatedAt": "2026-12-14T08:43:38.620Z",
+      "updatedAt": "2026-12-14T08:43:43.248Z",
       "commentId": 7692015782,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1350-84caf44b5e55-204622f93c34",
