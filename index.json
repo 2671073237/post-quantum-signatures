@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1444-b7c64763f98d-fe70f56f3b50",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-957-516816254129-d033750b4750",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse goes beyond importing an oracle interface: the downstream proof uses the earlier hidden-value event Bad and counting lemma good_ge to bound hidden-step discovery throughout the whole verifier computation, and uses part 3 of its result to derive the closed-form bound 3(q+93)/2^128. The exact earlier artifact's proof-body use is independently verified. This transfers a chain-inversion probability argument into a materially broader forgery game, rather than merely citing it. Band3 is not justified: the downstream work supplies the whole-verifier descent and constant-sum reductio",
+            "reason_hash": "7d7a1a715daf91b2eaeca9c982fdcfefac53b9ee7f58b6ce72e07554031ea408"
+          }
+        ],
+        "reason": "Award two bands, totaling 62 points from the existing 95-point reserve; return the remaining 33 points to the downstream contributor. The upfront payout is unchanged. The award recognizes the reused probability argument, not discovery credit for generic random-oracle infrastructure. The evidence supports a genuine extension rather than artificial splitting, circular attribution, or duplicate awards. No allocation is made for unlisted work, and the remaining band is not spent merely because reserve remains."
+      },
       "dependencies": [
         "pr-957-516816254129-d033750b4750"
       ],
       "report": "reports/pr-1444-b7c64763f98d-fe70f56f3b50.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49280222411",
-      "updatedAt": "2026-12-14T19:02:51.244Z",
+      "updatedAt": "2026-12-14T19:02:56.538Z",
       "commentId": 7707043544,
       "needsResume": true
     },
