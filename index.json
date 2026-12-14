@@ -15,6 +15,23 @@
       "title": "Exact authentication-path byte floor for any Merkle tree shape: N leaves need total path length F(N), F(n+1) = F(n) + log2 n + 2, attained by balanced split",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1425",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1425",
+        "problem": "post-quantum-signatures",
+        "returned_points": "285",
+        "total_award_budgets": "269400",
+        "total_awarded": "267520",
+        "total_impact_points": "6062",
+        "total_initial_points": "261458",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "45098",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1450-67480b089476-7bd1ba0a9805.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49280222411",
-      "updatedAt": "2026-12-14T17:17:41.097Z",
+      "updatedAt": "2026-12-14T17:17:46.330Z",
       "commentId": 7689337717,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1451-7dd6e227bd11-b1b6065fee5e",
