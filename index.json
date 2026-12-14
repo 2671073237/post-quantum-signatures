@@ -15,6 +15,23 @@
       "title": "XMSS hot-standby failover lag frontier: zero reuse iff resume offset at least the sync lag, worst reuse plus worst waste exactly the lag bound (formal)",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2425",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2425",
+        "problem": "post-quantum-signatures",
+        "returned_points": "485",
+        "total_award_budgets": "249325",
+        "total_awarded": "247445",
+        "total_impact_points": "5695",
+        "total_initial_points": "241750",
+        "total_note_points": "17700",
+        "total_reserved_points": "1880",
+        "total_returned_points": "41450",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1313-b9bcfebdec48-76f165b03814.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49162664941",
-      "updatedAt": "2026-12-14T05:10:25.909Z",
+      "updatedAt": "2026-12-14T05:10:30.793Z",
       "commentId": 7681427610,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-242-d86593069963-218541bfe537",
