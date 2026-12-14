@@ -20,13 +20,30 @@
       "impactReserve": "30",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1221-815078b91239-092f4799e3a8",
+        "status": "provisional",
+        "budget": 30,
+        "band_points": 10,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-532-d943fbe24b94-22d4e1c1d832",
+            "points": "10",
+            "reason_excerpt": "The verified proof uses the earlier multi-key framework's game, transcript machinery and security bound specialized to one key. The sanitizer reduction generates and reveals the auxiliary key, projects signing requests to fixed parts, and applies that bound to obtain fixed-part security. This is concrete mathematical reuse, but the one-key specialization is replaceable known infrastructure; the evidence does not demonstrate substantive use of the general multi-key result beyond that role.",
+            "reason_hash": "2095c566d5b056b6d49ec1c15d888e2709e487f880c54f07ba9752130cdaa27d"
+          }
+        ],
+        "reason": "Award one band, transferring 10 points from the existing downstream reserve. No separate credit is assigned to overlapping definitions and supporting lemmas, and no circular attribution is evidenced. Neither unusually strong impact nor reuse beyond routine infrastructure is demonstrated. The remaining 20 reserve points return to the downstream contributor; the upfront payout is unchanged, with no new points or recursive propagation."
+      },
       "dependencies": [
         "pr-532-d943fbe24b94-22d4e1c1d832"
       ],
       "report": "reports/pr-1221-815078b91239-092f4799e3a8.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49162008637",
-      "updatedAt": "2026-12-14T00:39:27.867Z",
+      "updatedAt": "2026-12-14T00:39:31.929Z",
       "commentId": 7683244162,
       "needsResume": true
     },
