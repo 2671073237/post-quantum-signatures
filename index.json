@@ -15,6 +15,23 @@
       "title": "Exact k-clique census of the constant-sum WOTS+C one-swap graph for every k>=3: lower/upper star classification and count",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "225",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "225",
+        "problem": "post-quantum-signatures",
+        "returned_points": "45",
+        "total_award_budgets": "259575",
+        "total_awarded": "257665",
+        "total_impact_points": "5767",
+        "total_initial_points": "251898",
+        "total_note_points": "17700",
+        "total_reserved_points": "1910",
+        "total_returned_points": "43398",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1373-4d95c690e687-0f424f677a9d.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49253618536",
-      "updatedAt": "2026-12-14T10:10:43.074Z",
+      "updatedAt": "2026-12-14T10:10:48.005Z",
       "commentId": 7685763555,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-634-f8d2ed597aef-c114cab9c71c",
