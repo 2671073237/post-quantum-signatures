@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Pinned leanSPHINCS/leanXMSS keygen and signer critical-path depth exact: keygen depth 23/46, signing depth 84 plus counters and trial plus 50",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1590-8673f16bd3d1-fba4748a592c.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49440079908",
-      "updatedAt": "2026-12-15T02:46:46.191Z",
+      "updatedAt": "2026-12-15T02:46:50.768Z",
       "commentId": 7697812596,
       "githubAuthorId": 280220303,
       "prCreatedAt": "2026-12-14T11:06:02Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T02:46:50.768Z"
     },
     {
       "id": "pr-1596-4792f5022f15-444864703e4b",
