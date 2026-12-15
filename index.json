@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Pinned leanSPHINCS and leanXMSS verifier critical-path depth exact: 72-78 and 42-44 dependent permutations, every value attained",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1572-ff5597331b1b-fd23d4b2efc1.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49440079908",
-      "updatedAt": "2026-12-15T02:20:26.565Z",
+      "updatedAt": "2026-12-15T02:20:31.082Z",
       "commentId": 7697748324,
       "githubAuthorId": 280220303,
       "prCreatedAt": "2026-12-14T10:31:40Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T02:20:31.082Z"
     },
     {
       "id": "pr-1493-b204a51875ca-ebd05e7df143",
