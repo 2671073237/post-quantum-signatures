@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Pinned leanSPHINCS/leanXMSS keygen and signer hashed-byte volume exact: sign volume steps 68/80 bytes, XMSS sign below keygen iff trial at most 83",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1582-81e43bb67790-fd1637a75fe6.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49440079908",
-      "updatedAt": "2026-12-15T02:32:32.949Z",
+      "updatedAt": "2026-12-15T02:32:37.155Z",
       "commentId": 7696447565,
       "githubAuthorId": 280220303,
       "prCreatedAt": "2026-12-14T10:52:13Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T02:32:37.155Z"
     },
     {
       "id": "pr-1583-818eb80c40fd-7e914207c49e",
